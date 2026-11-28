@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-11-27
+> Generated: 2026-11-28
 
 
 ---
@@ -1055,6 +1055,7 @@ Contact rate | Leads reached ÷ leads attempted, by list or source | Call outcom
 Missed calls without a callback | Missed seller calls with no callback inside your time limit | Missed calls logged by the phone system, with a callback task; target zero
 Qualified leads passed | Handoffs to acquisitions with every required field filled | Required fields on the handoff stage
 Leads that arrive at night make time to first contact look worse than the team's real performance. Flag them and measure them from the start of the next business morning. The org I run tracks time until contacted, and flags leads that arrive overnight. Set the target with your team; the research on response times is in my lead response statistics , and the setup is in speed to lead for investors .
+No Salesforce yet? The free rep KPI tracker template is a Google Sheets or Excel file. Type 13 weeks of dials, conversations, leads, appointments, offers, contracts and deals closed for each rep, and it shows the rate between each step.
 Acquisitions KPIs
 KPI | Definition | In Salesforce
 Appointments set and completed | By rep, by week | Appointment date and status on the deal or an event
@@ -3394,7 +3395,7 @@ Lead counts include wrong numbers, tire-kickers and duplicates. An appointment m
 Can I track these without Salesforce?
 Yes, in any CRM that keeps lead source on the record from first contact to closing and logs calls with timestamps. The hard part is usually attribution: making sure the source survives from lead to contract to closed deal.
 Work out your numbers
-Cost per deal by lead source · Which lead source makes money · Missed seller call cost · Glossary
+Cost per deal by lead source · Which lead source makes money · Missed seller call cost · Rep KPI tracker template · Glossary
 Build it in Salesforce
 KPIs for every role on the team · Pipeline dashboard guide · Which campaign gets credit? · 20 report recipes for wholesalers · 15 automation recipes
 Want all five on one Salesforce dashboard?
@@ -4663,6 +4664,7 @@ The team lead reads one seller line out loud, for example "Just give me a number
 They point at a rep, who answers on the spot in one or two sentences.
 The team gives a thumbs up or down, and the lead reads the line that works.
 Next line, next rep. Six or seven lines fit in 15 minutes.
+To keep score on real calls, the free seller call scorecard template is a Google Sheets or Excel file with seven skills and three questions to listen for on each. Type a 0, 1 or 2 for each skill, and it shows each rep's average and weakest skill.
 Where the lines come from
 Use what the team fumbled last week: a seller who went quiet, a price question, a spouse who wasn't on the call. Keep a running list in the team chat so anyone can add one.
 Five lines to start with
@@ -7466,6 +7468,7 @@ The upset seller. Someone already called them three times today. A good call say
 The spouse. "I need to talk to my wife." A good call books a time when both can be on the phone.
 The no-show. The seller missed the visit. A good call is friendly, asks what came up and offers two new times.
 Climbmark has practice calls for the first two (Marcus, the fresh web lead, and Gloria, who anchors on a price), with sellers who react to what the rep picks. Use the huddle format for the other three.
+Once they are on live calls, the free seller call scorecard template is a Google Sheets or Excel file for scoring each call on seven skills, from the opening to setting the next step.
 Related guides
 Want your new reps to practice this before a live lead?
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
