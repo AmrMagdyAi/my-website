@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-11-27
+> Generated: 2026-11-28
 
 
 ---
@@ -8163,6 +8163,7 @@ Which source brought back the most fees per dollar, and is it getting more budge
 Which source has signed contracts that keep dying, and why?
 How many new leads came in with no source this week, and who entered them?
 If building that table takes you, a manager or a VA a couple of hours each week, that time is the cost of not having it in the CRM. The Monday 5 lists five KPIs worth looking at in the same meeting, including campaign ROI.
+No table yet? The free lead source scorecard template is that table as a Google Sheets or Excel file. Type 13 weeks of spend, leads, contracts, deals won and fees for each source, and it works out cost per lead, cost per deal and fees for each dollar spent.
 Questions
 How do I know which lead source makes money in wholesaling?
 Count four things per source over the same period: what you spent, how many leads came in, how many contracts you signed and the assignment fees you actually collected at closing. Subtract spend from fees collected. The source with the highest fees collected per dollar spent makes the most money, whatever its cost per lead says.
@@ -8350,7 +8351,7 @@ ROI = (gross profit from closed deals − marketing spend) ÷ marketing spend. A
 Where should these numbers come from?
 From your CRM. Every lead needs a lead source, every contract and closed deal needs to be linked to the original lead, and spend needs to be logged per channel per month. If any link is missing, the numbers are guesses. The full check is in which lead source makes money .
 Why most wholesalers can't fill this in
-The usual gap is attribution: leads come in from mail, PPC, cold calls and texts, but the closed deal is never tied back to the original lead source in the CRM. That's the first thing Climbmark reads in your CRM, and it's the first check in the free Deal Leak Score .
+The usual gap is attribution: leads come in from mail, PPC, cold calls and texts, but the closed deal is never tied back to the original lead source in the CRM. That's the first thing Climbmark reads in your CRM, and it's the first check in the free Deal Leak Score . To keep the numbers week by week, the free lead source scorecard template holds 13 weeks by source in Google Sheets or Excel.
 Want these numbers live in your CRM every Monday?
 I build Salesforce for real estate investors and wholesalers so cost per deal by source updates on its own. Start with a free 15-minute call, or connect your CRM to Climbmark free.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
