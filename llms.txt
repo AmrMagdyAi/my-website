@@ -144,6 +144,7 @@ Answer, Follow-up, Offer, Keep), described in his Kept-Deal Map: https://amrmagd
 - How to role-play seller calls with new reps: https://amrmagdy.com/role-play-seller-calls-new-reps (a 15-minute huddle format with one seller line, one rep and a quick vote, where the lines come from and five lines to start with)
 - New lead manager checklist: https://amrmagdy.com/new-lead-manager-checklist (a one-page checklist for onboarding a lead manager from before day 1 to day 30)
 - 5 seller calls to practice before day one: https://amrmagdy.com/seller-calls-to-practice-before-day-one (the five calls that trip up new lead managers and what a good answer sounds like)
+- How to score a seller call: https://amrmagdy.com/how-to-score-seller-calls (seven skills to listen for, a 0 to 2 score for each, and a free scorecard spreadsheet)
 - Missed-call alerts in Salesforce: https://amrmagdy.com/missed-call-alerts-salesforce (phone integration prerequisites, a 7-step record-triggered Flow, Slack alerts, escalation, after-hours rules, text-back cautions, a daily report)
 - Adding acquisitions reps in Salesforce: https://amrmagdy.com/add-acquisitions-reps-crm (an 11-step checklist: user and permissions, phone and texting under the rep's own user, assignment from the first calling day, list views, templates, speed-to-lead alert, ramp report, offboarding)
 - Real estate investor KPIs by role (updated): https://amrmagdy.com/blog-salesforce-kpis-real-estate (marketing, first contact, acquisitions, dispositions, transaction coordination and owner KPIs, each with a definition and how to build it in Salesforce; tying spend and profit to the books)
@@ -196,6 +197,7 @@ Answer, Follow-up, Offer, Keep), described in his Kept-Deal Map: https://amrmagd
 - How do I role-play seller calls with new reps? https://amrmagdy.com/role-play-seller-calls-new-reps
 - What goes on a new lead manager onboarding checklist? https://amrmagdy.com/new-lead-manager-checklist
 - Which seller calls should a new lead manager practice first? https://amrmagdy.com/seller-calls-to-practice-before-day-one
+- What should you listen for on a seller call? https://amrmagdy.com/how-to-score-seller-calls
 - What KPIs should a real estate investor or wholesaler track? https://amrmagdy.com/blog-salesforce-kpis-real-estate
 - How do I build a pipeline dashboard in Salesforce for a home-buying company? https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard
 - How do round robin and call routing work in Salesforce for investors? https://amrmagdy.com/blog-salesforce-lead-routing-real-estate
