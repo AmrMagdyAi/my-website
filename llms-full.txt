@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-11-28
+> Generated: 2026-11-29
 
 
 ---
@@ -574,7 +574,7 @@ On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, R
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
-## Best CRM for Wholesalers (2026): 11 Options Compared
+## Best CRM for Wholesalers (2026): 11 Compared by Team Size
 URL: https://amrmagdy.com/best-crm-for-wholesalers
 
 Best CRM for wholesalers in 2026.
@@ -6219,7 +6219,7 @@ On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, R
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
-## Salesforce for Real Estate Investors and Home-Buying Companies
+## Salesforce for Real Estate Investors: Builds, Cost, Fit (2026)
 URL: https://amrmagdy.com/salesforce-for-real-estate-investors
 
 Salesforce for real estate investors and home-buying companies.
