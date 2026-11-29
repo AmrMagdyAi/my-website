@@ -1887,7 +1887,7 @@ Merge duplicates by phone and email, ask for fresh proof of funds when the date 
 Can I use this in a CRM?
 Yes. Each column becomes a field on a contact or buyer record. The free CRM field kit has the same buyer fields with picklist values and automation rules for Salesforce, REsimpli, Podio, HubSpot or a spreadsheet.
 Related free tools
-Dispositions in Salesforce · CRM field kit · Wholesale deal analyzer · Assignment vs double close · All free tools
+Dispositions in Salesforce · CRM field kit · Wholesale deal analyzer · Assignment vs double close · Best CRM for wholesalers · All free tools
 Last updated October 2026. The example rows in the CSV are made up; delete them before use.
 Want deals matched to buyers automatically?
 I build Salesforce for real estate investors and wholesalers: buyer records with buy boxes, deal-to-buyer matching, send and reply tracking, and a report of which buyers actually close. Start with a free 15-minute call, or connect your CRM to Climbmark free.
@@ -8249,7 +8249,7 @@ Rules on wholesaling, assignment and disclosure vary by state and change over ti
 What should my CRM track about fees?
 The fee on every closed deal, the fee you planned when you went under contract, the lead source and the campaign. That shows which sources produce the deals with the biggest fees and how often fees get cut before closing.
 Related
-DocuSign contracts from the deal · Invoicing fees with QuickBooks · Wholesale deal analyzer · Assignment vs double close · Cash buyers list template · Double closing costs · All guides · All free tools
+DocuSign contracts from the deal · Invoicing fees with QuickBooks · Wholesale deal analyzer · Assignment vs double close · Cash buyers list template · Best CRM for wholesalers · Double closing costs · All guides · All free tools
 Several states now regulate how you contract and assign, with disclosures, cancellation windows and closing deadlines. See new wholesaling laws: what your CRM has to track , state by state.
 Last updated October 2026. Not legal or tax advice. Oklahoma law source: press release on SB 1075 .
 Want every fee tracked by source?
