@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-11-27
+> Generated: 2026-11-28
 
 
 ---
@@ -1055,6 +1055,7 @@ Contact rate | Leads reached ÷ leads attempted, by list or source | Call outcom
 Missed calls without a callback | Missed seller calls with no callback inside your time limit | Missed calls logged by the phone system, with a callback task; target zero
 Qualified leads passed | Handoffs to acquisitions with every required field filled | Required fields on the handoff stage
 Leads that arrive at night make time to first contact look worse than the team's real performance. Flag them and measure them from the start of the next business morning. The org I run tracks time until contacted, and flags leads that arrive overnight. Set the target with your team; the research on response times is in my lead response statistics , and the setup is in speed to lead for investors .
+No Salesforce yet? The free rep KPI tracker template is a Google Sheets or Excel file. Type 13 weeks of dials, conversations, leads, appointments, offers, contracts and deals closed for each rep, and it shows the rate between each step.
 Acquisitions KPIs
 KPI | Definition | In Salesforce
 Appointments set and completed | By rep, by week | Appointment date and status on the deal or an event
@@ -1607,6 +1608,8 @@ How to Role-Play Seller Calls With New Reps
 A 15-minute huddle format: one seller line, one rep, a quick vote, and the line that works.
 New Lead Manager Checklist: Day 1 to Day 30
 A one-page checklist for onboarding a lead manager at a home-buying or wholesaling team.
+How to Score a Seller Call: 7 Skills and a Free Scorecard
+Seven skills to listen for, a 0 to 2 score for each, and a free spreadsheet that works out each rep's averages.
 5 Seller Calls Every New Lead Manager Should Practice
 The five calls that trip up new lead managers, and what a good answer sounds like.
 Stop Wholesale Leads Falling Through the Cracks
@@ -2972,6 +2975,35 @@ Book a free 15-minute call. Tell me how a deal moves through your team today and
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
+## How to Score a Seller Call: 7 Skills and a Free Scorecard
+URL: https://amrmagdy.com/how-to-score-seller-calls
+
+How to score a seller call: seven skills and a free scorecard
+Listening to calls helps most when every call is judged the same way. Here are seven skills to listen for on a seller call, a 0 to 2 score for each, and a free spreadsheet that works out each rep's averages.
+What should you listen for on a seller call?
+Seven skills, in the order a call usually runs. For each one, a few questions to answer while you listen.
+Opening. Did they say who they are and why they're calling? Did they ask if now is OK, and then stop talking?
+Why they sell. Did they ask why the seller wants to sell, and then ask a second "tell me more"? Can you say the seller's reason in one line after the call?
+Timeline. Did they ask when the seller wants to be out, and what happens if it takes longer? Is the answer in the seller's own words?
+House condition. Did they let the seller walk through the house and find what a buyer would fix first? Did it sound like a talk, not a checklist?
+Holding off on price. Did they hold off on a number until the house and the timeline were clear? Did they explain how an offer is built, and stay calm when pushed?
+Listening. Did they repeat back one thing the seller said and let silence sit for a few seconds? Did the seller talk more than the rep?
+Setting the next step. Did the call end with a day and a time? Did they ask who else should be there, and was it in the CRM before the next call?
+How do you score a seller call?
+Give each skill a 0, 1 or 2. A 0 means the rep didn't do it, a 1 means partly, and a 2 means they did it. Leave a skill blank if the call never got that far. Score what was said on the call, not the person.
+How many calls should you score?
+Start with three calls a week for each rep, and score the same number for every rep so the averages compare. Pick the calls yourself, not the ones a rep picks for you. Then give each rep one skill to work on: the one with their lowest average. Score again next week and see if that skill's average changed.
+Two habit checks for every call
+Was the recording line said? If the seller said "stop calling", did the rep say clearly that they would stop? Mark a yes or a no on each call. These are habits good teams keep, not legal advice. What your calls need is for your own lawyer to say.
+The free scorecard
+The free seller call scorecard template is this guide as a Google Sheets or Excel file. It has one row for each call and the seven skills across the top, and it shows each rep's calls scored, average for each skill and weakest skill. It does not connect to anything. You do the scoring.
+For the numbers behind the calls, the free rep KPI tracker template holds 13 weeks of dials, conversations, leads, offers, contracts and deals for each rep.
+Related guides
+Want your new reps to practice this before a live lead?
+Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
 ## Investor CRM Audit Checklist: 60 Checks for Home Buyers
 URL: https://amrmagdy.com/investor-crm-audit-checklist
 
@@ -3394,7 +3426,7 @@ Lead counts include wrong numbers, tire-kickers and duplicates. An appointment m
 Can I track these without Salesforce?
 Yes, in any CRM that keeps lead source on the record from first contact to closing and logs calls with timestamps. The hard part is usually attribution: making sure the source survives from lead to contract to closed deal.
 Work out your numbers
-Cost per deal by lead source · Which lead source makes money · Missed seller call cost · Glossary
+Cost per deal by lead source · Which lead source makes money · Missed seller call cost · Rep KPI tracker template · Glossary
 Build it in Salesforce
 KPIs for every role on the team · Pipeline dashboard guide · Which campaign gets credit? · 20 report recipes for wholesalers · 15 automation recipes
 Want all five on one Salesforce dashboard?
@@ -4663,6 +4695,7 @@ The team lead reads one seller line out loud, for example "Just give me a number
 They point at a rep, who answers on the spot in one or two sentences.
 The team gives a thumbs up or down, and the lead reads the line that works.
 Next line, next rep. Six or seven lines fit in 15 minutes.
+To keep score on real calls, the free seller call scorecard template is a Google Sheets or Excel file with seven skills and three questions to listen for on each. Type a 0, 1 or 2 for each skill, and it shows each rep's average and weakest skill.
 Where the lines come from
 Use what the team fumbled last week: a seller who went quiet, a price question, a spouse who wasn't on the call. Keep a running list in the team chat so anyone can add one.
 Five lines to start with
@@ -7466,6 +7499,7 @@ The upset seller. Someone already called them three times today. A good call say
 The spouse. "I need to talk to my wife." A good call books a time when both can be on the phone.
 The no-show. The seller missed the visit. A good call is friendly, asks what came up and offers two new times.
 Climbmark has practice calls for the first two (Marcus, the fresh web lead, and Gloria, who anchors on a price), with sellers who react to what the rep picks. Use the huddle format for the other three.
+Once they are on live calls, the free seller call scorecard template is a Google Sheets or Excel file for scoring each call on seven skills, from the opening to setting the next step.
 Related guides
 Want your new reps to practice this before a live lead?
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
