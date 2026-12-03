@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-11-29
+> Generated: 2026-12-03
 
 
 ---
@@ -1608,6 +1608,8 @@ How to Role-Play Seller Calls With New Reps
 A 15-minute huddle format: one seller line, one rep, a quick vote, and the line that works.
 New Lead Manager Checklist: Day 1 to Day 30
 A one-page checklist for onboarding a lead manager at a home-buying or wholesaling team.
+GoHighLevel for Wholesaling: Set It Up to See What Pays
+Source on every deal, a fee field, Lost instead of a dead stage, and what to check in a real estate snapshot.
 How to Score a Seller Call: 7 Skills and a Free Scorecard
 Seven skills to listen for, a 0 to 2 score for each, and a free spreadsheet that works out each rep's averages.
 5 Seller Calls Every New Lead Manager Should Practice
@@ -2634,7 +2636,7 @@ Lists decay. Investors change markets, run out of funds or stop answering. A lis
 The cost of a bad list shows up late. You send the deal to 200 names, get no offers and lose days on a contract with a closing date. The fix is a smaller list you know.
 Where do wholesalers find cash buyers?
 Source | What you get | What to check
-A data tool's cash buyer list | Recent cash purchasers in an area, often with skip-traced contact details. PropStream offers a "Cash Buyers" lead list, and Propwire has a "Cash Buyers" lead type | Verify each name; tool data can be out of date and phone numbers can be wrong
+A data tool's cash buyer list | Recent cash purchasers in an area, often with skip-traced contact details. PropStream offers a "Cash Buyers" lead list, and Propwire has a "Cash Buyers" lead type. A team with a developer can pull the same kind of list itself from recorded sales through a property data API such as BatchData's | Verify each name; tool data can be out of date and phone numbers can be wrong
 County deed and sales records | Who bought what, when and whether it looks like an investor (an LLC, no mortgage recorded) | Access and format vary by county; match names to a real person
 Real estate investor association (REIA) meetings | Active local buyers you can meet and qualify in person | Ask for the buy box and a recent purchase, not just a card
 Agents and property managers | Agents who sell to investors and managers whose owners want more properties | Ask which of their owners buy, and let the agent or manager make the introduction
@@ -2687,9 +2689,10 @@ How do I stop buyers getting deals that don't fit?
 Record each buyer's buy box in fields, match each deal to them by area, type and price, and send only matches. Retire buyers who stop answering matching deals so the list stays small and accurate.
 Related guides
 Sources
-Tool features were read from the vendors' own pages on October 30, 2026 and change; check them before you buy. PropStream and Propwire are examples, not recommendations. Compliance notes are information, not legal advice.
+Tool features were read from the vendors' own pages on October 30, 2026 and change; check them before you buy. PropStream, Propwire and BatchData are examples, not recommendations. Compliance notes are information, not legal advice.
 PropStream: How to find cash buyers for wholesaling . Five ways: in-person networking, online groups, public records, classified ads and its Cash Buyers lead list; nurturing buyers
 Propwire: Ways to find cash buyers for wholesale deals . Cash Buyers lead type, REIA networking, MLS, property managers, auctions, classifieds
+BatchData: How to find cash buyers for a property using an API . Pulling repeat buyers from recorded sales with a property data API, grouping one investor's LLCs, and the caution that a past cash deal does not prove funds today (read December 2, 2026)
 Want a buyer list that sends the right deal to the right buyer?
 Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
@@ -2775,6 +2778,69 @@ HubSpot: Free CRM and tools pricing page . Free plan limits: users, contacts, au
 Zoho CRM: Free edition page . Free for up to 3 users; reporting and mass email on paid plans (checked October 2026)
 Not sure what you need yet?
 A free 15-minute call is enough to tell you whether to stay on what you have, move to an investor CRM, or build on Salesforce. I'll say so if the answer is "stay put". Already on GoHighLevel or Salesforce? Connect it to Climbmark free and look back 13 weeks.
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
+## GoHighLevel for Wholesaling: Set It Up to See What Pays
+URL: https://amrmagdy.com/gohighlevel-for-real-estate-wholesaling
+
+GoHighLevel for wholesaling: set it up to see what pays
+GoHighLevel is good at texting, forms and follow-up for seller leads. Whether it can tell you which marketing made you money depends on a few settings most owners never check. Here they are, with the clicks to check each one.
+GoHighLevel works for a wholesaling team if three things are true from day one: every opportunity gets a source, your fee lives in its own field and not in the opportunity value, and dead deals are marked Lost with a reason instead of being dragged to a "dead" stage. Without those three, the CRM holds the conversations but can't answer which lead source turned into fees.
+What does GoHighLevel do well for a wholesaling team?
+One inbox. Texts, calls and emails with a seller sit on one contact, so the next person sees the whole talk.
+Forms and funnels. Seller lead forms and landing pages live in the same account as the CRM.
+Workflows. Follow-up texts, tasks and reminders can run when a lead comes in or moves stage.
+Pipelines. Each deal is an opportunity that moves through the stages you set up.
+That covers getting to the seller fast and not forgetting them. The part that is easy to get wrong is the money side: knowing which source a deal came from and what it paid.
+Where do owners lose track in GoHighLevel?
+1. Opportunities with no source
+Every opportunity has a Source field, and HighLevel's own reports can group by it. But it only holds what the form, funnel or import put there. A lead typed in by hand, or imported from a skip-traced list without a source column, shows up blank, and its fee lands in no row.
+2. The fee in the wrong field
+The opportunity value often ends up holding the offer or the purchase price. Add that up by source and every source looks far bigger than your fees. Keep your assignment fee or spread in its own opportunity field.
+3. A "dead" stage instead of Lost
+HighLevel has four opportunity statuses, Open, Won, Lost and Abandoned, and their names can't be changed. Stages are yours to name. Some teams build a "Dead" or "Not interested" stage and drag deals there, but the status stays Open. Reports that count won and lost deals then miss them, and the lost reason, which you can only add when a deal is marked Lost, is never filled in.
+4. Won deals that seem to disappear
+A pipeline shows only Open opportunities by default. Owners open the board, don't see last month's closed deals and assume they were never logged. Change the status filter to see Won, Lost and Abandoned.
+5. No record of when a deal moved
+An opportunity shows the stage it is in now. How long it sat at "offer made" or "under contract" is hard to report on, so count won deals by the date they were marked Won, and watch signed deals that have not moved in a week.
+GoHighLevel setup checklist for wholesalers
+Setting | Why it matters | How to check
+Source on every form, funnel and import | Fees by lead source only works if each deal has one | Opportunities, list view, filter Opportunity Source is empty
+A fee field on opportunities | The value field often holds the price, not your fee | Open a won deal: is the fee in its own field?
+Dead deals marked Lost, with a reason | Lost reasons show why leads don't turn into deals | Filter Status is Lost and read the Lost Reason column
+Stages that match your deal flow | New lead, contacted, appointment set, offer made, under contract, assigned, closed | Compare the board with how a deal really moves on your team
+Stop requests honored | A follow-up workflow must not keep texting someone who said stop | Text STOP to your number from a test contact and watch the workflow
+One person owns each opportunity | Unowned leads go quiet | Filter by assigned user is empty
+What should you check in a real estate snapshot?
+A snapshot is a saved copy of a HighLevel sub-account's setup (workflows, funnels, forms, calendars, dashboards and custom fields) that an agency loads into a new account. Plenty of wholesaling teams start from one. Before you load a real estate snapshot, or trust one you already have, check four things:
+The pipeline stages match how your deals actually move
+There is a fee field, and the forms fill in the source
+The follow-up workflows stop when a seller asks them to
+The dashboard reads won deals and fees, not only new leads and booked calls
+How do you see which lead source made money in GoHighLevel?
+HighLevel's dashboard widgets for opportunities can group by Source and by Lost Reason, which gives you counts. To add up your fee by source, filter the opportunities to Won in the weeks you want, export them and make a pivot table by Source. The step-by-step clicks are in Build a fees by lead source report in GoHighLevel .
+Comparing CRMs instead? Salesforce vs GoHighLevel for real estate investors covers when a team outgrows one or the other.
+Questions
+Is GoHighLevel good for real estate wholesaling?
+Yes for reaching sellers fast: texting, calls, forms and follow-up workflows in one place. For knowing which marketing made money, only if every opportunity has a source, the fee sits in its own field and dead deals are marked Lost.
+What is a GoHighLevel real estate snapshot?
+A saved copy of a sub-account's setup, such as workflows, funnels, forms, calendars, dashboards and custom fields, that an agency loads into a new account. Check its pipeline, fee field, source settings and stop handling before you rely on it.
+Why are my won deals missing from the GoHighLevel pipeline?
+The pipeline shows only Open opportunities by default. Change the status filter to Won to see them.
+Can I rename the Won and Lost statuses in GoHighLevel?
+No. The four statuses, Open, Won, Lost and Abandoned, are fixed. Name your stages however you like, but mark dead deals Lost so reports count them.
+Should I use the opportunity value for my assignment fee?
+Only if nothing else goes there. On many teams the value holds the offer or the price, so keep the fee in its own field and add that up instead.
+Sources
+HighLevel: Editing opportunity status (the four statuses can't be renamed)
+HighLevel: How to filter opportunities (Open only by default, Opportunity Source filter)
+HighLevel: Opportunities widgets in dashboards (group by Source and Lost Reason)
+HighLevel: Snapshots overview
+HighLevel screens change often, and agencies can rename menus. GoHighLevel is a trademark of HighLevel, Inc. Checked December 3, 2026.
+Related guides
+Want the money by source answer without the export?
+Connect GoHighLevel read only and Climbmark gives you a one-time look at which lead sources turned into fees over your last 13 weeks, from the fee field you pick. It is free, needs no card, and nothing in your CRM changes.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -7137,7 +7203,7 @@ Salesforce Help: Sales Dialer
 Salesforce Developers: API supported editions
 BatchLeads: pricing
 Related
-Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Best CRM for wholesalers · Salesforce vs REsimpli · Salesforce vs Podio
+GoHighLevel for wholesaling setup · Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Best CRM for wholesalers · Salesforce vs REsimpli · Salesforce vs Podio
 Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Running GoHighLevel and feeling the limits?
 Tell me what you can’t see or do today and I’ll tell you whether Salesforce fixes it or whether a better GoHighLevel setup will. Start with a free 15-minute call.
