@@ -1479,13 +1479,36 @@ What should a new lead manager do in the first 30 days?
 Day 1. Give the new hire access on the first morning: the CRM, the dialer, the shared inbox and the team chat. Then about 30 minutes of practice on the four things every first call has to find out: why they're selling, how soon, the condition of the house and the price they have in mind. They finish by booking a made-up seller for a visit.
 Day 2. Push-back and follow-up. The seller says "just give me a number", "I need to talk to my wife" or "you'll lowball me". The new hire practices answers that keep the call going without guessing a price.
 Days 3 to 5. Live calls with a buddy listening. Before each calling block, 10 minutes of practice on whatever went wrong the day before. At the end of each day, the buddy and the new hire look at the notes left for the closer. Could the closer walk into the visit knowing the seller?
-Weeks 2 to 4. The new hire owns a small list. Every lead needs a dated next step, and the team lead checks the list twice a week. Two 15-minute team huddles a week cover the skill the team missed most. The huddle format is in how to role-play seller calls with new reps .
+Weeks 2 to 4. The new hire owns a small list. Every lead needs a dated next step, and the team lead checks the list twice a week. Two 15-minute team huddles a week cover the skill the team missed most. The huddle format is below.
+Which five seller calls should a new lead manager practice first?
+These are the calls that trip up new hires most. For each one: what the seller says, and what a good answer sounds like.
+The fresh web lead. The seller filled out a form 4 minutes ago. A good call opens with who you are, why you're calling and whether now is still a good time.
+The price question. "Just give me a number." A good answer doesn't guess. It explains that the acquisitions manager comes back with a real offer, and asks if the seller has a number in mind.
+The upset seller. Someone already called them three times today. A good call says sorry once, keeps it short and asks permission to continue.
+The spouse. "I need to talk to my wife." A good call books a time when both can be on the phone.
+The no-show. The seller missed the visit. A good call is friendly, asks what came up and offers two new times.
+How do you run a 15-minute role-play huddle?
+Role-play works when it is short and happens often. The team lead reads one seller line out loud, for example "Just give me a number. What would you pay?" They point at a rep, who answers on the spot in one or two sentences. The team gives a thumbs up or down, and the lead reads the line that works. Next line, next rep. Six or seven lines fit in 15 minutes, twice a week. Use what the team fumbled last week as the lines: a seller who went quiet, a price question, a spouse who wasn't on the call. Keep a running list in the team chat so anyone can add one.
+How do you score a seller call?
+Listening to calls helps most when every call is judged the same way. Give each of seven skills a 0, 1 or 2, where 0 means the rep didn't do it, 1 partly and 2 they did it. Leave a skill blank if the call never got that far. Score what was said on the call, not the person.
+Opening. Did they say who they are and why they're calling, ask if now is OK, and then stop talking?
+Why they sell. Did they ask why the seller wants to sell, and then ask a second "tell me more"?
+Timeline. Did they ask when the seller wants to be out, and what happens if it takes longer?
+House condition. Did they let the seller walk through the house and find what a buyer would fix first?
+Holding off on price. Did they hold the number until the house and timeline were clear, and stay calm when pushed?
+Listening. Did they repeat back one thing the seller said and let silence sit for a few seconds?
+Setting the next step. Did the call end with a day and a time, and was it in the CRM before the next call?
+The free seller call scorecard template is a Google Sheets or Excel file that works out each rep's average and weakest skill.
 What to check at day 30
 Every lead they touched has a next step with a date.
 Their notes answer the four questions without a follow-up call.
 They book visits with a name and a time, not "someone will call you".
 They can say what they'd do differently on their worst call this month.
-Want this on one page to print? Use the new lead manager checklist .
+One-page checklist, day 1 to day 30
+Before day 1: logins for the CRM, the dialer and the team chat; the call window and team rules written down in one place; a buddy picked for live calls in week 1.
+Week 1: practice calls finished before the first live lead; first live calls with the buddy listening; notes for the closer reviewed each day.
+Weeks 2 to 4: owns a small list with a dated next step on every lead; two 15-minute huddles a week; a short weekly check-in with the team lead.
+Day 30: the team lead reviews 3 of their calls; agree on one skill to work on next month.
 Related guides
 Want your new reps to practice this before a live lead?
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
