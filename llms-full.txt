@@ -416,6 +416,40 @@ New-hire setup is part of Ongoing Support & Development, a monthly retainer with
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
+## Assignment vs Double Close Calculator for Wholesalers
+URL: https://amrmagdy.com/assignment-vs-double-close-calculator
+
+Assignment vs double close calculator.
+Should you assign the contract or double close? Enter your contract price, the end buyer's price and your costs for each route to see what you actually keep, and how big the spread has to be before a double close is worth it.
+The formula
+Spread = end buyer's price − your contract price
+Assignment: you keep = spread − assignment costs
+Double close: you keep = spread − purchase closing costs − resale closing costs − transactional funding
+Break-even: a double close only pays off when you could not assign, or when assigning would cost you the deal
+Worked example
+You have a house under contract at $120,000 and a buyer at $140,000: a $20,000 spread. Assigning costs $500, so you keep $19,500. A double close adds $2,500 and $2,500 of closing costs plus 1.5% transactional funding ($1,800), so you keep $13,200, which is $6,300 less.
+Questions
+What is the difference between an assignment and a double close?
+With an assignment you sell your rights in the purchase contract to the end buyer for a fee, and there is one closing. With a double close you actually buy the property and resell it, usually the same day, so there are two closings and two sets of costs.
+When is a double close better?
+When the contract cannot be assigned, when the seller or buyer would object to the size of the fee, or when a lender or the end buyer's financing does not allow assignments. It costs more, so it is a tool for protecting the deal, not for raising the profit.
+What is transactional funding?
+A short-term loan that funds your purchase in a double close and is repaid from the end buyer's funds the same day. Lenders usually charge a percentage of the purchase price, sometimes with a minimum fee. Get a quote before you count on it.
+Is wholesaling by assignment legal everywhere?
+Rules differ by US state and change over time. Several states now require disclosure, a license or registration for certain wholesaling activity. Check the current rules in your state, and in Canada check your provincial regulator, before you assign a contract.
+How do I track fees by exit route?
+Record the exit type (assignment or double close), the spread and every cost on the deal record in your CRM. Then you can report net fee per deal by exit route and by lead source, not just the headline number.
+Related free tools
+Wholesale deal analyzer · Cost per deal by lead source · Deal Leak Score · Assignment fee guide · Double closing costs · All free tools
+Last updated October 2026. For planning only, not financial, tax or legal advice. Check figures with your lender, accountant or lawyer.
+Add this calculator to your site
+Free to embed on your blog or investor site. Copy the code below.
+Want these numbers on every deal in your CRM?
+I build Salesforce for real estate investors and wholesalers with the underwriting on the record: the inputs as fields, the results as formulas, and a weekly report leadership actually reads. Start with a free 15-minute call, or connect your CRM to Climbmark free.
+On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
 ## Best CRM for Wholesalers (2026): 11 Compared by Team Size
 URL: https://amrmagdy.com/best-crm-for-wholesalers
 
@@ -904,6 +938,43 @@ Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
+## Cash Buyers List Template for Wholesalers (Free CSV)
+URL: https://amrmagdy.com/cash-buyers-list-template
+
+Cash buyers list template for wholesalers.
+A cash buyers list works when every buyer's buy box is saved as fields, not buried in texts and DMs. Then each new deal goes to the 10 buyers who fit its area, price, property type and rehab level, instead of a blast to everyone. Download the free template below and fill it once per buyer. To find the buyers in the first place and verify them, see how to find cash buyers for wholesale deals .
+Download the CSV template Opens in Google Sheets, Excel or any CRM import.
+Running your deals in GoHighLevel or Salesforce? See which of your lead sources turned into fees over the last 13 weeks, once your fees are matched in setup. Connect your CRM free
+The fields to capture
+How to send each deal to the right buyers
+1. Filter: area matches, price between min and max, property type matches, rehab level matches
+2. Drop buyers who need vacant if the property is occupied
+3. Sort: last bought date (newest first), then reply rate
+4. Send to the top 10 first; widen only if nobody bites
+5. Log every send and every reply on the buyer
+Logging the sends and replies is what turns a list into data. After a few months you can see which buyers actually close, which sources produce them, and which deals got no interest because the price or area was wrong.
+Check the deal works for the buyer first
+A deal that leaves the buyer no margin sits no matter how good your list is. Run it through the free wholesale deal analyzer to see the buyer's all-in cost and profit after your fee before you send it.
+Questions
+What is a cash buyers list?
+A list of investors who buy properties, usually for cash or with short-term financing, that a wholesaler sends deals to. It is only useful if each buyer's buy box is saved as fields, so every deal goes to the buyers who actually fit.
+How many buyers do I need?
+Fewer than most people think, if they are the right ones. Ten active buyers who match your areas and price range and have bought recently are worth more than a thousand names that never reply.
+Where do cash buyers come from?
+Common sources are public records of recent cash purchases, title companies and closing attorneys who work with investors, local real estate investor association meetings, landlords in your target areas, and buyers who reply to your deal posts. Record the source on each buyer.
+How do I keep the list clean?
+Merge duplicates by phone and email, ask for fresh proof of funds when the date gets old, and move buyers who never reply after several matching deals off the main list instead of deleting them.
+Can I use this in a CRM?
+Yes. Each column becomes a field on a contact or buyer record. The free CRM field kit has the same buyer fields with picklist values and automation rules for Salesforce, REsimpli, Podio, HubSpot or a spreadsheet.
+Related free tools
+Dispositions in Salesforce · CRM field kit · Wholesale deal analyzer · Assignment vs double close · Best CRM for wholesalers · All free tools
+Last updated October 2026. The example rows in the CSV are made up; delete them before use.
+Want deals matched to buyers automatically?
+I build Salesforce for real estate investors and wholesalers: buyer records with buy boxes, deal-to-buyer matching, send and reply tracking, and a report of which buyers actually close. Start with a free 15-minute call, or connect your CRM to Climbmark free.
+On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
 ## Climbmark: your CRM already has the answers | Amr Magdy
 URL: https://amrmagdy.com/climbmark
 
@@ -1124,6 +1195,81 @@ RulesOfCivilProcedure.com: TCPA robocalls and texts . Statutory damages of $500 
 Salesforce Ben: Tips for working with campaign member statuses . Custom member statuses per campaign and the Responded flag
 Want to know how many sellers are sitting in your dead pile?
 Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
+## How to Find Cash Buyers for Wholesale Deals and Keep Them
+URL: https://amrmagdy.com/find-cash-buyers-for-wholesale-deals
+
+How to find cash buyers for wholesale deals: find them, verify them, keep them in the CRM
+Search for how to find cash buyers and you get the same list: a data tool, a real estate investor association, the MLS, auctions, a classified ad. Those are real places to find names. What the lists skip is everything after the name: a person who paid cash once is not yet a buyer for your deal, and a name in a spreadsheet nobody owns goes stale in a quarter. This guide covers where wholesalers find cash buyers, the checks that turn a name into a buyer you can send a deal to, the fields to record, and the rules that keep the list alive.
+Find buyers in six places: a data tool's cash buyer list, county deed and sales records, investor association meetings, agents and property managers who work with investors, auctions, and other wholesalers. Then verify each one before you count it: recent purchases in your price band and area, proof of funds, a stated buy box and a working phone or email. Record source, buy box, verification date and owner in the CRM, send only matching deals, and retire buyers who stop answering.
+Why is a name not a buyer?
+"Cash buyer" is a label, not a promise. A tool marks someone who paid cash for a property. It does not know whether they want your deal.
+Buy boxes differ. A flipper who buys $180,000 three-bedrooms in two zip codes is no use for a $60,000 duplex across the county.
+Lists decay. Investors change markets, run out of funds or stop answering. A list nobody maintains is a list of the people who used to buy.
+The cost of a bad list shows up late. You send the deal to 200 names, get no offers and lose days on a contract with a closing date. The fix is a smaller list you know.
+Where do wholesalers find cash buyers?
+Source | What you get | What to check
+A data tool's cash buyer list | Recent cash purchasers in an area, often with skip-traced contact details. PropStream offers a "Cash Buyers" lead list, and Propwire has a "Cash Buyers" lead type. A team with a developer can pull the same kind of list itself from recorded sales through a property data API such as BatchData's | Verify each name; tool data can be out of date and phone numbers can be wrong
+County deed and sales records | Who bought what, when and whether it looks like an investor (an LLC, no mortgage recorded) | Access and format vary by county; match names to a real person
+Real estate investor association (REIA) meetings | Active local buyers you can meet and qualify in person | Ask for the buy box and a recent purchase, not just a card
+Agents and property managers | Agents who sell to investors and managers whose owners want more properties | Ask which of their owners buy, and let the agent or manager make the introduction
+Auctions | People who buy and pay quickly, in person | Local rules apply; many auction buyers are present for one deal only
+Other wholesalers | Shared buyers, joint deals, and a view of what is selling | Agree who owns the relationship before you share a name
+Online groups and classifieds | Wide reach for little cost | Check each group's rules on posting; expect a lot of people who are not buyers
+The tool vendors' own guides describe the same set. PropStream's guide lists in-person networking, online groups, public records, classified ads and its own lead list; Propwire's lists the lead type, investor associations, the MLS, property managers, auctions and classifieds (links under Sources).
+How do you verify a buyer before you count them?
+Recent purchases. At least one purchase in the last six to twelve months in your area, and the address and price in the record. Your own window may be shorter or longer.
+Price band and property type. Which kinds of deals they bought, not which they say they like.
+Funds. Ask for proof of funds or a lender letter once they're serious, and note the date you saw it. Funds change.
+Buy box in their words. Areas, condition they'll take, how fast they close, whether they take assignments or only direct purchases.
+A live contact. A call or email that gets an answer, with the consent you need for texting. Record the date you reached them.
+Until a buyer passes at least the first and last checks, keep the record as "unverified" and out of deal sends. A shorter list of verified buyers does more than a long list of names.
+What should the CRM record about each buyer?
+Who: person and entity, phone, email, preferred contact method and time, consent to be texted, with the date.
+Source: where you found them and who found them. This is how you learn which source brings buyers who close.
+Buy box: markets or zip codes, property types, price range, condition tolerance, funding type (cash, hard money) and closing speed.
+Verification: status (unverified, verified, retired), date, last purchase seen with address and price, proof of funds seen with date.
+Activity: deals sent, deals they offered on, deals they closed on with you, last contact date, owner.
+Do not send flag and the reason, so a buyer who asked to stop is never emailed again.
+The fields are the same ones the cash buyers list template starts from; the matching and sending are covered in wholesale dispositions in Salesforce .
+What about duplicates and LLC names?
+Investors buy in the names of LLCs, and the same investor can appear under three entities and two phone numbers. Match on phone, email and mailing address before you match on name, and keep the person as the record that owns the entities. It is the same problem as duplicate sellers : a buyer split across records gets the same deal three times and has no history.
+How do you keep the list alive?
+Send only matching deals. A buyer who gets ten deals that don't fit stops reading the eleventh.
+Tier by results, not by hope. Buyers who closed with you first, buyers who offered next, verified buyers who haven't offered after that.
+Track response. Record which deals a buyer opened, answered or ignored.
+Retire on a rule. For example, no response to five matching deals in a row moves a buyer to "retired", not deleted.
+Re-verify on a schedule. A quarterly check of the top tier, so proof of funds and buy box are current.
+Respect the channel rules. Calls, texts and emails to buyers are marketing contact too, so consent, opt-outs and do-not-call rules still apply. This is information, not legal advice.
+Which numbers should you watch?
+Verified buyers by market and by price band, so you can see where you have no one to send a deal to.
+Buyers by source, and closings by source.
+Deals sent per buyer and offers per deal sent.
+Days from contract to first offer, which feeds your assignment fee and your risk on a short closing window.
+If a market has strong seller flow and a thin buyer list, fix the buyer side before you buy more leads.
+Questions
+How do I find cash buyers for wholesale deals?
+Use a data tool's cash buyer list, county deed and sales records, investor association meetings, agents and property managers who work with investors, auctions and other wholesalers. Then verify each buyer's recent purchases, price band, funds and buy box before you count them.
+How do I know if a cash buyer is real?
+Check at least one purchase in your area in the last six to twelve months, ask for proof of funds or a lender letter, get their buy box in their own words and confirm a working phone or email. Record each check and its date in the CRM.
+What should be in a cash buyers list?
+Contact and consent, source, buy box (areas, property types, price range, condition, funding, closing speed), verification status and date, last purchase seen, deals sent and closed, last contact and a do-not-send flag.
+Is a cash buyers list from a tool enough?
+It is a starting list of names. Tools mark recent cash purchasers, but they don't know whether someone wants your deal, so verify each name, record the buy box and keep only matching deals going out.
+How many cash buyers do I need?
+There is no standard number. What matters is verified buyers for each market and price band you buy in. If a deal in a band has no one to send it to, that band is where to build next.
+How do I stop buyers getting deals that don't fit?
+Record each buyer's buy box in fields, match each deal to them by area, type and price, and send only matches. Retire buyers who stop answering matching deals so the list stays small and accurate.
+Related guides
+Sources
+Tool features were read from the vendors' own pages on October 30, 2026 and change; check them before you buy. PropStream, Propwire and BatchData are examples, not recommendations. Compliance notes are information, not legal advice.
+PropStream: How to find cash buyers for wholesaling . Five ways: in-person networking, online groups, public records, classified ads and its Cash Buyers lead list; nurturing buyers
+Propwire: Ways to find cash buyers for wholesale deals . Cash Buyers lead type, REIA networking, MLS, property managers, auctions, classifieds
+BatchData: How to find cash buyers for a property using an API . Pulling repeat buyers from recorded sales with a property data API, grouping one investor's LLCs, and the caution that a past cash deal does not prove funds today (read December 2, 2026)
+Want a buyer list that sends the right deal to the right buyer?
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
