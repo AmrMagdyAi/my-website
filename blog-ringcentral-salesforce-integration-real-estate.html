@@ -8,7 +8,7 @@
 <script src="assets/consent.js" defer></script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!window.gtag)return;var h=a.getAttribute('href')||'';if(h.indexOf('wa.me')>-1)gtag('event','generate_lead',{method:'whatsapp'});else if(h.indexOf('mailto:')===0)gtag('event','generate_lead',{method:'email'});else if(h.indexOf('#contact')>-1)gtag('event','cta_contact_click');else if(h.indexOf('climbmark')>-1)gtag('event','cta_climbmark_click');else if(h.indexOf('salesforce-health-check')>-1)gtag('event','cta_healthcheck_click');});</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="robots" content="noindex, follow">
 <title>RingCentral to Salesforce Call Sync with Apex</title>
 <meta name="description" content="Build a daily RingCentral call log sync into Salesforce Tasks with Apex: the design, the code structure and the lessons from a real estate rollout.">
 <link rel="canonical" href="https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate">
