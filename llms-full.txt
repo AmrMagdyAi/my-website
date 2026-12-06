@@ -3987,9 +3987,22 @@ Keep the old tool open read-only so reps can look up history, not create records
 Every morning for two weeks, run two counts: new leads in Salesforce yesterday, new records in the old tool yesterday. The second number should be zero.
 If it isn't, find the source and move it that day.
 Compare the Monday numbers from both systems for the first month. Where they differ, one of them is missing data.
+Leaving Podio: the 10-step checklist
+Leaving Podio is mostly a data decision, not a software one. Decide what history you keep, carry lead source through to every closed deal, plan for what Podio's Excel export leaves out, and test with 50 records before you move the rest. Your options are to rebuild in Podio (cheapest when the team knows it and the problems are messy fields and missing automations), move to an investor CRM, or move to Salesforce. I build on Salesforce, so weigh my view with that in mind.
+List every app, field and automation in the workspace.
+Decide what moves: open leads, active deals, buyers, closed deals with source.
+Map each field to the new system; fix picklists and drop unused fields.
+Keep lead source, created date and closed date on every record.
+Export each app (Excel export, filtered batches above 20,000 items).
+Plan separately for comments, files and tasks, which are not in the export.
+Merge duplicate sellers by phone and email.
+Import 50 records, check them with the team, fix the mapping.
+Move the rest, reconnect phone, text and web forms, then cut over.
+Keep Podio read-only for 30 days and compare Monday numbers in both.
+Export details are from Podio's help page on exporting to Excel (checked October 2026): an export from the first All items view includes all fields plus created on, created by and tags; images, files, tasks, comments and activity are not included; each export is capped at 20,000 items.
 Questions
 Should I switch from Podio to Salesforce?
-Switch if your team has outgrown what Podio can report or automate without a consultant, and you have someone to own the new system. Stay, or rebuild Podio, if the team knows it and the problems are messy fields and missing automations. The checklist on the moving off Podio page covers that choice.
+Switch if your team has outgrown what Podio can report or automate without a consultant, and you have someone to own the new system. Stay, or rebuild Podio, if the team knows it and the problems are messy fields and missing automations. The checklist on the leaving Podio page covers that choice.
 Is REsimpli or Salesforce better for a wholesaler?
 REsimpli is the better fit for a small team that wants dialer, list stacking, skip tracing and direct mail in one box with no admin. Salesforce fits a larger team with its own process, several markets, or reporting REsimpli can't produce. Many teams that switch keep their dialer and data vendors and connect them to Salesforce.
 Can I keep GoHighLevel and add Salesforce?
@@ -4002,8 +4015,14 @@ How do I avoid losing leads during the switch?
 Pick one cutover day for new leads, move every web form and phone number on that day, and run a daily check for two weeks: leads created in each system yesterday. If the old system got any, a source was missed.
 What is the field mapping template?
 A free CSV with about 50 rows: typical fields in Podio, REsimpli, GoHighLevel, Follow Up Boss, CarrotCRM and spreadsheets, the Salesforce object and field each one maps to, and what usually breaks. Open it in Excel or Google Sheets and add a column for your own field names.
+What does a Podio Excel export include?
+Per the Podio help page, an export from the first All items view includes all app fields plus metadata such as created on, created by and tags. Images, files, tasks, comments and activity are not included, and each export is capped at 20,000 items, so larger apps are exported in filtered batches.
+How do I keep comments and call notes when I leave Podio?
+They are not in the Excel export, so plan for them separately: decide which notes matter (often only open deals and active sellers), and move those through the Podio API or by hand. Archive the rest as a read-only export.
+Should I rebuild in Podio instead of switching?
+Sometimes yes. If the team knows Podio and the problems are messy fields and missing automations, a clean rebuild is often the cheapest fix. Switch when the team has outgrown what Podio can report or automate without a consultant.
 Related
-Salesforce for real estate investors · Moving off Podio checklist · Salesforce vs Podio · CRM field kit · Wholesaling CRM checklist · 12 Salesforce features investor orgs don't use
+Salesforce for real estate investors · Leaving Podio checklist · Salesforce vs Podio · CRM field kit · Salesforce features for real estate investors
 Vendor prices and export details checked on each vendor's own site on October 20, 2026. Podio, REsimpli, CarrotCRM, InvestorFuse, GoHighLevel, Follow Up Boss and Salesforce are trademarks of their owners; this page is independent. I build Salesforce for investors, so weigh my view with that in mind.
 Switch or stay?
 Send me your current tool, team size and the one thing it can't do. On a free 15-minute call I'll tell you whether to switch, rebuild, or stay, and what the move would involve.
