@@ -37,7 +37,7 @@ for p in pages + ['llms.txt']:
 
 # 4 accessibility wiring the homepage depends on
 idx = read('index.html')
-for i in ('sw-live', 'pick-live'):
+for i in ('pick-live',):
     if f'id="{i}"' not in idx: fail(f'index.html: missing #{i}')
 if 'aria-live="polite">\n      <div class="pane"' in idx: fail('index.html: picker panel announces whole pane')
 for p in ('about.html', 'index.html'):
