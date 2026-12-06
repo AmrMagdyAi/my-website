@@ -1,7 +1,7 @@
 /*
  * styles.css: the guide, tool and blog pages (every page not on assets/site.css)
- * Same look as the main site's "Before & After" design (assets/site.css): DM Serif Display + DM Sans,
- * paper and ink, teal for the fix, rose for the leak, the same header, footer and phone bar.
+ * The ledger system (Dec 2026): Inter, ink and paper, one teal accent; see the ledger block at the end of this file.
+ * Older rules above it stay for the pages' own <style> blocks; the ledger block wins where they overlap.
  * The older names (--sf, --gold, --navy, --txt...) stay because each page's own <style> uses them;
  * they point at the main site's palette below. scripts/guide_look.py keeps the pages' markup in line.
  */
@@ -297,3 +297,99 @@ body:has(main.tm .band-h){overflow-x:clip}
 /* One line and one button to the free Money by source look on climbmark.com (growth war room move 6, Nov 25 2026). */
 .cm-look { margin:18px 0 6px; padding:14px 16px; border-left:3px solid var(--teal); display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; max-width:46em; }
 .cm-look a { font-weight:600; }
+
+/* ledger:start ─────────────────────────────────────────────────────────────────────────────────────
+   The ledger system (Dec 2026 rebuild): one sans family, ink and paper with one teal accent, one button
+   shape, one spacing scale. The source is this block in styles.css; scripts/ledger_sync.py copies it
+   into assets/site.css and tests/check_site.py fails if the two copies differ. Edit it here only.
+   Plan: amr-growth-docs shared/project-files/amrmagdy-site/rebuild-2026-12-06/PLAN.md */
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2')}
+/* headings: the same file under its own name, declared 600 to 700, so any heading rule still asking for 400 (left from the old one-weight serif) renders semibold */
+@font-face{font-family:'Inter Head';font-style:normal;font-weight:600 700;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2')}
+@font-face{font-family:'Inter Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:107.1%;ascent-override:90.4%;descent-override:22.5%;line-gap-override:0%}
+:root{
+  --bg:#f6f5f1; --paper:#ffffff; --sunk:#efede7; --ink:#0f1a2a; --ink2:#3d4757; --ink3:#5b6574; --line:#e3e0d8; --line2:#cfcabf; --ctl:#8a8e95;
+  --rose:#a8574f; --rose-ink:#8a3f38; --rose-soft:#f6e9e6; --rose-line:#e3c3bd;
+  --teal:#0f766e; --teal-ink:#0b5c56; --teal-soft:#e3f0ec; --teal-line:#a9d3cb;
+  --on-accent:#ffffff; --band:#0f1a2a; --band-ink:#f3f2ee; --band-ink2:#b6bfcb; --band-line:rgba(243,242,238,.32);
+  --shadow:0 1px 2px rgba(15,26,42,.05),0 12px 32px -16px rgba(15,26,42,.22);
+  --shadow-sm:0 1px 2px rgba(15,26,42,.05),0 6px 16px -10px rgba(15,26,42,.18);
+  --f-head:'Inter Head','Inter Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-body:'Inter','Inter Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --r-btn:10px; --r-card:14px; --top-h:64px;
+  --t-xs:.8125rem; --t-sm:.9375rem; --t-md:1.0625rem; --t-lg:1.25rem; --t-xl:1.5rem; --t-2xl:2rem; --t-3xl:clamp(2rem,4.4vw,2.75rem); --t-4xl:clamp(2.25rem,5.6vw,3.5rem);
+}
+:root[data-theme="dark"],[data-theme="dark"]{
+  --bg:#0b131f; --paper:#111b2a; --sunk:#0e1724; --ink:#eef1f5; --ink2:#c3cad4; --ink3:#9aa4b1; --line:#1f2a3a; --line2:#2f3c4f; --ctl:#5f6c7e;
+  --rose:#e0a39c; --rose-ink:#f0c0ba; --rose-soft:#2f1e22; --rose-line:#5a3a3c;
+  --teal:#4fc4b6; --teal-ink:#93e1d6; --teal-soft:#0f2b2c; --teal-line:#21595a;
+  --on-accent:#05201d; --band:#070e18; --band-ink:#eef1f5; --band-ink2:#aab4c1; --band-line:rgba(238,241,245,.28);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 32px -16px rgba(0,0,0,.7);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 8px 18px -10px rgba(0,0,0,.6);
+}
+body{font-family:var(--f-body);font-optical-sizing:auto;font-feature-settings:'cv11','ss01';letter-spacing:-.006em}
+h1,h2,h3,h4,.ttl{font-family:var(--f-head);font-weight:650;letter-spacing:-.022em;font-synthesis:none}
+h1{line-height:1.1}
+h2,h3,h4{line-height:1.2}
+body :is(h1,h2,h3,.ttl) em{font-style:normal;font-weight:inherit}
+table,.kv,.num,[class*="stat"]{font-variant-numeric:tabular-nums}
+::selection{background:var(--teal-soft);color:var(--ink)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+
+/* header: sticky, a hairline under it, the book button filled */
+html{scroll-padding-top:80px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.top>.wrap,.top .wrap{min-height:var(--top-h);max-width:1160px;gap:24px}
+.brand{padding:4px 0;line-height:1.2}
+.brand b{font:650 1.0625rem/1.2 var(--f-head);letter-spacing:-.015em;color:var(--ink)}
+.brand span{font-size:var(--t-xs);color:var(--ink3);letter-spacing:0}
+.nav{gap:26px;font-size:var(--t-sm)}
+.nav a{color:var(--ink2);font-weight:500}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--ink)}
+.icon-btn{border-radius:var(--r-btn);border-color:var(--line2);min-width:40px;min-height:40px}
+.top-act .btn.ghost{background:var(--teal);border-color:var(--teal);color:var(--on-accent)}
+.top-act .btn.ghost:hover{background:var(--teal-ink);border-color:var(--teal-ink);color:var(--on-accent)}
+@media (max-width:900px){
+  .nav{background:var(--paper);box-shadow:var(--shadow);font-size:var(--t-md)}
+  .nav a{padding:14px 2px}
+  .nav .nav-cta{justify-content:center}
+  .icon-btn{min-width:44px;min-height:44px}
+}
+
+/* buttons: one shape for every action. Chips and tags stay round; actions don't */
+.btn{min-height:48px;padding:0 22px;border-radius:var(--r-btn);border-width:1.5px;font:600 1rem/1.2 var(--f-body);letter-spacing:-.005em;transition:background-color .15s,border-color .15s,color .15s,transform .06s}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{border-color:var(--line2);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn.sm{min-height:40px;padding:0 16px;font-size:var(--t-sm)}
+@media (max-width:760px){.btn.sm{min-height:44px}}
+.mcta a{border-radius:var(--r-btn);border-width:1.5px}
+.mcta .g{border-color:var(--line2)}
+
+/* small labels: no dot, one quiet colour */
+.eyebrow,.kicker{font:600 var(--t-xs)/1.4 var(--f-body);letter-spacing:.06em;color:var(--teal-ink)}
+.eyebrow::before{display:none}
+.tag{font:600 .6875rem/1.3 var(--f-body);letter-spacing:.06em}
+.co{border-radius:0 var(--r-btn) var(--r-btn) 0}
+
+/* footer: calmer, and every link is a 44px target on a phone */
+.foot{background:var(--sunk);border-top:1px solid var(--line);font-size:var(--t-sm);padding:56px 0 32px}
+.foot-brand b{font:650 1.0625rem/1.3 var(--f-head);letter-spacing:-.015em}
+.foot h2{font:600 var(--t-xs)/1.3 var(--f-body);letter-spacing:.06em;color:var(--ink3)}
+.foot .base{font-size:var(--t-xs)}
+@media (max-width:760px){.foot li a{padding:10px 0}.foot .base{flex-direction:column}}
+/* ledger:end */
+
+/* ledger, guide pages only: the dark header band in navy, flat, no glow and no stripe */
+.band-h{color:var(--band-ink)}
+.band-h::before{background-color:#0f1a2a;background-image:radial-gradient(rgba(243,242,238,.06) 1px,transparent 1.2px);background-size:24px 24px}
+.band-h::after,div.ah::after{display:none}
+.band-h .eyebrow{color:#9fd8cf}
+.band-h h1{color:#f3f2ee;font-weight:650}
+.band-h h1 em,.pg .band-h h1 em{color:#7fd6ca!important}
+.band-h .obj .tile{transform:none;border-radius:20px;background:#f6f5f1;box-shadow:0 24px 40px -24px rgba(0,0,0,.7)}
+.band-h .obj .tile svg{color:#3d4757}
+.band-h .obj .bdg{box-shadow:0 0 0 6px #0f1a2a}
+.band-h .obj.r{--og:none}
+div.ah{background-color:#0f1a2a;background-image:radial-gradient(rgba(243,242,238,.06) 1px,transparent 1.2px);background-size:24px 24px}
+main.pg:not(:has(.band-h)){padding-top:32px}

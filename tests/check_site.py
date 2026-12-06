@@ -57,6 +57,11 @@ import subprocess
 r = subprocess.run(['node', 'tests/booking.test.js'], capture_output=True, text=True)
 if r.returncode: fail('booking.test.js failed: ' + (r.stderr or r.stdout)[-300:])
 
+# 8 the ledger design block is the same in styles.css and assets/site.css (scripts/ledger_sync.py copies it)
+_lp = re.compile(r'/\* ledger:start.*?/\* ledger:end \*/', re.S)
+_a, _b = _lp.search(read('styles.css')), _lp.search(read('assets/site.css'))
+if not _a or not _b or _a.group(0) != _b.group(0): fail('ledger block differs between styles.css and assets/site.css: run python3 scripts/ledger_sync.py')
+
 if errs:
     print('\n'.join(errs[:60])); print(f'{len(errs)} problem(s)'); sys.exit(1)
 print(f'ok: {len(pages)} pages, {len(indexable)} indexable')
