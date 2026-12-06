@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-03
+> Generated: 2026-12-06
 
 
 ---
@@ -2696,7 +2696,7 @@ For real estate investors, the Salesforce features that pay off are custom objec
 The Salesforce features that matter most to investors aren’t the AI headlines. They’re custom objects (Property, Offer, Buyer), Flow automation, validation rules , assignment rules and reports .
 Starter allows 0 custom objects , so it can’t hold a Property or Offer object. Professional allows 50 and only 5 flows; Enterprise allows 200 objects and 2,000 active flows. source · source · source
 Each feature below has what it does, how a wholesaling or investing team uses it, and the edition or limit to know, linked to Salesforce’s own documentation.
-Jump to: Data model Automation Routing Data quality Reporting Outreach Mobile Portals AI Security Import By edition
+Jump to: Data model Automation Routing Data quality Reporting Outreach Mobile Portals AI Security Import Often unused By edition
 Can Salesforce model properties, offers and buyers?
 Yes, with custom objects and relationships. This is the biggest difference from most investor CRMs, which give you a fixed lead-and-deal structure.
 Custom objects
@@ -2791,6 +2791,29 @@ What it does: Browser-based import for leads, contacts, accounts and custom obje
 Data Loader
 What it does: Desktop tool for large imports, updates and exports. In real estate: Lists over 50,000 rows, or a full migration from Podio or another CRM. Edition / limit: Enterprise and up by default; uses the API, which is an add-on for Professional. source · API editions
 Moving from another CRM: switching to Salesforce from Podio, REsimpli or GoHighLevel · moving off Podio .
+Which Salesforce features do investor teams leave unused?
+Most investor teams on Salesforce use leads, opportunities, a few reports and a couple of flows. The six features below are already in many of the editions teams pay for, and each one closes a specific leak. Under each is a quick way to see if your org uses it.
+Scheduled paths in record-triggered flows
+What it does: A flow that waits, then acts: 3 days after the last call, 2 days before a deadline. In real estate: Follow-up tasks at 3, 14 and 45 days after the last conversation, which push themselves back when a rep logs a new call. Also a task to the coordinator 2 days before the inspection period ends. Edition / limit: Counts against the same flow allocation as any other flow. Paths that already ran don’t fire again, and a failed path retries a few times before it gives up, so check failed flow interviews in Setup. source Check your org: Setup > Flows, then open your Lead flows. If none has a Scheduled Paths section in the Start element, you’re not using it.
+Omni-Channel routing for leads
+What it does: Pushes leads from a shared queue to the next available rep, by capacity and skill. In real estate: A shared seller-lead queue hands each new lead to a rep who is online and under their limit, and can prefer the rep who covers that market. Edition / limit: Edition and licensing for lead routing aren’t stated on the Help pages checked, so confirm with your Salesforce rep before you plan on it. Routing happens once: if a field changes after a lead is routed, it isn’t routed again. source Check your org: Setup > Omni-Channel Settings. If it’s off, or on with no routing configuration for Lead, you’re not using it.
+Custom notifications from Flow
+What it does: A push alert on a rep’s phone, sent by a flow. In real estate: A seller call is missed: the lead owner gets a phone notification with the seller’s name and a link to the record, plus a callback task due in 10 minutes. Edition / limit: Essentials, Professional, Enterprise and Unlimited. The limit is 10,000 notifications per org per hour, and extras are dropped, not queued. Mobile push is turned on separately. source Check your org: Setup > Notification Builder. If the list of custom notification types is empty, you’re not using it. Full setup: missed call alerts in Salesforce .
+Dynamic Actions
+What it does: Buttons that appear only when they matter. It is the companion to Dynamic Forms, which does the same for fields. In real estate: The “Send to buyers” button shows only when the deal is ready for dispositions. Edition / limit: Works on desktop and mobile for custom objects, but on desktop only for standard objects like Opportunity. source Check your org: Open the record page in Lightning App Builder. If you see one big “Record Detail” component, you’re still on page layouts.
+Setup Audit Trail
+What it does: A log of who changed the setup, next to field history, which logs who changed a record. In real estate: It shows who edited a flow before it broke. Edition / limit: Downloads cover 180 days, then the records are deleted, so download it monthly. Check your org: Setup > View Setup Audit Trail. If nobody on the team has opened it, setup changes aren’t being reviewed.
+HTTP Callout in Flow
+What it does: Calls another tool’s API from a flow, without code or Zapier. In real estate: Send a new seller lead to your texting tool, or pull property facts from a data provider onto the Property record, inside Salesforce instead of a chain of Zaps. Edition / limit: The edition isn’t stated on the Help page, so confirm with your Salesforce rep. Log failures to a field or a task so a broken key doesn’t fail silently. source Check your org: Setup > Named Credentials. If it’s empty and you pay for Zapier, there is probably a Zap that could be a flow.
+Quick checks for features covered earlier on this page:
+Duplicate rules. Setup > Duplicate Rules. If only the standard rules are active and nobody changed them, they don’t know about property addresses.
+Path. Open any deal. If the stage bar has no “Key Fields” or “Guidance for Success” panel, the path is there but empty.
+Screen flows. Setup > Flows, filter Type = Screen Flow. If the list is empty, seller intake still happens in free text.
+Field history. Open a deal and look for a History related list. If it’s missing or empty, nobody is tracking changes.
+Joined reports and subscriptions. Reports tab, filter by format. If there are no joined reports and nobody gets a Monday email, the owner is building ROI in a spreadsheet.
+Flow approvals. Setup > Approval Processes and Setup > Flows. If neither has anything on Opportunity, offers above MAO are approved over text messages.
+Einstein Conversation Insights. Setup > Einstein Conversation Insights. If it’s off, the call recordings you already pay for aren’t searchable in Salesforce.
+What to turn on first: duplicate rules and the missed-call notification. They are quick to set up and stop two common leaks: two reps calling the same seller, and voicemails nobody calls back.
 Which features are in which edition?
 Feature | Starter | Professional | Enterprise | Unlimited
 Custom objects | 0 | 50 | 200 | 2,000
@@ -2815,6 +2838,10 @@ Can I track who changed a lead’s stage in Salesforce?
 Yes. Field history tracking records the old value, new value, user and time for up to 20 fields per object, kept 18 months in the interface without Field Audit Trail.
 Does Salesforce work offline for driving for dollars?
 The mobile app caches recent records and Offline Edit lets users create and edit records offline, syncing when the device reconnects.
+What should an investor team turn on first in Salesforce?
+Duplicate rules and a missed-call notification. They are quick to set up and stop two common leaks: two reps calling the same seller, and voicemails nobody calls back.
+Do I need a developer to set up these Salesforce features?
+No. They are configuration in Flow Builder, Lightning App Builder and Setup. You need someone with admin access who understands your process, and a sandbox or test records before you switch anything on.
 Sources
 Salesforce Help: Flow types
 Salesforce Help: Professional Edition allocations
@@ -2863,7 +2890,7 @@ Salesforce Help: Slack actions in Flow
 Salesforce Developers: API supported editions
 Related
 Salesforce integrations for investors · Which edition you need · Salesforce vs investor CRMs · Is Salesforce worth it for investors? · Real estate CRM guide · CRM glossary
-Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
+Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want these features set up around your process?
 I build Salesforce for real estate investors and wholesalers: Property, Offer and Buyer objects, follow-up automation, routing and the reports your Monday meeting needs. Start with a free 15-minute call, or connect your CRM to Climbmark free.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
