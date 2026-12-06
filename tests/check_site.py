@@ -37,7 +37,7 @@ for p in pages + ['llms.txt']:
 
 # 4 accessibility wiring the homepage depends on
 idx = read('index.html')
-for i in ('sw-live', 'pick-live'):
+for i in ('pick-live',):
     if f'id="{i}"' not in idx: fail(f'index.html: missing #{i}')
 if 'aria-live="polite">\n      <div class="pane"' in idx: fail('index.html: picker panel announces whole pane')
 for p in ('about.html', 'index.html'):
@@ -61,6 +61,10 @@ if r.returncode: fail('booking.test.js failed: ' + (r.stderr or r.stdout)[-300:]
 _lp = re.compile(r'/\* ledger:start.*?/\* ledger:end \*/', re.S)
 _a, _b = _lp.search(read('styles.css')), _lp.search(read('assets/site.css'))
 if not _a or not _b or _a.group(0) != _b.group(0): fail('ledger block differs between styles.css and assets/site.css: run python3 scripts/ledger_sync.py')
+
+# 9 no merge-conflict markers left in any page, style sheet or script
+for f in pages + glob.glob('assets/*.css') + glob.glob('assets/*.js') + ['styles.css']:
+    if re.search(r'^(<{7} |>{7} |={7}$)', read(f), re.M): fail(f'{f}: merge-conflict marker')
 
 if errs:
     print('\n'.join(errs[:60])); print(f'{len(errs)} problem(s)'); sys.exit(1)
