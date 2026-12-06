@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Test Climbmark with Amr</title>
+<meta name="description" content="A guided test of Climbmark for a friend of Amr. Step by step, with what to check and a place to say what worked.">
+<style>
+:root{
+  --bg:#FAF8F3;--surface:#FFFFFF;--surface-2:#F3EFE6;--line:#E5E0D5;--line-strong:#CFC8BA;
+  --text:#16302B;--text-2:#4D4A42;--text-3:#676358;
+  --brand:#16302B;--accent:#E5A765;--accent-hover:#D9914A;--accent-text:#8C5318;--accent-soft:#F9EBDA;--focus:#C2762F;
+  --ok:#1A6B43;--ok-bg:#E3F1E9;--warn:#875606;--warn-bg:#F8ECD4;--bad:#B3372F;--bad-bg:#F7E1DE;--info:#2A5E8C;--info-bg:#E0EAF3;
+  --pick-bg:#EEF3F0;
+  --display:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --shadow:0 1px 0 rgba(22,48,43,.04),0 10px 28px -18px rgba(22,48,43,.26);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--body)}
+a{color:var(--accent-text);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.2}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{background:var(--brand);color:#F4F1EA;padding:14px 0}
+header.top .wrap{display:flex;align-items:center;gap:10px}
+.logo{width:30px;height:30px;border-radius:8px;background:#fff;display:grid;place-items:center;flex:none}
+.logo svg{width:18px;height:18px}
+.brandname{font-family:var(--display);font-weight:800;font-size:18px}
+.tag{margin-left:auto;font-size:13px;color:#B9C7C2}
+.hero{padding:28px 0 8px}
+.hero h1{font-size:clamp(26px,6vw,36px)}
+.hero p{color:var(--text-2);margin:10px 0 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;box-shadow:var(--shadow)}
+.card h2{font-size:20px;margin-bottom:8px}
+.muted{color:var(--text-3);font-size:14px}
+ul.tight{margin:6px 0 0;padding-left:20px}
+ul.tight li{margin:4px 0}
+.rules li{margin:6px 0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:start;margin-top:8px}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.chip.pass{background:var(--ok-bg);color:var(--ok)}
+.chip.fail{background:var(--bad-bg);color:var(--bad)}
+.chip.unsure{background:var(--warn-bg);color:var(--warn)}
+.chip.skip{background:var(--surface-2);color:var(--text-3)}
+label.f{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input[type=text],textarea,select{width:100%;font:inherit;padding:10px 12px;border:1px solid #8A8578;border-radius:10px;background:#fff;color:var(--text)}
+textarea{min-height:76px;resize:vertical}
+.progress{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.progress .row{display:flex;justify-content:space-between;font-size:13px;color:var(--text-2);margin-top:6px;gap:8px}
+.sec{margin-top:28px}
+.sec-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec-h h2{font-size:22px}
+.prio{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:6px}
+.p1{background:var(--bad-bg);color:var(--bad)}.p2{background:var(--warn-bg);color:var(--warn)}.p3{background:var(--info-bg);color:var(--info)}.p4{background:var(--surface-2);color:var(--text-3)}
+.sec-why{color:var(--text-2);margin:6px 0 0;font-size:15px}
+details.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:12px 0;box-shadow:var(--shadow)}
+details.step[open]{border-color:var(--line-strong)}
+details.step>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+details.step>summary::-webkit-details-marker{display:none}
+.num{flex:none;font-family:var(--display);font-weight:800;font-size:14px;background:var(--pick-bg);border-radius:8px;padding:4px 8px;min-width:42px;text-align:center}
+.st-title{font-weight:700;flex:1}
+.st-time{display:block;font-weight:400;font-size:13px;color:var(--text-3)}
+.st-state{flex:none}
+.body{padding:0 16px 16px}
+.body h3{font-size:15px;margin:14px 0 4px;font-family:var(--body);font-weight:700}
+.where{background:var(--pick-bg);border-radius:10px;padding:8px 12px;font-size:15px;margin-top:4px;word-break:break-word}
+.passbox{background:var(--ok-bg);border-radius:10px;padding:8px 12px 8px 4px}
+.passbox ul{margin:0}
+.tip{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:15px;margin-top:10px}
+.verdict{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.verdict button{font:inherit;font-weight:700;font-size:14px;padding:12px 4px;border-radius:10px;border:1.5px solid var(--line-strong);background:#fff;color:var(--text);cursor:pointer;min-height:48px}
+.verdict button[aria-pressed=true][data-v=pass]{background:var(--ok);border-color:var(--ok);color:#fff}
+.verdict button[aria-pressed=true][data-v=fail]{background:var(--bad);border-color:var(--bad);color:#fff}
+.verdict button[aria-pressed=true][data-v=unsure]{background:var(--warn);border-color:var(--warn);color:#fff}
+.verdict button[aria-pressed=true][data-v=skip]{background:var(--text-3);border-color:var(--text-3);color:#fff}
+.shots{margin-top:10px;font-size:14px}
+.shots input{font-size:14px;max-width:100%}
+.shotlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.shotlist figure{margin:0;position:relative}
+.shotlist img{width:72px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.shotlist button{position:absolute;top:-6px;right:-6px;width:26px;height:26px;border-radius:50%;border:none;background:var(--bad);color:#fff;font-weight:800;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:800;font-family:var(--display);padding:14px 20px;border-radius:12px;border:none;cursor:pointer;min-height:50px;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--brand)}
+.btn.primary:hover{background:var(--accent-hover)}
+.btn.dark{background:var(--brand);color:#fff}
+.btn.ghost{background:transparent;border:1.5px solid var(--line-strong);color:var(--text)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btns .btn{flex:1 1 220px}
+.note{font-size:14px;color:var(--text-2);margin-top:10px}
+.ok-msg{background:var(--ok-bg);color:var(--ok);border-radius:10px;padding:10px 12px;margin-top:12px;font-weight:600}
+.warn-msg{background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;margin-top:12px}
+.summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;text-align:center}
+.summary-grid div{background:var(--surface-2);border-radius:10px;padding:8px 4px;font-size:13px}
+.summary-grid b{display:block;font-size:22px;font-family:var(--display)}
+footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
+@media (max-width:420px){.verdict{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18h16" stroke="#16302B" stroke-width="2.4" stroke-linecap="round"/><path d="M6 14l5-5 3 3 5-6" fill="none" stroke="#C2762F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  <span class="brandname">Climbmark</span><span class="tag">Friend test</span>
+</div></header>
+
+<main id="main">
+<div class="wrap">
+  <section class="hero">
+    <h1>Help Amr test Climbmark</h1>
+    <p>Thanks for doing this. You don't need to be a tester. This page walks you through Climbmark one step at a time, tells you exactly what to tap, and what "working" looks like. You just say what happened.</p>
+  </section>
+
+  <div class="card">
+    <h2>What Climbmark is, in one line</h2>
+    <p style="margin:0">A web app for home-buying companies. Their callers practice tough calls out loud with an AI home seller, and the owner sees which marketing brings in deals, from the CRM they already use.</p>
+    <p class="muted" style="margin:8px 0 0">Pretend you own a small company that buys houses, with a few people calling homeowners. Judge everything from that seat.</p>
+  </div>
+
+  <div class="card">
+    <h2>Before you start</h2>
+    <ul class="tight rules">
+      <li><b>Time:</b> about 60 minutes for everything. Short on time? Do Part 1 and Part 2 (about 20 minutes) and send.</li>
+      <li><b>You need:</b> your phone, your own email, and a quiet spot for a voice call. A laptop helps for one step near the end.</li>
+      <li><b>Go in order.</b> The most important things are first.</li>
+      <li><b>Never pay.</b> When a card or payment screen opens, stop there and close it.</li>
+      <li><b>Use your own email.</b> Don't type anyone's real phone number or home address anywhere.</li>
+      <li><b>Don't connect a company's real CRM</b> unless it's your own and you're happy to.</li>
+      <li><b>Screenshot anything odd.</b> Add it to that step below with "Add screenshot".</li>
+      <li>Your answers stay on this phone until you press Send at the bottom. You can close the page and come back; it remembers where you were (same phone, same browser).</li>
+    </ul>
+    <h3 style="font-size:16px;margin:16px 0 4px">How to mark each step</h3>
+    <div class="legend">
+      <span class="chip pass">Pass</span><span>It worked and made sense to you.</span>
+      <span class="chip fail">Fail</span><span>Error, stuck, broken, wrong, or you couldn't work out what to do within about a minute.</span>
+      <span class="chip unsure">Not sure</span><span>It worked, but it was confusing, slow, looked odd, or you'd hesitate as an owner.</span>
+      <span class="chip skip">Skip</span><span>You couldn't do it. Say why in the box.</span>
+    </div>
+    <p class="note">For Fail and Not sure, one line on what you expected and what happened is the most useful thing you can give. Exact words of any error message help a lot.</p>
+  </div>
+
+  <div class="card" id="about-you">
+    <h2>About you and your device</h2>
+    <label class="f" for="t-name">Your first name</label>
+    <input type="text" id="t-name" autocomplete="given-name" maxlength="60">
+    <label class="f" for="t-device">Phone or computer you're using</label>
+    <input type="text" id="t-device" placeholder="e.g. iPhone 13, Samsung S22, Windows laptop" maxlength="80">
+    <label class="f" for="t-browser">Browser</label>
+    <select id="t-browser">
+      <option value="">Pick one</option>
+      <option>Safari</option><option>Chrome</option><option>Samsung Internet</option><option>Firefox</option><option>Edge</option><option>Other</option>
+    </select>
+  </div>
+</div>
+
+<div class="progress" aria-live="polite">
+  <div class="wrap">
+    <div class="bar" role="progressbar" aria-label="Steps answered" aria-valuemin="0" id="bar"><i></i></div>
+    <div class="row"><span id="prog-text">0 steps answered</span><a href="#send">Jump to Send</a></div>
+  </div>
+</div>
+
+<div class="wrap" id="plan"></div>
+
+<div class="wrap">
+  <section class="sec" id="final">
+    <div class="sec-h"><h2>Last: your honest take</h2><span class="prio p2">2 minutes</span></div>
+    <div class="card">
+      <label class="f" for="q-easy">From 1 (hard) to 10 (easy), how easy was Climbmark to use?</label>
+      <select id="q-easy"><option value="">Pick a number</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+      <label class="f" for="q-confusing">The single most confusing moment</label>
+      <textarea id="q-confusing" maxlength="1500"></textarea>
+      <label class="f" for="q-would">If you owned a house-buying company with 5 callers, would you try it? Why or why not?</label>
+      <textarea id="q-would" maxlength="1500"></textarea>
+      <label class="f" for="q-fake">Anything that felt slow, broken, fake or not trustworthy?</label>
+      <textarea id="q-fake" maxlength="1500"></textarea>
+      <label class="f" for="q-else">Anything else for Amr</label>
+      <textarea id="q-else" maxlength="1500"></textarea>
+    </div>
+  </section>
+
+  <section class="sec" id="send">
+    <div class="sec-h"><h2>Send your results to Amr</h2></div>
+    <div class="card">
+      <div class="summary-grid" id="sumgrid"></div>
+      <p class="note" id="send-hint">You can send any time, even half done. Steps you didn't touch are listed as not tested.</p>
+      <div class="btns">
+        <button type="button" class="btn primary" id="b-share">Send with screenshots</button>
+        <button type="button" class="btn dark" id="b-mail">Send by email</button>
+      </div>
+      <div class="btns">
+        <button type="button" class="btn ghost" id="b-copy">Copy results</button>
+        <button type="button" class="btn ghost" id="b-dl">Download results file</button>
+      </div>
+      <div id="send-msg" aria-live="polite"></div>
+      <p class="note"><b>Send with screenshots</b> opens your phone's share menu with your results and screenshots ready. Pick Mail and send it to <b>hello@climbmark.com</b>. <b>Send by email</b> opens an email to the same address with your results typed in; attach any screenshots yourself before sending. If neither works, press Copy results and paste them in a WhatsApp or email to Amr.</p>
+      <p class="note">What Amr gets: your first name, device, and the answers on this page. Nothing else from your phone is read or sent.</p>
+    </div>
+    <div class="card">
+      <h2>Start over</h2>
+      <p class="note" style="margin-top:0">Only after you've sent. This clears your answers and screenshots from this phone.</p>
+      <div class="btns"><button type="button" class="btn ghost" id="b-reset">Clear my answers</button></div>
+    </div>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06.</div></footer>
+
+<script>
+(function(){
+'use strict';
+var PLAN_VERSION = '2026-12-06';
+var TO = 'hello@climbmark.com';
+var SITE = 'https://climbmark.com';
+
+// The test plan, most important first. Each step: what to do, what "working" looks like.
+var PARTS = [
+ {id:'1', prio:'p1', label:'Most important', title:'Part 1: First look and the free practice call',
+  why:'This is what a business owner sees first, usually from an ad, on a phone. If this part fails, nothing else matters.',
+  steps:[
+   {id:'1.1', title:'First look at the home page', time:'2 min', url:SITE,
+    do:['On your phone, open climbmark.com.','Before you scroll, wait 10 seconds and read only what you see.','Then scroll slowly to the bottom and back up.'],
+    pass:['The page loads in about 3 seconds or less.','Within 10 seconds you could tell a friend who it is for and what it does.','You can see the main button ("Start a free live call") without hunting.','Nothing overlaps, nothing is cut off, and the page never slides sideways.'],
+    ask:'In your own words, what does Climbmark do? Anything you didn\'t understand?'},
+   {id:'1.2', title:'Start the free live practice call', time:'2 min', url:SITE+'/app#seller-try',
+    do:['On the home page, tap "Start a free live call".','When your phone asks to use the microphone, tap Allow.','The AI plays a homeowner who might sell their house. You play the buyer calling them.'],
+    pass:['The call is ready within about 5 seconds.','You can see who the seller is and how much time is left.','It never asks you to sign up or pay to start.'],
+    tip:'The seller may wait for you to talk first. Start with: "Hi, this is (your name). I\'m calling about the house, do you have a minute?"',
+    ask:'How long did it take to be ready? Any message you didn\'t expect?'},
+   {id:'1.3', title:'Have the conversation', time:'3 min',
+    do:['Talk for 2 or 3 minutes as if you really want to buy the house.','Ask why they want to sell, ask about the condition of the house, and at some point suggest a price.','Try one awkward moment too: talk over the seller, or go quiet for 5 seconds.'],
+    pass:['The seller answers what you actually said, not a canned line.','The voice is clear and answers come back within about 3 seconds.','The call doesn\'t freeze, drop, or switch to typing on its own.','It feels like a real, slightly difficult homeowner.'],
+    ask:'Did the seller ever say something that made no sense? What was it?'},
+   {id:'1.4', title:'The score after the call', time:'2 min',
+    do:['End the call (or let the time run out).','Read the result screen.'],
+    pass:['You get a score out of 100.','You get one specific thing to try next, and it matches what really happened in your call.','It is clear what you can do next (try again, sign up, or connect a CRM).'],
+    ask:'What score did you get, and was the advice fair?'},
+   {id:'1.5', title:'The typed call (no microphone)', time:'3 min', url:SITE+'/app#seller-try',
+    do:['Go back to the home page and start the free call again.','This time choose to type instead of talk. If there is no type option, tap Don\'t Allow when it asks for the microphone.','Type 4 or 5 messages, then end the call.'],
+    pass:['You can type and the seller answers in writing.','You still get a score at the end.','If it says you\'ve used your free calls for today, the message is clear and says what you can do instead.'],
+    tip:'The free call has a daily limit. If you hit it, copy the exact message into the box and mark Not sure.',
+    ask:'Exact words of any message you got.'}
+  ]},
+ {id:'2', prio:'p1', label:'Most important', title:'Part 2: Make an account and set up a team',
+  why:'Every paying customer goes through this. If people get stuck here, Amr loses them.',
+  steps:[
+   {id:'2.1', title:'Make your account with an email code', time:'3 min', url:SITE+'/app#signin',
+    do:['On climbmark.com tap "Sign in" (top right).','Choose "Email me a 6-digit code" and type your own email.','Open the email, then type the code (or tap Sign in in the email).'],
+    pass:['The email arrives within 2 minutes. Check spam if not; say so if it was in spam.','The code works the first time.','You land inside the app, and it greets you by your first name.'],
+    ask:'Did the email land in spam? Anything confusing on the sign-in screen?'},
+   {id:'2.2', title:'Set up a team', time:'3 min', url:SITE+'/app#owner',
+    do:['Find "Set up a team" (or "Connect your CRM free", which leads there too).','Make a team called "Test team" plus your first name.','Fill in whatever it asks for.'],
+    pass:['Takes 2 minutes or less.','Every box is clear about what it wants.','At the end you can see your team.'],
+    ask:'Which box or word was unclear, if any?'},
+   {id:'2.3', title:'The owner security step', time:'4 min',
+    do:['Open your team\'s dashboard and tap "Invite people".','The app will ask an owner to confirm it\'s really them. Use Touch ID or Face ID if it offers it. If not, follow its steps with an authenticator app (for example Google Authenticator).'],
+    pass:['The screen explains why it is asking.','You finish it in 3 minutes or less without searching the web for help.','After that you reach the Invite people page.'],
+    tip:'If you get stuck here, that is a very useful finding. Mark Fail and say exactly which screen you were on.',
+    ask:'Which option did you use? Where did you hesitate?'},
+   {id:'2.4', title:'Invite someone to the team', time:'3 min',
+    do:['On Invite people, invite a second email address of yours (or a friend who agreed).','Look for the invite under "Waiting to join".'],
+    pass:['The invite shows under "Waiting to join".','The invite email arrives within 2 minutes and its link opens Climbmark.','You can see how many seats you have left.'],
+    ask:'Did the invite email look trustworthy?'}
+  ]},
+ {id:'3', prio:'p2', label:'High', title:'Part 3: The free CRM "money look" for owners',
+  why:'This is the main offer to owners: connect your CRM and see which marketing brings in deals. Even without a CRM, you can judge whether it makes sense.',
+  steps:[
+   {id:'3.1', title:'Read the Connect your CRM screen', time:'3 min', url:SITE+'/app#owner',
+    do:['In the app, open "Connect your CRM" (or tap "Connect your CRM free" on the home page).','Read it all. Don\'t connect anything unless it\'s your own CRM.'],
+    pass:['You can tell which CRMs work (GoHighLevel, Salesforce, REsimpli).','It is clear it\'s free, needs no card, and changes nothing in your CRM.','You know roughly how long it takes and what you will see after.'],
+    ask:'As an owner, what would stop you from connecting your CRM here?'},
+   {id:'3.2', title:'The sample numbers', time:'2 min', url:SITE+'/sample',
+    do:['Open climbmark.com/sample.','Read the first finding, for example "PPC: $22,750 spent, no contracts".'],
+    pass:['You understand what the numbers mean.','You understand why an owner would care.','Nothing looks like a real person\'s private data.'],
+    ask:'Explain in one line what the sample says.'},
+   {id:'3.3', title:'Optional: connect a CRM you own', time:'10 min',
+    do:['Only if you have your own GoHighLevel or Salesforce account. Otherwise mark Skip.','Follow the steps to connect and wait for the first finding.'],
+    pass:['It connects without errors.','A first finding shows, with numbers from your CRM.'],
+    ask:'Which CRM? How long until the first finding?'}
+  ]},
+ {id:'4', prio:'p2', label:'High', title:'Part 4: Free month and paying (stop before paying)',
+  why:'This is where money comes in. A wrong price or a broken checkout costs real customers.',
+  steps:[
+   {id:'4.1', title:'Start the free month', time:'2 min',
+    do:['Dashboard, then "Invite people". Find the "Plan and billing" card.','Tap "Start your free month".'],
+    pass:['It does not ask for a card.','It says your team now has Growth Team for 30 days.','It shows the date the free month ends.'],
+    ask:'What end date did it show?'},
+   {id:'4.2', title:'Open checkout, then stop', time:'3 min', url:SITE+'/pricing',
+    do:['First open climbmark.com/pricing in a new tab and note the Starter Team monthly price.','In the app, open the Plans page and pick Starter Team, monthly.','When the payment page opens, read it. Do not type a card. Close it.'],
+    pass:['The payment page shows the same plan and the same price as the pricing page.','It says the payment is handled by Creem (Climbmark\'s payment company).','After closing it you are back in the app with nothing charged and nothing broken.'],
+    tip:'Never enter a card. Stop as soon as the payment page is open.',
+    ask:'Price on the pricing page vs. price on the payment page.'},
+   {id:'4.3', title:'Is the pricing clear?', time:'2 min', url:SITE+'/pricing',
+    do:['On climbmark.com/pricing, imagine your company has 6 callers.'],
+    pass:['Within a minute you can say which plan you\'d need and what it costs a month.','Nothing on the page contradicts itself.'],
+    ask:'Which plan and price did you land on?'}
+  ]},
+ {id:'5', prio:'p3', label:'Medium', title:'Part 5: Practice inside the app',
+  why:'This is what callers use every day once a team signs up.',
+  steps:[
+   {id:'5.1', title:'Do level 1 of a job path', time:'6 min',
+    do:['In the app, pick a job (for example "Acquisitions rep" or "Cold caller").','Do level 1 to the end.','Then reload the page.'],
+    pass:['It\'s clear what to do at each screen.','You finish the level and see progress or points.','After reloading, your progress is still there.'],
+    ask:'Which job did you pick? Anything that felt like busywork?'},
+   {id:'5.2', title:'A practice call while signed in', time:'4 min',
+    do:['Start an AI practice call from inside the app.','Talk or type for 2 minutes, then end it.'],
+    pass:['Works as well as the free call in Part 1.','The score is saved, and you can find it again later.'],
+    tip:'If it says you have no practice calls left on your plan, copy the exact message into the box and mark Not sure.',
+    ask:'Was it better, worse or the same as the free call?'},
+   {id:'5.3', title:'A challenge room (harder sellers)', time:'4 min',
+    do:['Find the challenge rooms and open one.','Try one situation.'],
+    pass:['The situation makes sense and feels realistic.','Buttons and labels say what they do.'],
+    ask:'Which room? Too easy, right, or too hard?'}
+  ]},
+ {id:'6', prio:'p3', label:'Medium', title:'Part 6: Help and getting unstuck',
+  why:'When an owner is stuck, they need an answer fast or they leave.',
+  steps:[
+   {id:'6.1', title:'Find an answer in Help', time:'2 min', url:SITE+'/help',
+    do:['Open climbmark.com/help.','Find out how to get a refund.'],
+    pass:['You find it in under a minute.','The answer is clear.'],
+    ask:'How did you find it (search, menu, scrolling)?'},
+   {id:'6.2', title:'Send feedback from the app', time:'2 min',
+    do:['In the app, find "Send feedback" (usually at the bottom).','Send: "Test from Amr\'s friend".'],
+    pass:['You can find the feedback option.','You see a clear "sent" confirmation.'],
+    ask:'Where did you find it?'},
+   {id:'6.3', title:'Reach a person', time:'1 min', url:SITE+'/contact',
+    do:['Find how to contact Climbmark.'],
+    pass:['You can tell how to reach a real person and roughly how fast they answer.'],
+    ask:''}
+  ]},
+ {id:'7', prio:'p4', label:'Lower', title:'Part 7: Polish and clean-up',
+  why:'Smaller things that still shape trust. Do what you can.',
+  steps:[
+   {id:'7.1', title:'Read three pages', time:'5 min', url:SITE+'/how-it-works',
+    do:['Open "How it works", "For owners" (climbmark.com/for-owners) and "What Climbmark does".'],
+    pass:['No typos, broken images, dead links or overlapping text.','Each page makes you want to try it, not leave.'],
+    ask:'Paste the page and words of any mistake.'},
+   {id:'7.2', title:'Try one free tool', time:'3 min', url:SITE+'/tools/deal-calculator',
+    do:['Open climbmark.com/tools/deal-calculator and put in some made-up numbers.'],
+    pass:['The numbers it gives back make sense.','It works on your phone without zooming.'],
+    ask:''},
+   {id:'7.3', title:'Dark mode', time:'1 min',
+    do:['Open the menu on climbmark.com and turn Dark mode on, browse two pages, then turn it off.'],
+    pass:['All text is easy to read in both modes.'],
+    ask:''},
+   {id:'7.4', title:'On a laptop or computer', time:'5 min', url:SITE,
+    do:['Open climbmark.com on a computer. Sign in with the same email.'],
+    pass:['The layout looks good on the big screen.','Your phone gets signed out with a clear message (only one device at a time is allowed).'],
+    ask:'What message did the phone show?'},
+   {id:'7.5', title:'Clean up: delete your test account', time:'2 min',
+    do:['Do this last. In the app, tap your name (top right) to open your account page.','Find "Delete my data" and tap "Delete everything".'],
+    pass:['It clearly warns you what will be deleted.','After deleting, signing in again starts a fresh empty account.'],
+    tip:'Only do this after you\'ve finished everything else above.',
+    ask:''}
+  ]}
+];
+
+// ---------- state ----------
+var KEY = 'cm-friend-test-v1';
+var mem = {};
+function load(){ try{ var s = localStorage.getItem(KEY); return s ? JSON.parse(s) : null; }catch(e){ return null; } }
+var S = load() || {};
+if (!S.id) S.id = 'FT-' + Math.random().toString(36).slice(2,8).toUpperCase();
+if (!S.started) S.started = new Date().toISOString();
+S.steps = S.steps || {}; S.about = S.about || {}; S.final = S.final || {};
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+save();
+
+// Screenshots live in IndexedDB on this phone only, so a reload keeps them.
+var DB = null;
+function openDb(){
+  return new Promise(function(res){
+    try{
+      var r = indexedDB.open('cm-friend-test', 1);
+      r.onupgradeneeded = function(){ r.result.createObjectStore('shots', {keyPath:'k'}); };
+      r.onsuccess = function(){ DB = r.result; res(DB); };
+      r.onerror = function(){ res(null); };
+    }catch(e){ res(null); }
+  });
+}
+var SHOTS = {}; // step id -> [{k,name,blob,url}]
+function dbAll(){
+  return new Promise(function(res){
+    if (!DB) return res([]);
+    var out = [], tx = DB.transaction('shots','readonly'), c = tx.objectStore('shots').openCursor();
+    c.onsuccess = function(){ var cur = c.result; if (cur){ out.push(cur.value); cur.continue(); } else res(out); };
+    c.onerror = function(){ res(out); };
+  });
+}
+function dbPut(v){ if (!DB) return; try{ DB.transaction('shots','readwrite').objectStore('shots').put(v); }catch(e){} }
+function dbDel(k){ if (!DB) return; try{ DB.transaction('shots','readwrite').objectStore('shots').delete(k); }catch(e){} }
+function dbClear(){ if (!DB) return; try{ DB.transaction('shots','readwrite').objectStore('shots').clear(); }catch(e){} }
+
+// ---------- render ----------
+function el(tag, attrs, kids){
+  var n = document.createElement(tag);
+  if (attrs) for (var a in attrs){ if (a === 'text') n.textContent = attrs[a]; else n.setAttribute(a, attrs[a]); }
+  (kids || []).forEach(function(k){ if (k) n.appendChild(typeof k === 'string' ? document.createTextNode(k) : k); });
+  return n;
+}
+function list(items){ return el('ul', {'class':'tight'}, items.map(function(t){ return el('li', {text:t}); })); }
+var VLABEL = {pass:'Pass', fail:'Fail', unsure:'Not sure', skip:'Skip'};
+var ALL = [];
+var plan = document.getElementById('plan');
+PARTS.forEach(function(part){
+  var sec = el('section', {'class':'sec', id:'part-'+part.id}, [
+    el('div', {'class':'sec-h'}, [el('h2', {text:part.title}), el('span', {'class':'prio '+part.prio, text:part.label})]),
+    el('p', {'class':'sec-why', text:part.why})
+  ]);
+  part.steps.forEach(function(st){
+    ALL.push(st);
+    var state = el('span', {'class':'st-state'});
+    var sum = el('summary', null, [
+      el('span', {'class':'num', text:st.id}),
+      el('span', {'class':'st-title'}, [st.title, el('span', {'class':'st-time', text:'About '+st.time})]),
+      state
+    ]);
+    var body = el('div', {'class':'body'});
+    if (st.url){
+      var a = el('a', {href:st.url, target:'_blank', rel:'noopener', text:st.url.replace('https://','')});
+      body.appendChild(el('h3', {text:'Where'}));
+      body.appendChild(el('div', {'class':'where'}, [a]));
+    }
+    body.appendChild(el('h3', {text:'What to do'}));
+    body.appendChild(list(st.do));
+    body.appendChild(el('h3', {text:'It works if'}));
+    body.appendChild(el('div', {'class':'passbox'}, [list(st.pass)]));
+    if (st.tip) body.appendChild(el('div', {'class':'tip', text:st.tip}));
+    var v = el('div', {'class':'verdict', role:'group', 'aria-label':'Result for step '+st.id});
+    ['pass','fail','unsure','skip'].forEach(function(k){
+      var b = el('button', {type:'button', 'data-v':k, 'aria-pressed':'false', text:VLABEL[k]});
+      b.addEventListener('click', function(){
+        var cur = S.steps[st.id] || {};
+        cur.v = cur.v === k ? '' : k; cur.at = new Date().toISOString();
+        S.steps[st.id] = cur; save(); paintStep(st.id); paintProgress();
+      });
+      v.appendChild(b);
+    });
+    body.appendChild(v);
+    var lab = el('label', {'class':'f', 'for':'n-'+st.id, text: st.ask ? st.ask : 'Notes (optional): what happened, exact error words'});
+    var ta = el('textarea', {id:'n-'+st.id, maxlength:'2000'});
+    ta.value = (S.steps[st.id] && S.steps[st.id].n) || '';
+    ta.addEventListener('input', function(){ var cur = S.steps[st.id] || {}; cur.n = ta.value; S.steps[st.id] = cur; save(); });
+    body.appendChild(lab); body.appendChild(ta);
+    var fileId = 'f-'+st.id;
+    var inp = el('input', {type:'file', accept:'image/*', multiple:'multiple', id:fileId});
+    var shotWrap = el('div', {'class':'shots'}, [el('label', {'for':fileId, text:'Add screenshot (optional) '}), inp, el('div', {'class':'shotlist', id:'s-'+st.id})]);
+    inp.addEventListener('change', function(){
+      Array.prototype.forEach.call(inp.files || [], function(f, i){
+        var list = SHOTS[st.id] = SHOTS[st.id] || [];
+        var ext = (f.name.split('.').pop() || 'png').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,5) || 'png';
+        var rec = {k: st.id + '-' + Date.now() + '-' + i, step: st.id, name: 'step-' + st.id + '-' + (list.length + 1) + '.' + ext, blob: f};
+        list.push(rec); dbPut({k:rec.k, step:rec.step, name:rec.name, blob:f});
+      });
+      inp.value = '';
+      paintShots(st.id); paintProgress();
+    });
+    body.appendChild(shotWrap);
+    var det = el('details', {'class':'step', id:'step-'+st.id}, [sum, body]);
+    sec.appendChild(det);
+    st._state = state; st._v = v;
+  });
+  plan.appendChild(sec);
+});
+// The first step starts open.
+document.getElementById('step-1.1').open = true;
+
+function paintStep(id){
+  var st = ALL.filter(function(s){ return s.id === id; })[0];
+  var cur = (S.steps[id] && S.steps[id].v) || '';
+  st._state.textContent = '';
+  if (cur) st._state.appendChild(el('span', {'class':'chip '+cur, text:VLABEL[cur]}));
+  Array.prototype.forEach.call(st._v.querySelectorAll('button'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-v') === cur ? 'true' : 'false'); });
+}
+function paintShots(id){
+  var box = document.getElementById('s-'+id); if (!box) return;
+  box.textContent = '';
+  (SHOTS[id] || []).forEach(function(rec){
+    if (!rec.url) { try{ rec.url = URL.createObjectURL(rec.blob); }catch(e){} }
+    var del = el('button', {type:'button', 'aria-label':'Remove '+rec.name, text:'×'});
+    del.addEventListener('click', function(){
+      SHOTS[id] = (SHOTS[id] || []).filter(function(r){ return r !== rec; });
+      dbDel(rec.k); paintShots(id); paintProgress();
+    });
+    box.appendChild(el('figure', null, [el('img', {src:rec.url || '', alt:rec.name}), del]));
+  });
+}
+function counts(){
+  var c = {pass:0, fail:0, unsure:0, skip:0, none:0};
+  ALL.forEach(function(s){ var v = S.steps[s.id] && S.steps[s.id].v; c[v || 'none']++; });
+  return c;
+}
+function shotCount(){ var n = 0; for (var k in SHOTS) n += SHOTS[k].length; return n; }
+function paintProgress(){
+  var c = counts(), done = ALL.length - c.none;
+  var bar = document.getElementById('bar');
+  bar.setAttribute('aria-valuemax', String(ALL.length)); bar.setAttribute('aria-valuenow', String(done));
+  bar.firstElementChild.style.width = Math.round(100 * done / ALL.length) + '%';
+  document.getElementById('prog-text').textContent = done + ' of ' + ALL.length + ' steps answered';
+  var g = document.getElementById('sumgrid'); g.textContent = '';
+  [['pass','Pass'],['fail','Fail'],['unsure','Not sure'],['skip','Skip']].forEach(function(p){
+    g.appendChild(el('div', null, [el('b', {text:String(c[p[0]])}), p[1]]));
+  });
+  var sc = shotCount();
+  document.getElementById('send-hint').textContent = done + ' of ' + ALL.length + ' steps answered, ' + sc + ' screenshot' + (sc === 1 ? '' : 's') + '. You can send any time, even half done.';
+}
+
+// About-you and final questions
+function bindField(id, obj, key){
+  var n = document.getElementById(id);
+  n.value = obj[key] || '';
+  n.addEventListener(n.tagName === 'SELECT' ? 'change' : 'input', function(){ obj[key] = n.value; save(); });
+}
+bindField('t-name', S.about, 'name'); bindField('t-device', S.about, 'device'); bindField('t-browser', S.about, 'browser');
+bindField('q-easy', S.final, 'easy'); bindField('q-confusing', S.final, 'confusing'); bindField('q-would', S.final, 'would'); bindField('q-fake', S.final, 'fake'); bindField('q-else', S.final, 'else');
+
+ALL.forEach(function(s){ paintStep(s.id); });
+paintProgress();
+openDb().then(dbAll).then(function(rows){
+  rows.forEach(function(r){ (SHOTS[r.step] = SHOTS[r.step] || []).push({k:r.k, step:r.step, name:r.name, blob:r.blob}); });
+  for (var k in SHOTS) paintShots(k);
+  paintProgress();
+});
+
+// ---------- report ----------
+function oneLine(t){ return String(t || '').replace(/\s+/g, ' ').trim(); }
+function report(){
+  var c = counts(), L = [];
+  var name = oneLine(S.about.name) || 'friend';
+  L.push('CLIMBMARK FRIEND TEST');
+  L.push('Report: ' + S.id + ' | Plan: ' + PLAN_VERSION);
+  L.push('Started: ' + S.started + ' | Sent: ' + new Date().toISOString());
+  L.push('Tester: ' + name + ' | Device: ' + (oneLine(S.about.device) || '-') + ' | Browser: ' + (oneLine(S.about.browser) || '-'));
+  L.push('Totals: ' + c.pass + ' pass, ' + c.fail + ' fail, ' + c.unsure + ' not sure, ' + c.skip + ' skipped, ' + c.none + ' not tested, ' + shotCount() + ' screenshots');
+  L.push('');
+  function block(v, head){
+    var rows = ALL.filter(function(s){ return (S.steps[s.id] && S.steps[s.id].v) === v; });
+    if (!rows.length) return;
+    L.push(head);
+    rows.forEach(function(s){
+      var n = oneLine(S.steps[s.id].n), shots = (SHOTS[s.id] || []).map(function(r){ return r.name; });
+      L.push('- ' + s.id + ' ' + s.title + (n ? ': ' + n : '') + (shots.length ? ' [screens: ' + shots.join(', ') + ']' : ''));
+    });
+    L.push('');
+  }
+  block('fail', 'FAIL');
+  block('unsure', 'NOT SURE');
+  block('skip', 'SKIPPED');
+  block('pass', 'PASS');
+  var none = ALL.filter(function(s){ return !(S.steps[s.id] && S.steps[s.id].v); }).map(function(s){ return s.id; });
+  if (none.length){ L.push('NOT TESTED: ' + none.join(', ')); L.push(''); }
+  // Notes typed on a step with no mark yet still go in.
+  var loose = ALL.filter(function(s){ return S.steps[s.id] && !S.steps[s.id].v && oneLine(S.steps[s.id].n); });
+  if (loose.length){ L.push('NOTES ON UNMARKED STEPS'); loose.forEach(function(s){ L.push('- ' + s.id + ': ' + oneLine(S.steps[s.id].n)); }); L.push(''); }
+  L.push('HONEST TAKE');
+  L.push('Ease 1-10: ' + (S.final.easy || '-'));
+  L.push('Most confusing: ' + (oneLine(S.final.confusing) || '-'));
+  L.push('Would try with 5 callers: ' + (oneLine(S.final.would) || '-'));
+  L.push('Slow, broken, fake or untrustworthy: ' + (oneLine(S.final.fake) || '-'));
+  L.push('Anything else: ' + (oneLine(S.final.else) || '-'));
+  L.push('');
+  L.push('END ' + S.id);
+  return L.join('\n');
+}
+function subject(){ return 'Climbmark friend test ' + S.id + ' - ' + (oneLine(S.about.name) || 'friend'); }
+function msg(text, warn){
+  var m = document.getElementById('send-msg'); m.textContent = '';
+  m.appendChild(el('div', {'class': warn ? 'warn-msg' : 'ok-msg', text:text}));
+}
+function mark(how){ S.sent = (S.sent || []).concat([{how:how, at:new Date().toISOString()}]); save(); }
+
+document.getElementById('b-mail').addEventListener('click', function(){
+  var body = report();
+  var href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject()) + '&body=' + encodeURIComponent(body);
+  if (href.length > 7000){
+    var short = body.split('\nPASS\n')[0] + '\n(Long report: the full text is in the attached file or pasted below.)\n';
+    href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject()) + '&body=' + encodeURIComponent(short);
+    copyText(body);
+    msg('Your email app should open now. The report is long, so the full text is also copied: paste it into the email before you send. Attach your screenshots too.', true);
+  } else {
+    msg('Your email app should open now with your results. Attach any screenshots, then press send. If nothing opened, use Copy results.');
+  }
+  mark('mail');
+  window.location.href = href;
+});
+
+function reportFile(){ return new File([report()], 'climbmark-test-' + S.id + '.txt', {type:'text/plain'}); }
+document.getElementById('b-share').addEventListener('click', function(){
+  var files = [];
+  try{ files.push(reportFile()); }catch(e){}
+  for (var k in SHOTS) SHOTS[k].forEach(function(r){
+    try{ files.push(new File([r.blob], r.name, {type: r.blob.type || 'image/png'})); }catch(e){}
+  });
+  var data = {title: subject(), text: report(), files: files};
+  if (navigator.share && navigator.canShare && files.length && navigator.canShare({files: files})){
+    navigator.share(data).then(function(){ mark('share'); msg('Shared. If you picked Mail, make sure it went to ' + TO + '.'); })
+      .catch(function(e){ if (e && e.name === 'AbortError') return; msg('Sharing didn\'t work on this phone. Use "Send by email" and attach the screenshots yourself.', true); });
+  } else if (navigator.share){
+    navigator.share({title: subject(), text: report()}).then(function(){ mark('share-text'); msg('Shared your results. This phone can\'t share screenshots from here, so send those to Amr separately.'); })
+      .catch(function(e){ if (e && e.name === 'AbortError') return; msg('Sharing didn\'t work. Use "Send by email" instead.', true); });
+  } else {
+    msg('This browser can\'t share files. Use "Send by email" and attach your screenshots, or "Download results file".', true);
+  }
+});
+
+function copyText(t){
+  if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(t).then(function(){ return true; }, function(){ return fallbackCopy(t); });
+  return Promise.resolve(fallbackCopy(t));
+}
+function fallbackCopy(t){
+  var ta = el('textarea'); ta.value = t; ta.setAttribute('readonly',''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select(); var ok = false; try{ ok = document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta); return ok;
+}
+document.getElementById('b-copy').addEventListener('click', function(){
+  copyText(report()).then(function(ok){
+    if (ok === false) msg('Copy didn\'t work here. Use "Download results file" instead.', true);
+    else { mark('copy'); msg('Copied. Paste it into an email to ' + TO + ' or a WhatsApp message to Amr.'); }
+  });
+});
+document.getElementById('b-dl').addEventListener('click', function(){
+  var blob = new Blob([report()], {type:'text/plain'});
+  var a = el('a', {href: URL.createObjectURL(blob), download: 'climbmark-test-' + S.id + '.txt'});
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  mark('download');
+  msg('Downloaded. Send that file and your screenshots to ' + TO + ' or to Amr on WhatsApp.');
+});
+document.getElementById('b-reset').addEventListener('click', function(){
+  if (!S.sent || !S.sent.length){ msg('You haven\'t sent your results yet. Send them first, then clear.', true); return; }
+  try{ localStorage.removeItem(KEY); }catch(e){}
+  dbClear();
+  window.location.reload();
+});
+})();
+</script>
+</body>
+</html>
