@@ -92,6 +92,9 @@ details.step>summary::-webkit-details-marker{display:none}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .btns .btn{flex:1 1 220px}
 .note{font-size:14px;color:var(--text-2);margin-top:10px}
+.chip.sent{background:var(--brand);color:#fff}
+.sendrow{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-strong)}
+.sendrow .btn{width:100%}
 .ok-msg{background:var(--ok-bg);color:var(--ok);border-radius:10px;padding:10px 12px;margin-top:12px;font-weight:600}
 .warn-msg{background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;margin-top:12px}
 .summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;text-align:center}
@@ -114,6 +117,13 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
     <p>Thanks for doing this. You don't need to be a tester. This page walks you through Climbmark one step at a time, tells you exactly what to tap, and what "working" looks like. You just say what happened.</p>
   </section>
 
+  <div class="card" id="next-card" style="border-color:var(--accent)">
+  <h2 id="next-h">Your next step</h2>
+  <p id="next-p" style="margin:0"></p>
+  <div class="btns"><button type="button" class="btn primary" id="b-next">Go to it</button></div>
+  <p class="note" id="next-unsent"></p>
+</div>
+
   <div class="card">
     <h2>What Climbmark is, in one line</h2>
     <p style="margin:0">A web app for home-buying companies. Their callers practice tough calls out loud with an AI home seller, and the owner sees which marketing brings in deals, from the CRM they already use.</p>
@@ -123,14 +133,14 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
   <div class="card">
     <h2>Before you start</h2>
     <ul class="tight rules">
-      <li><b>Time:</b> about 60 minutes for everything. Short on time? Do Part 1 and Part 2 (about 20 minutes) and send.</li>
+      <li><b>No need to do it all at once.</b> Do one step, press <b>Send this step</b>, and come back whenever you have a few minutes. Each step takes 1 to 6 minutes.</li>
       <li><b>You need:</b> your phone, your own email, and a quiet spot for a voice call. A laptop helps for one step near the end.</li>
       <li><b>Go in order.</b> The most important things are first.</li>
       <li><b>Never pay.</b> When a card or payment screen opens, stop there and close it.</li>
       <li><b>Use your own email.</b> Don't type anyone's real phone number or home address anywhere.</li>
       <li><b>Don't connect a company's real CRM</b> unless it's your own and you're happy to.</li>
       <li><b>Screenshot anything odd.</b> Add it to that step below with "Add screenshot".</li>
-      <li>Your answers stay on this phone until you press Send at the bottom. You can close the page and come back; it remembers where you were (same phone, same browser).</li>
+      <li>Each step goes to Amr on its own when you press <b>Send this step</b>. The page remembers what you've done and shows what's next, as long as you come back on the same phone and browser.</li>
     </ul>
     <h3 style="font-size:16px;margin:16px 0 4px">How to mark each step</h3>
     <div class="legend">
@@ -179,14 +189,16 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
       <textarea id="q-fake" maxlength="1500"></textarea>
       <label class="f" for="q-else">Anything else for Amr</label>
       <textarea id="q-else" maxlength="1500"></textarea>
+      <div class="btns"><button type="button" class="btn dark" id="b-take">Send my honest take</button></div>
+      <div id="take-msg" aria-live="polite"></div>
     </div>
   </section>
 
   <section class="sec" id="send">
-    <div class="sec-h"><h2>Send your results to Amr</h2></div>
+    <div class="sec-h"><h2>Send everything at once (optional)</h2></div>
     <div class="card">
       <div class="summary-grid" id="sumgrid"></div>
-      <p class="note" id="send-hint">You can send any time, even half done. Steps you didn't touch are listed as not tested.</p>
+      <p class="note" id="send-hint">Not needed if you sent each step. Use this once at the end to send your honest take, or if sending step by step didn't work.</p>
       <div class="btns">
         <button type="button" class="btn primary" id="b-share">Send with screenshots</button>
         <button type="button" class="btn dark" id="b-mail">Send by email</button>
@@ -207,12 +219,12 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
   </section>
 </div>
 </main>
-<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06.</div></footer>
+<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06b.</div></footer>
 
 <script>
 (function(){
 'use strict';
-var PLAN_VERSION = '2026-12-06';
+var PLAN_VERSION = '2026-12-06b';
 var TO = 'hello@climbmark.com';
 var SITE = 'https://climbmark.com';
 
@@ -435,7 +447,8 @@ PARTS.forEach(function(part){
       b.addEventListener('click', function(){
         var cur = S.steps[st.id] || {};
         cur.v = cur.v === k ? '' : k; cur.at = new Date().toISOString();
-        S.steps[st.id] = cur; save(); paintStep(st.id); paintProgress();
+        if (cur.v) setTimeout(function(){ st._send.scrollIntoView({block:'nearest', behavior:'smooth'}); }, 50);
+        S.steps[st.id] = cur; save(); paintStep(st.id); paintProgress(); paintNext();
       });
       v.appendChild(b);
     });
@@ -443,7 +456,7 @@ PARTS.forEach(function(part){
     var lab = el('label', {'class':'f', 'for':'n-'+st.id, text: st.ask ? st.ask : 'Notes (optional): what happened, exact error words'});
     var ta = el('textarea', {id:'n-'+st.id, maxlength:'2000'});
     ta.value = (S.steps[st.id] && S.steps[st.id].n) || '';
-    ta.addEventListener('input', function(){ var cur = S.steps[st.id] || {}; cur.n = ta.value; S.steps[st.id] = cur; save(); });
+    ta.addEventListener('input', function(){ var cur = S.steps[st.id] || {}; cur.n = ta.value; cur.at = new Date().toISOString(); S.steps[st.id] = cur; save(); paintStep(st.id); paintNext(); });
     body.appendChild(lab); body.appendChild(ta);
     var fileId = 'f-'+st.id;
     var inp = el('input', {type:'file', accept:'image/*', multiple:'multiple', id:fileId});
@@ -456,9 +469,15 @@ PARTS.forEach(function(part){
         list.push(rec); dbPut({k:rec.k, step:rec.step, name:rec.name, blob:f});
       });
       inp.value = '';
-      paintShots(st.id); paintProgress();
+      var cur = S.steps[st.id] || {}; cur.at = new Date().toISOString(); S.steps[st.id] = cur; save();
+      paintShots(st.id); paintStep(st.id); paintProgress();
     });
     body.appendChild(shotWrap);
+    var sendBtn = el('button', {type:'button', 'class':'btn dark', text:'Send this step'});
+    var sendNote = el('div', {'aria-live':'polite'});
+    sendBtn.addEventListener('click', function(){ sendStep(st); });
+    body.appendChild(el('div', {'class':'sendrow'}, [sendBtn, sendNote]));
+    st._send = sendBtn; st._sendNote = sendNote;
     var det = el('details', {'class':'step', id:'step-'+st.id}, [sum, body]);
     sec.appendChild(det);
     st._state = state; st._v = v;
@@ -472,7 +491,12 @@ function paintStep(id){
   var st = ALL.filter(function(s){ return s.id === id; })[0];
   var cur = (S.steps[id] && S.steps[id].v) || '';
   st._state.textContent = '';
+  var rec = S.steps[id] || {}, sent = isSent(id), stale = rec.sentAt && !sent;
   if (cur) st._state.appendChild(el('span', {'class':'chip '+cur, text:VLABEL[cur]}));
+  if (sent) st._state.appendChild(el('span', {'class':'chip sent', text:'Sent', style:'margin-left:4px'}));
+  if (!cur){ st._send.disabled = true; st._send.className = 'btn ghost'; st._send.textContent = 'Pick Pass, Fail, Not sure or Skip first'; }
+  else if (sent){ st._send.disabled = false; st._send.className = 'btn ghost'; st._send.textContent = 'Sent. Send it again'; }
+  else { st._send.disabled = false; st._send.className = 'btn dark'; st._send.textContent = stale ? 'Send the update' : 'Send this step'; }
   Array.prototype.forEach.call(st._v.querySelectorAll('button'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-v') === cur ? 'true' : 'false'); });
 }
 function paintShots(id){
@@ -483,11 +507,37 @@ function paintShots(id){
     var del = el('button', {type:'button', 'aria-label':'Remove '+rec.name, text:'×'});
     del.addEventListener('click', function(){
       SHOTS[id] = (SHOTS[id] || []).filter(function(r){ return r !== rec; });
-      dbDel(rec.k); paintShots(id); paintProgress();
+      dbDel(rec.k); var cur = S.steps[id] || {}; cur.at = new Date().toISOString(); S.steps[id] = cur; save();
+      paintShots(id); paintStep(id); paintProgress();
     });
     box.appendChild(el('figure', null, [el('img', {src:rec.url || '', alt:rec.name}), del]));
   });
 }
+function isSent(id){ var r = S.steps[id]; return !!(r && r.sentAt && r.v && (!r.at || r.at <= r.sentAt)); }
+var NEXT = null;
+function paintNext(){
+  var next = ALL.filter(function(s){ return !isSent(s.id); })[0];
+  var marked = ALL.filter(function(s){ var r = S.steps[s.id]; return r && r.v && !isSent(s.id); }).map(function(s){ return s.id; });
+  var sentN = ALL.filter(function(s){ return isSent(s.id); }).length;
+  NEXT = next || null;
+  var h = document.getElementById('next-h'), p = document.getElementById('next-p'), b = document.getElementById('b-next');
+  if (next){
+    h.textContent = sentN ? 'Welcome back. Your next step' : 'Start here';
+    p.textContent = (sentN ? '' : 'Read "Before you start" below once. Then begin with ') + next.id + ' ' + next.title + ' (about ' + next.time + '). ' + sentN + ' of ' + ALL.length + ' steps sent so far.';
+    b.hidden = false;
+  } else {
+    h.textContent = 'All steps sent. Thank you!';
+    p.textContent = 'Last thing: the honest take at the bottom, then press Send my honest take.';
+    b.hidden = true;
+  }
+  document.getElementById('next-unsent').textContent = marked.length ? 'Marked but not sent yet: ' + marked.join(', ') + '. Open each one and press Send this step.' : '';
+}
+document.getElementById('b-next').addEventListener('click', function(){
+  var t = NEXT ? 'step-' + NEXT.id : 'final';
+  var d = document.getElementById(t); if (!d) return;
+  if (d.tagName === 'DETAILS') d.open = true;
+  d.scrollIntoView({behavior:'smooth', block:'start'});
+});
 function counts(){
   var c = {pass:0, fail:0, unsure:0, skip:0, none:0};
   ALL.forEach(function(s){ var v = S.steps[s.id] && S.steps[s.id].v; c[v || 'none']++; });
@@ -518,7 +568,8 @@ bindField('t-name', S.about, 'name'); bindField('t-device', S.about, 'device'); 
 bindField('q-easy', S.final, 'easy'); bindField('q-confusing', S.final, 'confusing'); bindField('q-would', S.final, 'would'); bindField('q-fake', S.final, 'fake'); bindField('q-else', S.final, 'else');
 
 ALL.forEach(function(s){ paintStep(s.id); });
-paintProgress();
+paintProgress(); paintNext();
+if (NEXT){ var dn = document.getElementById('step-' + NEXT.id); if (dn) dn.open = true; }
 openDb().then(dbAll).then(function(rows){
   rows.forEach(function(r){ (SHOTS[r.step] = SHOTS[r.step] || []).push({k:r.k, step:r.step, name:r.name, blob:r.blob}); });
   for (var k in SHOTS) paintShots(k);
@@ -571,6 +622,64 @@ function msg(text, warn){
   m.appendChild(el('div', {'class': warn ? 'warn-msg' : 'ok-msg', text:text}));
 }
 function mark(how){ S.sent = (S.sent || []).concat([{how:how, at:new Date().toISOString()}]); save(); }
+
+function head(){
+  return 'Tester: ' + (oneLine(S.about.name) || 'friend') + ' | Device: ' + (oneLine(S.about.device) || '-') + ' | Browser: ' + (oneLine(S.about.browser) || '-');
+}
+function stepText(st){
+  var r = S.steps[st.id] || {}, shots = (SHOTS[st.id] || []).map(function(x){ return x.name; });
+  return ['CLIMBMARK FRIEND TEST, ONE STEP',
+    'Report: ' + S.id + ' | Plan: ' + PLAN_VERSION + ' | Step: ' + st.id + (r.sentAt ? ' (update)' : ''),
+    head(),
+    '',
+    'Step ' + st.id + ': ' + st.title,
+    'Result: ' + (VLABEL[r.v] || 'not marked').toUpperCase(),
+    'Notes: ' + (oneLine(r.n) || '-'),
+    'Screenshots: ' + (shots.length ? shots.join(', ') + ' (attached)' : 'none'),
+    '',
+    'Sent: ' + new Date().toISOString(),
+    'END ' + S.id + ' ' + st.id].join('\n');
+}
+function mailTo(subj, body){
+  var href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  window.location.href = href;
+}
+function sendStep(st){
+  var r = S.steps[st.id] || {}; if (!r.v) return;
+  var subj = 'Climbmark friend test ' + S.id + ' step ' + st.id + ' ' + VLABEL[r.v] + ' - ' + (oneLine(S.about.name) || 'friend');
+  var text = stepText(st);
+  var files = [];
+  (SHOTS[st.id] || []).forEach(function(x){ try{ files.push(new File([x.blob], x.name, {type: x.blob.type || 'image/png'})); }catch(e){} });
+  function done(how, note){
+    r.sentAt = new Date().toISOString(); if (r.at && r.at > r.sentAt) r.at = r.sentAt;
+    S.steps[st.id] = r; S.sent = (S.sent || []).concat([{how: how, step: st.id, at: r.sentAt}]); save();
+    st._sendNote.textContent = '';
+    st._sendNote.appendChild(el('div', {'class':'ok-msg', text: note}));
+    paintStep(st.id); paintNext();
+  }
+  if (files.length && navigator.share && navigator.canShare && navigator.canShare({files: files})){
+    navigator.share({title: subj, text: text, files: files})
+      .then(function(){ done('share', 'Shared. If you picked Mail, check it went to ' + TO + '. Your next step is at the top of the page.'); })
+      .catch(function(e){ if (e && e.name === 'AbortError') return; mailTo(subj, text); done('mail', 'Your email app should open. Attach the screenshot, press send there, then come back for the next step.'); });
+    return;
+  }
+  mailTo(subj, text);
+  done('mail', files.length
+    ? 'Your email app should open. Attach your screenshot, press send there, then come back here for the next step.'
+    : 'Your email app should open with this step filled in. Press send there, then come back here for the next step.');
+}
+document.getElementById('b-take').addEventListener('click', function(){
+  var body = ['CLIMBMARK FRIEND TEST, HONEST TAKE', 'Report: ' + S.id + ' | Plan: ' + PLAN_VERSION, head(), '',
+    'Ease 1-10: ' + (S.final.easy || '-'),
+    'Most confusing: ' + (oneLine(S.final.confusing) || '-'),
+    'Would try with 5 callers: ' + (oneLine(S.final.would) || '-'),
+    'Slow, broken, fake or untrustworthy: ' + (oneLine(S.final.fake) || '-'),
+    'Anything else: ' + (oneLine(S.final.else) || '-'), '', 'END ' + S.id + ' take'].join('\n');
+  mailTo('Climbmark friend test ' + S.id + ' honest take - ' + (oneLine(S.about.name) || 'friend'), body);
+  S.takeSent = new Date().toISOString(); save();
+  var m = document.getElementById('take-msg'); m.textContent = '';
+  m.appendChild(el('div', {'class':'ok-msg', text:'Your email app should open. Press send there. Thank you!'}));
+});
 
 document.getElementById('b-mail').addEventListener('click', function(){
   var body = report();
