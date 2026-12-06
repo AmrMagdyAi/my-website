@@ -2647,9 +2647,30 @@ Team with acquisitions, dispo and VAs, several lead sources
 Enterprise. You’ll want more than 5 flows within months, approvals for offers above MAO, joined reports, and API access for CallRail, Google Ads conversion import, Calendly or Aircall, which require it or Enterprise outright. CallRail · Calendly
 Multiple markets or a fund with investor reporting
 Enterprise or Unlimited, depending on volume, sandbox needs and whether Sales Engagement cadences are worth having included.
+Which nine questions decide your Salesforce edition?
+Answer these about your own team before you talk to Salesforce. The first two set the size. Each “yes” after that points to a minimum edition in the table below.
+How many people will log in?
+How many automations do you want? Count follow-up tasks, missed-call tasks, alerts and daily sweeps.
+Do you need Property, Offer or Buyer records, not just leads and deals?
+Do you use CallRail, Calendly, Aircall, Dialpad, Google Ads conversion import or a custom integration? These need API access.
+Do you import lists over 50,000 rows? The Data Import Wizard handles 50,000 at a time, and larger lists need Data Loader.
+Do offers above MAO or another threshold need a manager’s approval?
+Do you want side-by-side reports, such as offers and contracts by rep in one view?
+Should buyers or JV partners log in to a portal?
+Do you want built-in multi-step call and email cadences?
+If you need… | Minimum edition | Source
+Property, Offer or Buyer objects | Professional (Starter allows 0 custom objects) | Starter limits
+More than 5 automations | Enterprise (Professional allows 5 flows) | Professional limits · Enterprise
+API-based integrations | Enterprise, or Professional with API add-on | API editions · Calendly · Aircall · CallRail · Google Ads
+Offer approvals | Enterprise | Flow approvals
+Joined reports | Enterprise | joined reports
+Built-in cadences | Included in Unlimited; extra cost below | Salesforce Help, Sales Engagement
+A portal for buyers or JV partners | Enterprise, with Experience Cloud licenses on top | Comparison table above
+List imports over 50,000 rows | Enterprise, or Professional with API add-on (Data Loader) | Comparison table above
+Some integrations work on Professional: Salesforce lists DocuSign for Professional and up, and RingCentral supports Professional and above. DocuSign · RingCentral
+Want it worked out for you? The free edition picker asks the same nine questions and shows where to start and what to ask your Salesforce account executive. Nothing you enter leaves your browser.
 Why do Salesforce edition names keep changing?
 Salesforce repackages often. In June 2025, Agentforce 1 editions replaced Einstein 1 editions. source Third-party reports say Salesforce introduced Core, Advanced and Max editions in September 2026, with existing customers keeping their edition; I couldn’t read Salesforce’s own announcement. Either way, map your needs to the limits above (custom objects, flows, API access) and ask your account executive which current edition delivers them.
-Not sure? Answer nine questions in the free edition picker .
 What does Salesforce cost for an investor?
 I don’t publish list prices, because most businesses don’t pay them. After a conversation with a Salesforce account executive, many get a discount based on the business and the number of users. Get a quote for your exact user count and edition, then add the setup cost, before you compare with an investor CRM.
 Questions
@@ -2681,7 +2702,7 @@ Calendly: Salesforce requirements
 CallRail: Salesforce integration
 Related
 Salesforce features for investors · Integrations · Salesforce vs investor CRMs · Is Salesforce worth it? · Real estate CRM guide
-Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
+Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Not sure which edition you need?
 Tell me your team, lead sources and tools, and I’ll tell you which edition fits and what to ask your Salesforce account executive. Start with a free 15-minute call, or connect your CRM to Climbmark free.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
