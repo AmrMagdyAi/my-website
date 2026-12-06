@@ -461,7 +461,7 @@ Already have a dialer and data, and want strict follow-up workflows? InvestorFus
 Want to build your own process as you grow past a few reps or markets? Salesforce , with setup help.
 BatchLeads and DealMachine are data tools, not pipeline CRMs. Follow Up Boss and HubSpot aren’t built for investors.
 Disclosure: I build Salesforce CRMs for investors, so I have a bias. To keep it in check, every feature and price below comes from the vendor’s own site, linked in the row. I don’t list Salesforce prices: most businesses get a discount from a Salesforce account executive based on the business and number of users.
-Jump to: Comparison table REsimpli FreedomSoft REI BlackBook InvestorFuse Podio GoHighLevel Salesforce Data tools Agent CRMs How to choose
+Jump to: Comparison table REsimpli FreedomSoft REI BlackBook InvestorFuse Podio GoHighLevel Salesforce Data tools Agent CRMs Free or spreadsheet How to choose
 The comparison table
 “Not native” means you add it with another tool. Prices are the vendor’s published monthly prices in October 2026, before usage fees.
 CRM | Built for | Dialer / SMS | Lists / skip trace | Buyers & dispo | Custom records | Published price
@@ -520,6 +520,28 @@ BatchLeads (owned by PropStream since July 2025) does list stacking, enrichment 
 Follow Up Boss and HubSpot: built for someone else
 Follow Up Boss is built for agent teams: great routing and texting, no list or dispositions tools. HubSpot is a solid small-business CRM, but a custom Property object needs the Enterprise tier. Follow Up Boss · HubSpot objects More: Salesforce vs Follow Up Boss .
 Starting small? Read what free CRMs give you and where they stop . Running a home-buying company? See the seven jobs your CRM has to do .
+Free CRM or a spreadsheet first? Where free stops working
+If you're one person with a few dozen new leads a month, free is often the right answer, and I build Salesforce for a living. It stops working when a second or third person needs the same seller records, when you load lists of thousands of rows, when you need follow-up tasks and call or text logging, or when you need to know which campaign produced a contract.
+Three things get called free
+A spreadsheet. Free forever and fully yours, and it does only what you build into it.
+A free tier of a paid CRM. A real CRM with caps on users, records, automation or reporting. The vendor expects you to grow into the paid plan. As of the vendor pages I checked in October 2026, HubSpot's free CRM allows up to 2 users and 1,000 contacts with one automated email action, and Zoho CRM's free edition covers up to 3 users with advanced reporting on paid plans. Check the vendor page before you build on either.
+A free trial. Fine for testing, not a place to run a business.
+The limits that bite a wholesaler first
+Users. A solo operator needs one seat. Add a cold caller and a VA and you need three, which can be the week you hit a free cap.
+Records. One skip-traced list can run into the thousands of rows and fill a 1,000-contact cap in one upload.
+Automation. The first one you need is "new lead means a call task for the owner, due now", then "no contact in seven days means a reminder". If the plan locks workflows, you are back to remembering.
+Calls and texts. If your dialer and texting tool don't write back to the CRM, you have two systems of record, and opt-outs live in one while follow-up runs from the other.
+Reporting. The report that matters is cost per contract by lead source. It needs your spend, the source on every lead and the deal outcome in one place, and it is rarely a free-tier feature.
+Your data. Export a test file before you commit and check that notes, activity history, dates and the source on every lead come with it.
+Seven signs you've outgrown the spreadsheet or the free plan
+More than one person calls or texts sellers, and a seller got two calls from two people this month.
+Follow-ups depend on someone remembering.
+You can't say which list or campaign produced your last closed deal.
+A missed call doesn't turn into a callback task by itself.
+Leads that said "not right now" have no next date.
+You avoid uploading a list because of a record limit, or your buyers list is a text thread.
+Monday numbers take an hour to rebuild by hand.
+Two or more true means staying free is already costing you deals. The Deal Leak Score checks the rest in ten yes/no questions. If you're moving, the cheapest next step is to write your stages on one page, make lead source, status and next follow-up date required, test a trial for two weeks with two automations (missed call becomes a callback task, no next date becomes an alert), and only then compare paid tools against that flow. Export everything first and keep the old record ID in a field in the new system so you can trace anything back.
 How to choose in 15 minutes
 Count the logins. One to three people: an all-in-one is usually enough. Five or more reps, VAs or markets: look harder at reporting, permissions and custom records.
 List the tools you’ll keep. If you love your dialer and data provider, you don’t need them bundled.
@@ -547,6 +569,14 @@ Is BatchLeads a CRM?
 Not really. BatchLeads is a data and outreach tool with list stacking, enrichment and click-to-dial. It has no deal pipeline, so most teams connect it to a CRM.
 How much does Salesforce cost for a wholesaler?
 I don’t quote list prices. Most businesses get a discount from a Salesforce account executive based on the business and number of users. Use the edition picker to work out which edition to ask about.
+Is there a free CRM for real estate wholesalers?
+There are free tiers of general CRMs and there are spreadsheets, but I'm not aware of a free CRM built around wholesaling stages, a dialer and texting. A free setup works for one person with low volume. It strains when a second person joins, when you upload large lists, or when you need follow-up automation and source reporting.
+Can I use HubSpot's free CRM for wholesaling?
+You can, and it can work for a small team. As of the vendor page I checked in October 2026, the free CRM allows up to 2 users and 1,000 contacts with limited automation, and you would build the wholesaling stages, fields and reports yourself. Check HubSpot's current limits before you build on it.
+Is Google Sheets enough as a wholesaling CRM?
+For one person and a modest number of leads, yes. It has no reminders unless you build them, can't stop duplicate sellers, doesn't log calls or texts, and can't enforce opt-outs. It breaks when you add people, texting and automated reminders.
+How many leads before I need a CRM?
+There is no single number. The trigger is people and follow-up: once two people touch leads, or follow-ups depend on memory, a CRM pays for itself by keeping leads from going quiet.
 Sources
 REsimpli: homepage features
 REsimpli: pricing
@@ -576,7 +606,7 @@ HubSpot: CRM pricing
 HubSpot Knowledge Base: understand objects
 Related
 Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce vs Podio · Podio alternatives
-Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
+Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want a second opinion on your shortlist?
 Tell me your team size, lead sources and tools and I’ll tell you which two I’d trial, including when Salesforce isn’t the answer. Start with a free 15-minute call.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
