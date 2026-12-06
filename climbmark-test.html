@@ -133,7 +133,8 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
   <div class="card">
     <h2>Before you start</h2>
     <ul class="tight rules">
-      <li><b>No need to do it all at once.</b> Do one step, press <b>Send this step</b>, and come back whenever you have a few minutes. Each step takes 1 to 6 minutes.</li>
+      <li><b>No need to do it all at once.</b> Do one step, press <b>Send this step</b>, and come back whenever you have time. Most steps take 10 to 15 minutes, the first about 20. All of it is about 5 hours, spread over as many days as you like.</li>
+      <li><b>Keep notes short.</b> One line is enough. Exact error words and a screenshot matter more than long writing.</li>
       <li><b>You need:</b> your phone, your own email, and a quiet spot for a voice call. A laptop helps for one step near the end.</li>
       <li><b>Go in order.</b> The most important things are first.</li>
       <li><b>Never pay.</b> When a card or payment screen opens, stop there and close it.</li>
@@ -177,7 +178,7 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
 
 <div class="wrap">
   <section class="sec" id="final">
-    <div class="sec-h"><h2>Last: your honest take</h2><span class="prio p2">2 minutes</span></div>
+    <div class="sec-h"><h2>Last: your honest take</h2><span class="prio p2">About 10 minutes</span></div>
     <div class="card">
       <label class="f" for="q-easy">From 1 (hard) to 10 (easy), how easy was Climbmark to use?</label>
       <select id="q-easy"><option value="">Pick a number</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
@@ -219,12 +220,12 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
   </section>
 </div>
 </main>
-<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06b.</div></footer>
+<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06c.</div></footer>
 
 <script>
 (function(){
 'use strict';
-var PLAN_VERSION = '2026-12-06b';
+var PLAN_VERSION = '2026-12-06c';
 var TO = 'hello@climbmark.com';
 var SITE = 'https://climbmark.com';
 
@@ -233,24 +234,24 @@ var PARTS = [
  {id:'1', prio:'p1', label:'Most important', title:'Part 1: First look and the free practice call',
   why:'This is what a business owner sees first, usually from an ad, on a phone. If this part fails, nothing else matters.',
   steps:[
-   {id:'1.1', title:'First look at the home page', time:'2 min', url:SITE,
+   {id:'1.1', title:'First look at the home page', time:'15 to 20 min (includes reading the intro)', url:SITE,
     do:['On your phone, open climbmark.com.','Before you scroll, wait 10 seconds and read only what you see.','Then scroll slowly to the bottom and back up.'],
     pass:['The page loads in about 3 seconds or less.','Within 10 seconds you could tell a friend who it is for and what it does.','You can see the main button ("Start a free live call") without hunting.','Nothing overlaps, nothing is cut off, and the page never slides sideways.'],
     ask:'In your own words, what does Climbmark do? Anything you didn\'t understand?'},
-   {id:'1.2', title:'Start the free live practice call', time:'2 min', url:SITE+'/app#seller-try',
+   {id:'1.2', title:'Start the free live practice call', time:'10 min', url:SITE+'/app#seller-try',
     do:['On the home page, tap "Start a free live call".','When your phone asks to use the microphone, tap Allow.','The AI plays a homeowner who might sell their house. You play the buyer calling them.'],
     pass:['The call is ready within about 5 seconds.','You can see who the seller is and how much time is left.','It never asks you to sign up or pay to start.'],
     tip:'The seller may wait for you to talk first. Start with: "Hi, this is (your name). I\'m calling about the house, do you have a minute?"',
     ask:'How long did it take to be ready? Any message you didn\'t expect?'},
-   {id:'1.3', title:'Have the conversation', time:'3 min',
+   {id:'1.3', title:'Have the conversation', time:'15 min',
     do:['Talk for 2 or 3 minutes as if you really want to buy the house.','Ask why they want to sell, ask about the condition of the house, and at some point suggest a price.','Try one awkward moment too: talk over the seller, or go quiet for 5 seconds.'],
     pass:['The seller answers what you actually said, not a canned line.','The voice is clear and answers come back within about 3 seconds.','The call doesn\'t freeze, drop, or switch to typing on its own.','It feels like a real, slightly difficult homeowner.'],
     ask:'Did the seller ever say something that made no sense? What was it?'},
-   {id:'1.4', title:'The score after the call', time:'2 min',
+   {id:'1.4', title:'The score after the call', time:'10 min',
     do:['End the call (or let the time run out).','Read the result screen.'],
     pass:['You get a score out of 100.','You get one specific thing to try next, and it matches what really happened in your call.','It is clear what you can do next (try again, sign up, or connect a CRM).'],
     ask:'What score did you get, and was the advice fair?'},
-   {id:'1.5', title:'The typed call (no microphone)', time:'3 min', url:SITE+'/app#seller-try',
+   {id:'1.5', title:'The typed call (no microphone)', time:'15 min', url:SITE+'/app#seller-try',
     do:['Go back to the home page and start the free call again.','This time choose to type instead of talk. If there is no type option, tap Don\'t Allow when it asks for the microphone.','Type 4 or 5 messages, then end the call.'],
     pass:['You can type and the seller answers in writing.','You still get a score at the end.','If it says you\'ve used your free calls for today, the message is clear and says what you can do instead.'],
     tip:'The free call has a daily limit. If you hit it, copy the exact message into the box and mark Not sure.',
@@ -259,20 +260,20 @@ var PARTS = [
  {id:'2', prio:'p1', label:'Most important', title:'Part 2: Make an account and set up a team',
   why:'Every paying customer goes through this. If people get stuck here, Amr loses them.',
   steps:[
-   {id:'2.1', title:'Make your account with an email code', time:'3 min', url:SITE+'/app#signin',
+   {id:'2.1', title:'Make your account with an email code', time:'10 min', url:SITE+'/app#signin',
     do:['On climbmark.com tap "Sign in" (top right).','Choose "Email me a 6-digit code" and type your own email.','Open the email, then type the code (or tap Sign in in the email).'],
     pass:['The email arrives within 2 minutes. Check spam if not; say so if it was in spam.','The code works the first time.','You land inside the app, and it greets you by your first name.'],
     ask:'Did the email land in spam? Anything confusing on the sign-in screen?'},
-   {id:'2.2', title:'Set up a team', time:'3 min', url:SITE+'/app#owner',
+   {id:'2.2', title:'Set up a team', time:'10 min', url:SITE+'/app#owner',
     do:['Find "Set up a team" (or "Connect your CRM free", which leads there too).','Make a team called "Test team" plus your first name.','Fill in whatever it asks for.'],
     pass:['Takes 2 minutes or less.','Every box is clear about what it wants.','At the end you can see your team.'],
     ask:'Which box or word was unclear, if any?'},
-   {id:'2.3', title:'The owner security step', time:'4 min',
+   {id:'2.3', title:'The owner security step', time:'15 min',
     do:['Open your team\'s dashboard and tap "Invite people".','The app will ask an owner to confirm it\'s really them. Use Touch ID or Face ID if it offers it. If not, follow its steps with an authenticator app (for example Google Authenticator).'],
     pass:['The screen explains why it is asking.','You finish it in 3 minutes or less without searching the web for help.','After that you reach the Invite people page.'],
     tip:'If you get stuck here, that is a very useful finding. Mark Fail and say exactly which screen you were on.',
     ask:'Which option did you use? Where did you hesitate?'},
-   {id:'2.4', title:'Invite someone to the team', time:'3 min',
+   {id:'2.4', title:'Invite someone to the team', time:'10 min',
     do:['On Invite people, invite a second email address of yours (or a friend who agreed).','Look for the invite under "Waiting to join".'],
     pass:['The invite shows under "Waiting to join".','The invite email arrives within 2 minutes and its link opens Climbmark.','You can see how many seats you have left.'],
     ask:'Did the invite email look trustworthy?'}
@@ -280,15 +281,15 @@ var PARTS = [
  {id:'3', prio:'p2', label:'High', title:'Part 3: The free CRM "money look" for owners',
   why:'This is the main offer to owners: connect your CRM and see which marketing brings in deals. Even without a CRM, you can judge whether it makes sense.',
   steps:[
-   {id:'3.1', title:'Read the Connect your CRM screen', time:'3 min', url:SITE+'/app#owner',
+   {id:'3.1', title:'Read the Connect your CRM screen', time:'10 min', url:SITE+'/app#owner',
     do:['In the app, open "Connect your CRM" (or tap "Connect your CRM free" on the home page).','Read it all. Don\'t connect anything unless it\'s your own CRM.'],
     pass:['You can tell which CRMs work (GoHighLevel, Salesforce, REsimpli).','It is clear it\'s free, needs no card, and changes nothing in your CRM.','You know roughly how long it takes and what you will see after.'],
     ask:'As an owner, what would stop you from connecting your CRM here?'},
-   {id:'3.2', title:'The sample numbers', time:'2 min', url:SITE+'/sample',
+   {id:'3.2', title:'The sample numbers', time:'10 min', url:SITE+'/sample',
     do:['Open climbmark.com/sample.','Read the first finding, for example "PPC: $22,750 spent, no contracts".'],
     pass:['You understand what the numbers mean.','You understand why an owner would care.','Nothing looks like a real person\'s private data.'],
     ask:'Explain in one line what the sample says.'},
-   {id:'3.3', title:'Optional: connect a CRM you own', time:'10 min',
+   {id:'3.3', title:'Optional: connect a CRM you own', time:'30 min, optional',
     do:['Only if you have your own GoHighLevel or Salesforce account. Otherwise mark Skip.','Follow the steps to connect and wait for the first finding.'],
     pass:['It connects without errors.','A first finding shows, with numbers from your CRM.'],
     ask:'Which CRM? How long until the first finding?'}
@@ -296,16 +297,16 @@ var PARTS = [
  {id:'4', prio:'p2', label:'High', title:'Part 4: Free month and paying (stop before paying)',
   why:'This is where money comes in. A wrong price or a broken checkout costs real customers.',
   steps:[
-   {id:'4.1', title:'Start the free month', time:'2 min',
+   {id:'4.1', title:'Start the free month', time:'10 min',
     do:['Dashboard, then "Invite people". Find the "Plan and billing" card.','Tap "Start your free month".'],
     pass:['It does not ask for a card.','It says your team now has Growth Team for 30 days.','It shows the date the free month ends.'],
     ask:'What end date did it show?'},
-   {id:'4.2', title:'Open checkout, then stop', time:'3 min', url:SITE+'/pricing',
+   {id:'4.2', title:'Open checkout, then stop', time:'15 min', url:SITE+'/pricing',
     do:['First open climbmark.com/pricing in a new tab and note the Starter Team monthly price.','In the app, open the Plans page and pick Starter Team, monthly.','When the payment page opens, read it. Do not type a card. Close it.'],
     pass:['The payment page shows the same plan and the same price as the pricing page.','It says the payment is handled by Creem (Climbmark\'s payment company).','After closing it you are back in the app with nothing charged and nothing broken.'],
     tip:'Never enter a card. Stop as soon as the payment page is open.',
     ask:'Price on the pricing page vs. price on the payment page.'},
-   {id:'4.3', title:'Is the pricing clear?', time:'2 min', url:SITE+'/pricing',
+   {id:'4.3', title:'Is the pricing clear?', time:'10 min', url:SITE+'/pricing',
     do:['On climbmark.com/pricing, imagine your company has 6 callers.'],
     pass:['Within a minute you can say which plan you\'d need and what it costs a month.','Nothing on the page contradicts itself.'],
     ask:'Which plan and price did you land on?'}
@@ -313,16 +314,16 @@ var PARTS = [
  {id:'5', prio:'p3', label:'Medium', title:'Part 5: Practice inside the app',
   why:'This is what callers use every day once a team signs up.',
   steps:[
-   {id:'5.1', title:'Do level 1 of a job path', time:'6 min',
+   {id:'5.1', title:'Do level 1 of a job path', time:'20 min',
     do:['In the app, pick a job (for example "Acquisitions rep" or "Cold caller").','Do level 1 to the end.','Then reload the page.'],
     pass:['It\'s clear what to do at each screen.','You finish the level and see progress or points.','After reloading, your progress is still there.'],
     ask:'Which job did you pick? Anything that felt like busywork?'},
-   {id:'5.2', title:'A practice call while signed in', time:'4 min',
+   {id:'5.2', title:'A practice call while signed in', time:'15 min',
     do:['Start an AI practice call from inside the app.','Talk or type for 2 minutes, then end it.'],
     pass:['Works as well as the free call in Part 1.','The score is saved, and you can find it again later.'],
     tip:'If it says you have no practice calls left on your plan, copy the exact message into the box and mark Not sure.',
     ask:'Was it better, worse or the same as the free call?'},
-   {id:'5.3', title:'A challenge room (harder sellers)', time:'4 min',
+   {id:'5.3', title:'A challenge room (harder sellers)', time:'15 min',
     do:['Find the challenge rooms and open one.','Try one situation.'],
     pass:['The situation makes sense and feels realistic.','Buttons and labels say what they do.'],
     ask:'Which room? Too easy, right, or too hard?'}
@@ -330,15 +331,15 @@ var PARTS = [
  {id:'6', prio:'p3', label:'Medium', title:'Part 6: Help and getting unstuck',
   why:'When an owner is stuck, they need an answer fast or they leave.',
   steps:[
-   {id:'6.1', title:'Find an answer in Help', time:'2 min', url:SITE+'/help',
+   {id:'6.1', title:'Find an answer in Help', time:'10 min', url:SITE+'/help',
     do:['Open climbmark.com/help.','Find out how to get a refund.'],
     pass:['You find it in under a minute.','The answer is clear.'],
     ask:'How did you find it (search, menu, scrolling)?'},
-   {id:'6.2', title:'Send feedback from the app', time:'2 min',
+   {id:'6.2', title:'Send feedback from the app', time:'10 min',
     do:['In the app, find "Send feedback" (usually at the bottom).','Send: "Test from Amr\'s friend".'],
     pass:['You can find the feedback option.','You see a clear "sent" confirmation.'],
     ask:'Where did you find it?'},
-   {id:'6.3', title:'Reach a person', time:'1 min', url:SITE+'/contact',
+   {id:'6.3', title:'Reach a person', time:'5 min', url:SITE+'/contact',
     do:['Find how to contact Climbmark.'],
     pass:['You can tell how to reach a real person and roughly how fast they answer.'],
     ask:''}
@@ -346,23 +347,23 @@ var PARTS = [
  {id:'7', prio:'p4', label:'Lower', title:'Part 7: Polish and clean-up',
   why:'Smaller things that still shape trust. Do what you can.',
   steps:[
-   {id:'7.1', title:'Read three pages', time:'5 min', url:SITE+'/how-it-works',
+   {id:'7.1', title:'Read three pages', time:'15 min', url:SITE+'/how-it-works',
     do:['Open "How it works", "For owners" (climbmark.com/for-owners) and "What Climbmark does".'],
     pass:['No typos, broken images, dead links or overlapping text.','Each page makes you want to try it, not leave.'],
     ask:'Paste the page and words of any mistake.'},
-   {id:'7.2', title:'Try one free tool', time:'3 min', url:SITE+'/tools/deal-calculator',
+   {id:'7.2', title:'Try one free tool', time:'10 min', url:SITE+'/tools/deal-calculator',
     do:['Open climbmark.com/tools/deal-calculator and put in some made-up numbers.'],
     pass:['The numbers it gives back make sense.','It works on your phone without zooming.'],
     ask:''},
-   {id:'7.3', title:'Dark mode', time:'1 min',
+   {id:'7.3', title:'Dark mode', time:'5 min',
     do:['Open the menu on climbmark.com and turn Dark mode on, browse two pages, then turn it off.'],
     pass:['All text is easy to read in both modes.'],
     ask:''},
-   {id:'7.4', title:'On a laptop or computer', time:'5 min', url:SITE,
+   {id:'7.4', title:'On a laptop or computer', time:'15 min', url:SITE,
     do:['Open climbmark.com on a computer. Sign in with the same email.'],
     pass:['The layout looks good on the big screen.','Your phone gets signed out with a clear message (only one device at a time is allowed).'],
     ask:'What message did the phone show?'},
-   {id:'7.5', title:'Clean up: delete your test account', time:'2 min',
+   {id:'7.5', title:'Clean up: delete your test account', time:'10 min',
     do:['Do this last. In the app, tap your name (top right) to open your account page.','Find "Delete my data" and tap "Delete everything".'],
     pass:['It clearly warns you what will be deleted.','After deleting, signing in again starts a fresh empty account.'],
     tip:'Only do this after you\'ve finished everything else above.',
@@ -427,7 +428,7 @@ PARTS.forEach(function(part){
     var state = el('span', {'class':'st-state'});
     var sum = el('summary', null, [
       el('span', {'class':'num', text:st.id}),
-      el('span', {'class':'st-title'}, [st.title, el('span', {'class':'st-time', text:'About '+st.time})]),
+      el('span', {'class':'st-title'}, [st.title, el('span', {'class':'st-time', text:'About '+st.time+' with your note'})]),
       state
     ]);
     var body = el('div', {'class':'body'});
