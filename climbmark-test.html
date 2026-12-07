@@ -92,6 +92,20 @@ details.step>summary::-webkit-details-marker{display:none}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .btns .btn{flex:1 1 220px}
 .note{font-size:14px;color:var(--text-2);margin-top:10px}
+.timer{margin:2px 0 6px;background:var(--surface-2);border-radius:12px;padding:12px}
+.timer.on{background:var(--accent-soft);outline:2px solid var(--accent)}
+.timer .clock{font-family:var(--display);font-weight:800;font-size:28px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.timer .trow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.timer .trow .btn{min-height:44px;padding:10px 18px;flex:0 0 auto}
+@keyframes blink{50%{opacity:.25}}
+.timer .fix{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.timer .fix[hidden],.timer [hidden]{display:none}
+.timer .fix input{width:90px;font:inherit;padding:8px 10px;border:1px solid #8A8578;border-radius:10px}
+.linkbtn{background:none;border:none;color:var(--accent-text);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:4px 0}
+#run-ind{display:none;margin-top:6px;font-size:14px;font-weight:700;align-items:center;gap:8px}
+#run-ind.on{display:flex}
+#run-ind .btn{min-height:36px;padding:6px 14px;font-size:14px}
+.rdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--bad);animation:blink 1.2s infinite}
 .chip.sent{background:var(--brand);color:#fff}
 .sendrow{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-strong)}
 .sendrow .btn{width:100%}
@@ -134,6 +148,7 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
     <h2>Before you start</h2>
     <ul class="tight rules">
       <li><b>No need to do it all at once.</b> Do one step, press <b>Send this step</b>, and come back whenever you have time. Most steps take 10 to 15 minutes, the first about 20. All of it is about 5 hours, spread over as many days as you like.</li>
+      <li><b>Time each step.</b> Press <b>Start timer</b> when you begin a step and <b>Pause</b> when you stop or take a break. Only one step is timed at a time. If you forget, use <b>Correct the time</b>. Each step's time goes with it when you send it.</li>
       <li><b>Keep notes short.</b> One line is enough. Exact error words and a screenshot matter more than long writing.</li>
       <li><b>You need:</b> your phone, your own email, and a quiet spot for a voice call. A laptop helps for one step near the end.</li>
       <li><b>Go in order.</b> The most important things are first.</li>
@@ -170,7 +185,8 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
 <div class="progress" aria-live="polite">
   <div class="wrap">
     <div class="bar" role="progressbar" aria-label="Steps answered" aria-valuemin="0" id="bar"><i></i></div>
-    <div class="row"><span id="prog-text">0 steps answered</span><a href="#send">Jump to Send</a></div>
+    <div class="row"><span id="prog-text">0 steps answered</span><span id="tot-text"></span></div>
+    <div id="run-ind" role="status"><span class="rdot"></span><span id="run-text"></span><button type="button" class="btn dark" id="run-pause">Pause</button></div>
   </div>
 </div>
 
@@ -220,12 +236,12 @@ footer{padding:30px 0 50px;color:var(--text-3);font-size:13px}
   </section>
 </div>
 </main>
-<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-06c.</div></footer>
+<footer><div class="wrap">For Amr's friends testing Climbmark. Climbmark is at <a href="https://climbmark.com" target="_blank" rel="noopener">climbmark.com</a>. Plan version 2026-12-07.</div></footer>
 
 <script>
 (function(){
 'use strict';
-var PLAN_VERSION = '2026-12-06c';
+var PLAN_VERSION = '2026-12-07';
 var TO = 'hello@climbmark.com';
 var SITE = 'https://climbmark.com';
 
@@ -378,7 +394,7 @@ function load(){ try{ var s = localStorage.getItem(KEY); return s ? JSON.parse(s
 var S = load() || {};
 if (!S.id) S.id = 'FT-' + Math.random().toString(36).slice(2,8).toUpperCase();
 if (!S.started) S.started = new Date().toISOString();
-S.steps = S.steps || {}; S.about = S.about || {}; S.final = S.final || {};
+S.steps = S.steps || {}; S.about = S.about || {}; S.final = S.final || {}; S.time = S.time || {}; S.fixed = S.fixed || {};
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
 save();
 
@@ -442,6 +458,23 @@ PARTS.forEach(function(part){
     body.appendChild(el('h3', {text:'It works if'}));
     body.appendChild(el('div', {'class':'passbox'}, [list(st.pass)]));
     if (st.tip) body.appendChild(el('div', {'class':'tip', text:st.tip}));
+    var clock = el('span', {'class':'clock', 'aria-label':'Time on this step'});
+    var tBtn = el('button', {type:'button', 'class':'btn primary'});
+    tBtn.addEventListener('click', function(){ if (S.run && S.run.id === st.id) pauseTimer(); else startTimer(st.id); });
+    var fixBtn = el('button', {type:'button', 'class':'linkbtn', text:'Correct the time'});
+    var fixIn = el('input', {type:'number', min:'0', max:'600', step:'1', inputmode:'numeric', 'aria-label':'Minutes spent on step '+st.id});
+    var fixSave = el('button', {type:'button', 'class':'btn dark', text:'Save'});
+    var fixRow = el('div', {'class':'fix', hidden:'hidden'}, [el('span', {text:'Minutes on this step:'}), fixIn, fixSave]);
+    fixBtn.addEventListener('click', function(){ fixIn.value = String(Math.round(stepMs(st.id) / 60000)); fixRow.hidden = !fixRow.hidden; if (!fixRow.hidden) fixIn.focus(); });
+    fixSave.addEventListener('click', function(){
+      var m = parseInt(fixIn.value, 10); if (isNaN(m) || m < 0 || m > 600) { fixIn.focus(); return; }
+      if (S.run && S.run.id === st.id) S.run = null;
+      S.time[st.id] = m * 60000; S.fixed[st.id] = true; touch(st.id); save(); fixRow.hidden = true; paintTimers(); paintStep(st.id); paintNext();
+    });
+    var tWarn = el('div', {'class':'warn-msg', hidden:'hidden'});
+    var tBox = el('div', {'class':'timer'}, [el('div', {'class':'trow'}, [clock, tBtn]), tWarn, fixBtn, fixRow]);
+    body.insertBefore(tBox, body.firstChild);
+    st._clock = clock; st._tBtn = tBtn; st._tBox = tBox; st._tWarn = tWarn;
     var v = el('div', {'class':'verdict', role:'group', 'aria-label':'Result for step '+st.id});
     ['pass','fail','unsure','skip'].forEach(function(k){
       var b = el('button', {type:'button', 'data-v':k, 'aria-pressed':'false', text:VLABEL[k]});
@@ -514,6 +547,40 @@ function paintShots(id){
     box.appendChild(el('figure', null, [el('img', {src:rec.url || '', alt:rec.name}), del]));
   });
 }
+function pad(n){ return (n < 10 ? '0' : '') + n; }
+function fmt(ms){ var s = Math.max(0, Math.floor(ms / 1000)); return Math.floor(s / 3600) + ':' + pad(Math.floor(s / 60) % 60) + ':' + pad(s % 60); }
+function stepMs(id){ return (S.time[id] || 0) + (S.run && S.run.id === id ? Math.max(0, Date.now() - S.run.t0) : 0); }
+function totalMs(){ var t = 0; ALL.forEach(function(s){ t += stepMs(s.id); }); return t; }
+function touch(id){ var r = S.steps[id]; if (r && r.sentAt){ r.at = new Date().toISOString(); } }
+function pauseTimer(){
+  if (!S.run) return;
+  var id = S.run.id; S.time[id] = (S.time[id] || 0) + Math.max(0, Date.now() - S.run.t0); S.run = null;
+  touch(id); save(); paintTimers(); paintStep(id); paintNext();
+}
+function startTimer(id){
+  if (S.run && S.run.id !== id) pauseTimer();
+  S.run = {id: id, t0: Date.now()}; save(); paintTimers();
+}
+var LONG = 2 * 3600 * 1000;
+function paintTimers(){
+  ALL.forEach(function(s){
+    if (!s._clock) return;
+    var on = !!(S.run && S.run.id === s.id);
+    s._clock.textContent = fmt(stepMs(s.id)) + (S.fixed[s.id] ? ' (corrected)' : '');
+    s._tBtn.textContent = on ? 'Pause' : (stepMs(s.id) ? 'Resume timer' : 'Start timer');
+    s._tBtn.className = on ? 'btn dark' : 'btn primary';
+    s._tBox.className = on ? 'timer on' : 'timer';
+    var long = on && Date.now() - S.run.t0 > LONG;
+    s._tWarn.hidden = !long;
+    if (long) s._tWarn.textContent = 'This timer has been running for ' + fmt(Date.now() - S.run.t0) + ' without a pause. If you forgot to pause it, press Pause, then Correct the time.';
+  });
+  var ind = document.getElementById('run-ind');
+  if (S.run){ ind.className = 'on'; document.getElementById('run-text').textContent = 'Timing step ' + S.run.id + ': ' + fmt(stepMs(S.run.id)); }
+  else ind.className = '';
+  document.getElementById('tot-text').textContent = 'Total time ' + fmt(totalMs());
+}
+document.getElementById('run-pause').addEventListener('click', pauseTimer);
+setInterval(function(){ if (S.run) paintTimers(); }, 1000);
 function isSent(id){ var r = S.steps[id]; return !!(r && r.sentAt && r.v && (!r.at || r.at <= r.sentAt)); }
 var NEXT = null;
 function paintNext(){
@@ -569,7 +636,7 @@ bindField('t-name', S.about, 'name'); bindField('t-device', S.about, 'device'); 
 bindField('q-easy', S.final, 'easy'); bindField('q-confusing', S.final, 'confusing'); bindField('q-would', S.final, 'would'); bindField('q-fake', S.final, 'fake'); bindField('q-else', S.final, 'else');
 
 ALL.forEach(function(s){ paintStep(s.id); });
-paintProgress(); paintNext();
+paintProgress(); paintNext(); paintTimers();
 if (NEXT){ var dn = document.getElementById('step-' + NEXT.id); if (dn) dn.open = true; }
 openDb().then(dbAll).then(function(rows){
   rows.forEach(function(r){ (SHOTS[r.step] = SHOTS[r.step] || []).push({k:r.k, step:r.step, name:r.name, blob:r.blob}); });
@@ -586,6 +653,7 @@ function report(){
   L.push('Report: ' + S.id + ' | Plan: ' + PLAN_VERSION);
   L.push('Started: ' + S.started + ' | Sent: ' + new Date().toISOString());
   L.push('Tester: ' + name + ' | Device: ' + (oneLine(S.about.device) || '-') + ' | Browser: ' + (oneLine(S.about.browser) || '-'));
+  L.push('Total time: ' + fmt(totalMs()) + ' (timer on this page)');
   L.push('Totals: ' + c.pass + ' pass, ' + c.fail + ' fail, ' + c.unsure + ' not sure, ' + c.skip + ' skipped, ' + c.none + ' not tested, ' + shotCount() + ' screenshots');
   L.push('');
   function block(v, head){
@@ -594,7 +662,7 @@ function report(){
     L.push(head);
     rows.forEach(function(s){
       var n = oneLine(S.steps[s.id].n), shots = (SHOTS[s.id] || []).map(function(r){ return r.name; });
-      L.push('- ' + s.id + ' ' + s.title + (n ? ': ' + n : '') + (shots.length ? ' [screens: ' + shots.join(', ') + ']' : ''));
+      L.push('- ' + s.id + ' ' + s.title + ' [time ' + fmt(stepMs(s.id)) + (S.fixed[s.id] ? ', corrected' : '') + ']' + (n ? ': ' + n : '') + (shots.length ? ' [screens: ' + shots.join(', ') + ']' : ''));
     });
     L.push('');
   }
@@ -636,6 +704,8 @@ function stepText(st){
     'Step ' + st.id + ': ' + st.title,
     'Result: ' + (VLABEL[r.v] || 'not marked').toUpperCase(),
     'Notes: ' + (oneLine(r.n) || '-'),
+    'Time on this step: ' + fmt(stepMs(st.id)) + (S.fixed[st.id] ? ' (corrected by tester)' : ''),
+    'Total time so far, all steps: ' + fmt(totalMs()),
     'Screenshots: ' + (shots.length ? shots.join(', ') + ' (attached)' : 'none'),
     '',
     'Sent: ' + new Date().toISOString(),
@@ -647,6 +717,7 @@ function mailTo(subj, body){
 }
 function sendStep(st){
   var r = S.steps[st.id] || {}; if (!r.v) return;
+  if (S.run && S.run.id === st.id){ S.time[st.id] = (S.time[st.id] || 0) + Math.max(0, Date.now() - S.run.t0); S.run = null; save(); paintTimers(); }
   var subj = 'Climbmark friend test ' + S.id + ' step ' + st.id + ' ' + VLABEL[r.v] + ' - ' + (oneLine(S.about.name) || 'friend');
   var text = stepText(st);
   var files = [];
@@ -671,6 +742,7 @@ function sendStep(st){
 }
 document.getElementById('b-take').addEventListener('click', function(){
   var body = ['CLIMBMARK FRIEND TEST, HONEST TAKE', 'Report: ' + S.id + ' | Plan: ' + PLAN_VERSION, head(), '',
+    'Total time, all steps: ' + fmt(totalMs()) + ' (' + ALL.filter(function(s){ return stepMs(s.id) > 0; }).length + ' steps timed)',
     'Ease 1-10: ' + (S.final.easy || '-'),
     'Most confusing: ' + (oneLine(S.final.confusing) || '-'),
     'Would try with 5 callers: ' + (oneLine(S.final.would) || '-'),
