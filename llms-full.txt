@@ -3939,7 +3939,7 @@ If the fee isn't on your closed deals yet, start saving it now: the planned fee,
 Is an assignment fee taxed?
 Fees you earn wholesaling as a business are generally self-employment income, and the IRS asks anyone with $400 or more of net self-employment earnings to file Schedule SE. How your fees are reported and what you can deduct against them are questions for your CPA. Your CRM can make that conversation short: every closed deal with the fee, the closing date, the title company and the marketing cost of the lead, in one report you export at year end.
 When a buyer pushes your fee down
-A buyer who tries to cut the fee before closing usually points at something. Repairs found at the walkthrough, comps that came in lower, a title problem, a longer timeline than they planned. Add a picklist for the reason on the deal and save the fee before and after the cut. After a few months the report shows whether your repair estimates run low or your ARVs run high, so you can fix the number when you go under contract instead of giving it back at closing.
+A buyer who tries to cut the fee before closing usually points at something: repairs found at the walkthrough, comps that came in lower, a title problem or a longer timeline than they planned. Add a field for the reason on the deal and save the fee before and after the cut. After a few months the report shows whether your repair estimates run low or your ARVs run high, so you can fix the number when you go under contract instead of giving it back at closing.
 What to track in your CRM
 Planned fee vs closed fee
 Save the fee you expected when you went under contract and the fee that actually closed. The gap shows how often buyers push back and on which kinds of deals.
