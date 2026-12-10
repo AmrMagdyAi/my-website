@@ -884,11 +884,11 @@ On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, R
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
-## Climbmark: your CRM already has the answers | Amr Magdy
+## Climbmark: turn more of the leads you pay for into deals | Amr Magdy
 URL: https://amrmagdy.com/climbmark
 
 The app I built Climbmark, for home-buying and wholesaling companies
-Your CRM already has the answers. Climbmark does the digging.
+Turn more of the leads you already pay for into deals. No new CRM to switch to.
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses. AI reads your team's recorded calls and text threads, and every Monday you see which sources bring back fees, which signed deals are slipping and which sellers to call first.
 No migration, and nothing extra for your team to fill in. I built it for companies that already run, and want the answers without someone digging through reports.
 Connect your CRM. Look back 13 weeks. Then decide.
