@@ -2016,7 +2016,7 @@ Wholesaling | Fast follow-up on seller leads, calling and texting, a cash buyer 
 Flips | The deal keeps going after you buy: rehab budget, contractor, draws, days to resale and the final profit next to the lead source | A CRM that lets you add a project record to the deal, or a project tool linked to the deal by address
 Rentals and BRRRR | Acquisitions: sellers, offers and lead sources. Tenants, rent and repairs live in property management software | Keep the two systems apart and match them on the property address, so you can still see what each source cost per door
 A home-buying company in more than one market | Lead source and cost per deal by market, shared lead queues, routing to the right acquisitions rep, reports the owner trusts | A CRM you can shape to your process, such as Salesforce for real estate investors
-Private or DSCR lending | Borrowers, applications, loans, draws and renewal dates instead of sellers and offers | A CRM with custom records for loans; investor CRMs built for wholesaling rarely fit
+Private or DSCR lending | Borrowers, applications, loans, draws and renewal dates instead of sellers and offers | A CRM with custom records for loans. Investor CRMs built for wholesaling rarely fit
 If you do more than one of these, pick the CRM for the part that brings in the leads, and connect the rest to it.
 What records and fields should a real estate CRM have?
 Record | One per | Must-have fields
@@ -2108,7 +2108,7 @@ A CRM built around motivated sellers instead of home buyers: seller leads with t
 Do landlords need a CRM or property management software?
 Usually both. The CRM runs acquisitions: sellers, offers and lead sources. Property management software runs tenants, rent and repairs. Match the two on the property address so you can see what each lead source cost per door.
 What should a real estate investor CRM track?
-Sellers with lead source and next follow-up date, properties, every offer, contracts, buyers with buy boxes, campaigns with spend, and every call and text with an outcome.
+Sellers with lead source and next follow-up date, properties, every offer, contracts, buyers with buy boxes, campaigns with spend and every call and text with an outcome.
 How is an investor CRM different from a realtor CRM?
 A realtor CRM centers on buyers, listings and the sphere of influence. An investor CRM centers on motivated sellers, offers, contracts, dispositions to cash buyers and cost per deal by lead source.
 How long does it take to set up a real estate CRM?
@@ -2127,7 +2127,7 @@ Salesforce Help: Open CTI end of life
 Salesforce Help: Data Import Wizard limits
 Related
 Best CRM for wholesalers (2026) · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce features · Integrations · Statistics · All guides · All free tools
-Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
+Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want this built for your team?
 I build Salesforce for real estate investors and wholesalers: the data model, stages, automation, integrations and Monday numbers in this guide, set up around your process. Moving from Podio, REsimpli, GoHighLevel or a spreadsheet? I move teams to Salesforce at a fixed price, history included. Start with a free 15-minute call.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM .
