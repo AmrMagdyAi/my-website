@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-09
+> Generated: 2026-12-10
 
 
 ---
@@ -398,7 +398,7 @@ BatchLeads and DealMachine: data tools, not CRMs
 BatchLeads (owned by PropStream since July 2025) does list stacking, enrichment and driving for dollars, and has no deal pipeline. DealMachine moved to per-user plans with data credits in July 2026, and its own comparison lists SMS as not included. Most teams pair either one with a CRM. PropStream acquisition · DealMachine pricing
 Follow Up Boss and HubSpot: built for someone else
 Follow Up Boss is built for agent teams: great routing and texting, no list or dispositions tools. HubSpot is a solid small-business CRM, but a custom Property object needs the Enterprise tier. Follow Up Boss · HubSpot objects More: Salesforce vs Follow Up Boss .
-Starting small? Read what free CRMs give you and where they stop . Running a home-buying company? See the seven jobs your CRM has to do .
+Starting small? Read what free CRMs give you and where they stop . Running a home-buying company? See the seven jobs your CRM has to do . Flipping, renting or lending instead of wholesaling? See which real estate investor CRM fits how you invest .
 Free CRM or a spreadsheet first? Where free stops working
 If you're one person with a few dozen new leads a month, free is often the right answer, and I build Salesforce for a living. It stops working when a second or third person needs the same seller records, when you load lists of thousands of rows, when you need follow-up tasks and call or text logging, or when you need to know which campaign produced a contract.
 Three things get called free
@@ -1985,6 +1985,152 @@ Trust & Will: Are probate records public? . What probate records contain and how
 Salesforce Developers: Schedule your path in Salesforce Flow . Tasks scheduled from a date field that move when the date changes
 Working probate leads in Salesforce?
 I build Salesforce for investor teams. For probate, that means case records, contact roles, a pipeline that matches the court's timeline and follow-up driven by the case dates. Start with a free 15-minute call, or connect your CRM to Climbmark free.
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
+## Real Estate Investor CRM: How to Choose and Set One Up (2026)
+URL: https://amrmagdy.com/real-estate-crm-guide
+
+Real estate investor CRM: how to choose and set one up.
+A real estate CRM for investors is the system that tracks every seller, property, offer and buyer and makes sure no lead is forgotten. This guide covers how to choose one, the records and stages it needs, what to automate and connect, the numbers to review weekly, compliance, and a 30-day setup plan, with links to every free tool on this site. Two specific cases have their own guides: free CRMs for wholesalers and a CRM for a we-buy-houses company .
+Already on GoHighLevel or Salesforce? See which of your lead sources turned into fees over the last 13 weeks, once your fees are matched in setup. Connect your CRM free
+A real estate CRM is the system that holds every seller, property, offer and buyer, and makes sure no lead is forgotten . For investors it replaces sticky notes, spreadsheets and memory.
+The parts that matter: a data model built around properties, pipeline stages with rules, automation for follow-up, integrations with your phone and lead sources, and five numbers you review every week.
+This guide links every free tool, checklist and deep dive on this site, so you can build or fix your CRM in order.
+Contents: What it is Do you need one Types By kind of investor Data model Stages Automation Follow-up Integrations Reports Compliance 30-day setup Mistakes Toolkit
+What is a real estate CRM?
+A CRM (customer relationship management system) is a database plus rules. For a real estate investor, the database holds sellers, properties, offers, contracts and buyers; the rules decide who calls a lead, when, and what must be captured before a lead moves forward. A real estate agent CRM is built around buyers and listings; an investor CRM is built around motivated sellers, offers and dispositions. That difference is why generic advice often doesn’t fit wholesalers.
+When does an investor need a CRM?
+When a lead can be forgotten and nobody notices. In practice: more than one person talks to sellers, follow-ups depend on memory, or you can’t say which list paid for your last deal. The 7-sign checklist walks through it, including what a spreadsheet still does well.
+What kinds of real estate CRMs are there?
+Type | Good at | Watch for
+Investor-specific CRMs | Ready on day one: seller fields, stages, often calling and texting built in | Limits on custom data and reports as you grow
+General CRMs (HubSpot, Pipedrive and similar) | Clean pipelines, email, easy start | Built for B2B sales; property and offer tracking is on you
+Salesforce | Your own data model, deep automation, any report, large integration ecosystem | Needs setup; edition decides what’s possible
+Podio and no-code tools | Flexible and cheap to start | Becomes hard to maintain; see moving off Podio
+Side-by-side with sources: Salesforce vs investor CRMs · Salesforce vs Follow Up Boss · wholesaling CRM .
+Which CRM fits which kind of investor?
+"Real estate investor" covers very different businesses, and the first thing the CRM has to get right changes with each one. Start from how you make money, then pick the type.
+How you invest | What the CRM has to do first | Where to start
+Wholesaling | Fast follow-up on seller leads, calling and texting, a cash buyer list with buy boxes | An investor-specific CRM for a small team; compare them in best CRM for wholesalers
+Flips | The deal keeps going after you buy: rehab budget, contractor, draws, days to resale and the final profit next to the lead source | A CRM that lets you add a project record to the deal, or a project tool linked to the deal by address
+Rentals and BRRRR | Acquisitions: sellers, offers and lead sources. Tenants, rent and repairs live in property management software | Keep the two systems apart and match them on the property address, so you can still see what each source cost per door
+A home-buying company in more than one market | Lead source and cost per deal by market, shared lead queues, routing to the right acquisitions rep, reports the owner trusts | A CRM you can shape to your process, such as Salesforce for real estate investors
+Private or DSCR lending | Borrowers, applications, loans, draws and renewal dates instead of sellers and offers | A CRM with custom records for loans; investor CRMs built for wholesaling rarely fit
+If you do more than one of these, pick the CRM for the part that brings in the leads, and connect the rest to it.
+What records and fields should a real estate CRM have?
+Record | One per | Must-have fields
+Lead / Seller | Person who might sell | Lead source (picklist), phone, motivation, timeline, consent and opt-out, next follow-up date, owner
+Property | Address | Address, type, beds/baths, condition, ARV, repair estimate, occupancy, list/owner status
+Deal (Opportunity) | Property you’re working to contract | Stage, offer amount, MAO, contract price, closing date, exit type, dead reason
+Offer | Each offer made | Amount, date, rep, status (so offers made vs signed is reportable)
+Buyer | Cash buyer or fund | Buy box (zips, price range, property types), proof of funds, last deal
+Campaign | List, mailer, PPC or channel | Spend, dates, channel, so cost per lead and per deal compute
+Activities | Call, text, email, task | Outcome (picklist), attempt number, recording link
+The full field list with picklist values is in the free CRM field kit . Definitions of every term: wholesaling CRM glossary .
+What pipeline stages should a wholesaler use?
+Stage | Enters when | Can’t leave without
+New | Lead created | First contact attempt logged
+Contacted | Talked to the seller | Timeline, reason, condition, next follow-up date
+Appointment | Walkthrough or call booked | Date, address confirmed, decision makers known
+Offer made | Offer sent | Offer amount, MAO, offer date
+Under contract | Seller signed | Contract price, signed contract on file, closing date, title company
+Marketing to buyers | Dispo started | Assignment ask, buyers sent
+Assigned / Closed | Buyer signed or closed | Buyer, assignment price, fee, exit type
+Dead | Any stage | Dead reason (picklist) and a re-contact date if it’s “not now”
+Rules like “can’t leave without” are validation rules in Salesforce; most investor CRMs support required fields per stage too. See data quality features . The entry rule, exit rule, owner and time limit for each stage are in wholesaling pipeline stages .
+What should a real estate CRM automate?
+New lead → assigned owner and a call task due within minutes. Contacting within an hour made firms nearly 7× as likely to qualify a lead .
+Missed inbound call → callback task plus a text, if you have consent. Only 2% of unanswered callers leave a voicemail .
+No activity in 7 days → follow-up task for the owner.
+“Not now” → re-contact date and a long-term cadence, not a dead lead.
+Under contract → title task, dispo alert and buyer list match.
+Offer above MAO → manager approval.
+Duplicate lead → alert and merge, keeping the first source.
+Monday → the five KPI numbers emailed to the owner.
+Examples in Salesforce: 15 automation recipes for wholesalers .
+How much follow-up does a seller lead need?
+More than most teams give it. 93% of converted leads were reached by the sixth call attempt in Velocify’s 2012 data, yet half of leads in the same research were never called a second time. Build the cadence into the CRM so it doesn’t depend on memory: follow-up cadence builder · speed to lead guide · all 62 statistics .
+What should a real estate CRM connect to?
+Tool | Why connect it | Guide
+Phone / dialer | Every call and outcome on the lead | Dialers
+Texting | Texts in the same timeline; opt-outs respected | Texting and 10DLC
+Lead sources | Source on every lead, through to the deal | Lead sources
+E-signature | Contracts on the deal | DocuSign
+Accounting | Fees invoiced and collected, reportable | QuickBooks
+Everything else | Email, files, Slack, maps, scheduling | All integrations
+Which numbers should an investor review every week?
+Five is enough to run the business: new leads by source, speed to first contact, offers made, contracts signed, and cost per kept deal. Fall-outs come out of the count. More on weekly numbers: the Monday 5 · KPIs in Salesforce · pipeline dashboard · kept deal map .
+Calculators: cost per deal · which lead source makes money · deal analyzer (MAO) · team capacity · missed call cost .
+AI on top of the CRM: Salesforce AI and Agentforce for investors .
+What compliance rules affect an investor’s CRM?
+Texting: app-to-person texts over 10DLC numbers in the US require brand and campaign registration, per Twilio. CTIA’s guidance calls for express written consent for marketing texts and advises against rented, sold or shared lists. Store consent and opt-out on the lead. Texting guide
+Calling: keep DNC flags from your list or skip-tracing provider on the record, and make every dialer respect them.
+Platform changes: Salesforce’s Open CTI, used by many dialers, reaches end of life on February 28, 2028. Dialer guide
+This is not legal advice; state wholesaling and telemarketing rules vary.
+How do you set up a real estate CRM in 30 days?
+Week 1: Decide the model
+Write your stages on one page, with the fields required to leave each one. Pick lead source values. Decide who owns which leads.
+Week 2: Build and import
+Create fields, stages and rules. Clean and import one list first; the Data Import Wizard handles up to 50,000 records at a time in Salesforce. Check duplicates before the rest.
+Week 3: Connect and automate
+Phone and texting first, then web forms and lead sources. Turn on the new-lead task, missed-call task and no-activity sweep.
+Week 4: Train and measure
+Train on the five things each role does daily. Start the Monday review with the five numbers. Fix the field people skip most. See getting your team to use it .
+Moving from another system: switching to Salesforce · Podio migration checklist · replacing Zapier chains .
+What are the most common real estate CRM mistakes?
+Mistake | Fix
+Lead source typed as free text | One picklist, set automatically
+Leads with no next step | Every open lead has a task with a due date
+“Dead” used for “not now” | A not-now status with a re-contact date
+Source lost when the lead becomes a deal | Map the source to the deal and keep it to close
+Each rep with their own offer math | One MAO formula on the deal
+Fall-outs counted as wins | Cancelled contracts out of campaign ROI
+Calls logged in the dialer only | Outcome fields on the Salesforce record
+Building everything before anyone uses it | Launch the core in 30 days, then add
+Score your own setup in two minutes: Deal Leak Score .
+Every free tool and guide on this site
+Area | Tools and guides
+Choose | Do I need a CRM? · Salesforce vs investor CRMs · Is Salesforce worth it? · Which Salesforce edition? · Edition picker tool
+Run the team | Dispositions · Driving for dollars · VA access · 15 automation recipes
+Build | CRM field kit · 37 Salesforce features · configuration object · cold caller handoff
+Connect | Integrations hub · Zapier · RingCentral
+Respond | Speed to lead · Statistics · Follow-up cadence · Lead routing
+Deal math | MAO and deal analyzer · Assignment fee · Assignment vs double close · Double closing costs · Cash buyers list
+Rentals | BRRRR · DSCR · Rental yield
+Measure | 20 report recipes · Monday 5 · Deal Leak Score · Climbmark
+Outside the US | Canada · UK
+Questions
+What is the best CRM for real estate investors?
+It depends on how you invest and how big the team is. Wholesalers and small flipping teams usually start fastest with an investor-specific CRM. Landlords need acquisitions in the CRM and tenants in property management software. Home-buying companies in several markets usually need a CRM they can shape, such as Salesforce, to see cost per deal by market and source.
+What is a real estate investor CRM?
+A CRM built around motivated sellers instead of home buyers: seller leads with their source, properties, offers, contracts, cash buyers and the cost of each lead source. It tells you who to call next and which marketing turned into deals.
+Do landlords need a CRM or property management software?
+Usually both. The CRM runs acquisitions: sellers, offers and lead sources. Property management software runs tenants, rent and repairs. Match the two on the property address so you can see what each lead source cost per door.
+What should a real estate investor CRM track?
+Sellers with lead source and next follow-up date, properties, every offer, contracts, buyers with buy boxes, campaigns with spend, and every call and text with an outcome.
+How is an investor CRM different from a realtor CRM?
+A realtor CRM centers on buyers, listings and the sphere of influence. An investor CRM centers on motivated sellers, offers, contracts, dispositions to cash buyers and cost per deal by lead source.
+How long does it take to set up a real estate CRM?
+A usable core (stages, required fields, lead sources, phone logging and the key automations) can be live in about 30 days. Reports and extra integrations come after the team is using it.
+Can a CRM help with speed to lead?
+Yes. Automatic assignment and a task due within minutes for every new lead, plus a callback task for missed calls, make response time a process instead of a habit.
+Sources
+Harvard Business Review: The Short Life of Online Sales Leads (2011)
+Validity: The State of CRM Data Management in 2025
+Salesforce: State of Sales report announcement (Feb 2026)
+ATTOM: Q2 2026 U.S. Home Flipping Report
+BatchData: Investor Pulse Q2 2026
+Twilio: A2P 10DLC
+CTIA Messaging Principles and Best Practices (2023)
+Salesforce Help: Open CTI end of life
+Salesforce Help: Data Import Wizard limits
+Related
+Best CRM for wholesalers (2026) · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce features · Integrations · Statistics · All guides · All free tools
+Last updated October 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
+Want this built for your team?
+I build Salesforce for real estate investors and wholesalers: the data model, stages, automation, integrations and Monday numbers in this guide, set up around your process. Moving from Podio, REsimpli, GoHighLevel or a spreadsheet? I move teams to Salesforce at a fixed price, history included. Start with a free 15-minute call.
+On GoHighLevel or Salesforce? See what Climbmark finds in your CRM .
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
