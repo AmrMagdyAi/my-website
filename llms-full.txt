@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-13
+> Generated: 2026-12-16
 
 
 ---
@@ -4232,8 +4232,8 @@ Job | What to look for | Tools named on this site | The usual mistake
 5. Sign contracts | Templates for purchase and assignment contracts, signed copy returned to the deal ( example ) | DocuSign | Signed copies saved in someone's inbox
 6. Close with title | A shared place for the closing file and a status the CRM can read | Your title partner's own system | Retyping closing dates into the CRM by hand
 7. Book the money | The assignment fee tied to the deal and its source ( fee guide ) | QuickBooks ( how it connects ) | No link between the fee and the lead source that produced it
-The job most stacks skip is the last one: knowing which lead source actually paid you. No tool on the list above answers it by itself, because the answer sits across the list tool, the CRM and the books. You can read it from your own CRM ( how to do it ), or Climbmark reads it from a connected Salesforce or GoHighLevel as a 13-week look at money by source. Climbmark does not replace any tool in the table. It sits on top of the CRM you already use, and it also has practice calls for new reps.
-Choosing between two tools for the same job? Ask three things. Does it write back to the CRM without a person copying? Does it read consent from the CRM before it contacts anyone? Does your team open it every day? A tool that fails all three is a candidate to cut; the section on what to cut below shows the order.
+A question that is easy to leave unanswered: which lead source actually paid you? No tool on the list above answers it by itself, because the answer sits across the list tool, the CRM and the books. You can read it from your own CRM ( how to do it ), or Climbmark reads it from a connected Salesforce or GoHighLevel as a 13-week look at money by source. Climbmark does not replace any tool in the table. It sits on top of the CRM you already use, and it also has practice calls for new reps.
+Choosing between two tools for the same job? Ask three things. Does it write back to the CRM without a person copying? Does it read consent from the CRM before it contacts anyone? Does your team open it every day? A tool that fails all three is a candidate to cut. The section on what to cut below shows the order.
 Why does a stack drift into five versions of the truth?
 Tools are added one problem at a time. A list tool for leads, a dialer for calls, a texting app for follow-up. Each one starts its own contact list.
 Nobody wrote down who owns what. So every tool is edited by whoever has it open.
