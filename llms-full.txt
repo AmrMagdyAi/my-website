@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-10
+> Generated: 2026-12-16
 
 
 ---
@@ -484,7 +484,7 @@ Follow Up Boss: pricing
 HubSpot: CRM pricing
 HubSpot Knowledge Base: understand objects
 Related
-Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce vs Podio · Podio alternatives
+Wholesaling software by job · Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce vs Podio · Podio alternatives
 Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want a second opinion on your shortlist?
 Tell me your team size, lead sources and tools and I’ll tell you which two I’d trial, including when Salesforce isn’t the answer. Start with a free 15-minute call.
@@ -708,8 +708,8 @@ A first-response rule, the fields to lock, sellers who come back months later, a
 Report type, filter, grouping and measure for leads, speed to lead, offers, cost per deal and dispo.
 Your Salesforce Dashboard and Your Bank Account Disagree. Here's Why.
 Ten causes, from the running user to date fields, a 20-minute check and how to stop it happening again.
-Wholesaling Tech Stack: Which Tool Owns What
-The layers of a wholesaling stack, which tool should own each record, the sync rules and a checklist to cut duplicates.
+Wholesaling Software by Job: What Each Tool Should Own
+Seven jobs from lead data to accounting, what to look for in each, and which tool should own each record.
 Lead, Opportunity or Property: How to Model a Seller in Salesforce
 When to convert a lead, what conversion carries over, three patterns and how to handle returning sellers.
 CRM Tags for Wholesalers: Tags, Fields or Campaigns?
@@ -2126,7 +2126,7 @@ CTIA Messaging Principles and Best Practices (2023)
 Salesforce Help: Open CTI end of life
 Salesforce Help: Data Import Wizard limits
 Related
-Best CRM for wholesalers (2026) · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce features · Integrations · Statistics · All guides · All free tools
+Wholesaling software by job · Best CRM for wholesalers (2026) · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce features · Integrations · Statistics · All guides · All free tools
 Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want this built for your team?
 I build Salesforce for real estate investors and wholesalers: the data model, stages, automation, integrations and Monday numbers in this guide, set up around your process. Moving from Podio, REsimpli, GoHighLevel or a spreadsheet? I move teams to Salesforce at a fixed price, history included. Start with a free 15-minute call.
@@ -4213,4 +4213,95 @@ Trailhead: Visualize Success with Path and Kanban . Up to five key fields and up
 Salesforce Help: Create or Edit Key Fields Using Sales Path . Where Path settings and key fields are configured
 Want your stages checked against your real deals?
 Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM and thinking about a move? Stage design is the first thing we map.
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
+## Wholesaling Software by Job: What Each Tool Should Own
+URL: https://amrmagdy.com/wholesaling-tech-stack-system-of-record
+
+Wholesaling software by job: what each tool does, and which one holds the truth
+Looking for real estate wholesaling software? Start with the job, not the product name. A typical wholesaling team has a list tool, a dialer, a texting tool, a CRM, an e-sign tool, a spreadsheet for buyers and an accounting app. Each one holds a piece of the same seller or deal, and when two of them disagree nobody knows which is right. The status says "offer sent" in one place and "dead" in another, a seller who opted out is still in the dialer, and the buyer you promised a deal to has three phone numbers. The fix is not another tool. It is a short written rule for each record: one tool owns it, the others read from it or feed it, and conflicts are settled the same way every time. This guide gives the map, the rules, and a checklist for cutting the duplicates.
+Choose one system of record, usually the CRM, for sellers, buyers, deals and their status. Treat every other tool as an input (lead and data tools, dialers, texting, e-sign) or an output (accounting, reports). For each record type write down who owns it, what may be edited elsewhere, which field matches records (phone, email or property address) and what wins in a conflict. Then remove any tool whose job another tool already does.
+Which wholesaling software do you need for each job?
+Seven jobs, in the order a deal moves through them. You do not need a separate product for all seven. Many teams cover two or three jobs with one tool, which is fine as long as you know which tool owns the record.
+Job | What to look for | Tools named on this site | The usual mistake
+1. Find and list leads | Owner data, skip tracing, list filters, a source tag on every record | PropStream, DealMachine, BatchLeads | Treating the list tool as the place to track status
+2. Call sellers | Call logging into your CRM, call lists, outcomes, recordings | RingCentral, Aircall, Dialpad, Twilio ( how each connects ) | Outcomes that stay in the dialer and never reach the deal
+3. Text and email | Templates, a message thread tied to the seller, reads consent from the CRM ( texting and consent ) | Built into most CRMs, or a separate texting app | A second contact list with its own opt-outs
+4. Track sellers, buyers and deals | Custom stages, tasks, buyer buy boxes, source and cost per deal, reports your team reads | Salesforce, GoHighLevel, REsimpli, Podio ( compared here ) | Picking by price or by the demo, then bending your process to fit
+5. Sign contracts | Templates for purchase and assignment contracts, signed copy returned to the deal ( example ) | DocuSign | Signed copies saved in someone's inbox
+6. Close with title | A shared place for the closing file and a status the CRM can read | Your title partner's own system | Retyping closing dates into the CRM by hand
+7. Book the money | The assignment fee tied to the deal and its source ( fee guide ) | QuickBooks ( how it connects ) | No link between the fee and the lead source that produced it
+A question that is easy to leave unanswered: which lead source actually paid you? No tool on the list above answers it by itself, because the answer sits across the list tool, the CRM and the books. You can read it from your own CRM ( how to do it ), or Climbmark reads it from a connected Salesforce or GoHighLevel as a 13-week look at money by source. Climbmark does not replace any tool in the table. It sits on top of the CRM you already use, and it also has practice calls for new reps.
+Choosing between two tools for the same job? Ask three things. Does it write back to the CRM without a person copying? Does it read consent from the CRM before it contacts anyone? Does your team open it every day? A tool that fails all three is a candidate to cut. The section on what to cut below shows the order.
+Why does a stack drift into five versions of the truth?
+Tools are added one problem at a time. A list tool for leads, a dialer for calls, a texting app for follow-up. Each one starts its own contact list.
+Nobody wrote down who owns what. So every tool is edited by whoever has it open.
+Integrations copy, they don't decide. A sync that copies a status both ways will happily copy the wrong one.
+The cost shows up in the numbers. Counts don't match across tools, follow-up goes to people who opted out, and reports have to be rebuilt by hand. The systems FAQ lists the symptoms.
+What are the layers of a wholesaling stack?
+Layer | Typical job | Should own | Should never own
+Lead and data tools | Find owners, run lists, skip trace, show cash buyers (PropStream, DealMachine and BatchLeads are examples) | The raw list and the source of each record | Status, notes, follow-up dates
+Dialer | Call lists, log calls and outcomes | The call itself and its recording | The seller's status
+Texting and email | Send and receive messages | The message thread | Consent state (it reads it from the CRM)
+CRM | Sellers, buyers, deals, tasks, stages, reports | People, properties, deals, status, consent, owner, next step | Raw call audio, accounting entries
+E-sign and documents | Contracts and assignments | The signed document | Deal status (the CRM records that it was signed)
+Title and closing partners | Closing the deal | The closing file | Buyer and seller contact records
+Accounting | Money in and out | Invoices, payments, books | Deal stages (it reads the closed deal and fee)
+Spreadsheets | Quick analysis | Nothing long term | Anything someone else needs
+For the CRM layer on its own, see what a wholesaling CRM must track and how the options compare .
+How do you pick one owner for each record?
+Write a short table, one line per record, and put it in your SOPs ( SOPs inside your CRM ).
+Record | Owner | May be edited elsewhere? | If two tools disagree
+Seller person and phone numbers | CRM | No; other tools receive updates | CRM wins; fix the other tool
+Property and its facts | CRM, seeded from the data tool | Data tool may refresh facts | Newer verified fact wins
+Deal status and stage | CRM | No | CRM wins; see pipeline stages
+Consent to call or text, and opt-outs | CRM | Opt-outs may be captured in any tool, then copied to the CRM the same day | The most restrictive state wins
+Calls, texts, emails | The sending tool | No | Logged to the CRM as activity
+Buyer and buy box | CRM | No | CRM wins; see finding and verifying buyers
+Signed contract | E-sign tool | No | The signed copy wins; status updated in the CRM
+Assignment fee received | Accounting | No | Accounting wins; the CRM shows the amount
+What sync rules keep the copies honest?
+One match key per record type, cleaned the same way everywhere: phone for sellers, email or phone for buyers, address for properties. See duplicate sellers .
+One-way by default. Data flows from the owner to the others. Two-way sync only where both sides must edit the same field, and then only for that field.
+Imports go through a staging step. A list from a data tool is cleaned and matched before it creates records; see importing a skip-traced list .
+Source and campaign travel with the record, so cost per contract is calculable; see call tracking .
+A failed sync alerts someone. A silent failure is how a list stops updating for a month.
+Native, middleware or custom. The ways to connect Salesforce to other tools are covered in Salesforce integrations .
+Where do AI tools fit?
+Treat them as inputs and helpers, not as a second source of truth. An AI tool that drafts notes, summarizes calls or scores leads should write its output back to the CRM, in fields, and read the consent state from the CRM before it contacts anyone. See AI for wholesalers' lead follow-up for the jobs, and texting and consent for the rules.
+What should you cut?
+List every tool, who uses it and what it costs per month.
+Mark the records each one holds. If two tools hold the same record and neither is the owner, one of them is a copy.
+Remove tools whose job another tool already does, or whose output nobody reads.
+Count manual handoffs. Every place a person copies a status from one tool to another is a place for error.
+Move in order: consent and status first, then buyers, then documents.
+Re-check in a month. Look for records that exist in a tool but not in the CRM.
+Checklist
+A one-page table says which tool owns each record.
+The CRM holds status, owner, next step and consent for every seller and buyer.
+Every tool that contacts people reads consent from the CRM.
+Records match on one cleaned key.
+Imports are staged, not loaded directly.
+Failed syncs alert a named person.
+No two tools both edit the same field without a rule.
+Each tool earns its monthly cost by a job no other tool does.
+Questions
+What is the best software for real estate wholesaling?
+There is no single best product, because wholesaling needs several jobs covered: lead data, calling, texting, a CRM, e-sign and accounting. Pick the CRM first, since it holds sellers, buyers, deals and consent, then choose tools that write back to it.
+What tech stack does a wholesaling business need?
+A way to find and skip trace leads, a dialer, texting and email, a CRM, an e-sign tool, a place for buyers and accounting. What matters more than the list is which tool owns each record, with the CRM usually holding sellers, buyers, deals, status and consent.
+What is a system of record?
+The one tool where the official version of a record lives. Other tools read from it or feed it, and if they disagree the system of record wins. For most wholesaling teams it is the CRM.
+Should my lead tool or my CRM hold the seller's status?
+The CRM. A lead or data tool should own the raw list and the source of each record. Status, notes, owner, next step and consent belong in the CRM so everyone reads the same version.
+How do I stop my dialer and my CRM disagreeing?
+Make the CRM the owner of the seller record and status, sync one-way from the CRM to the dialer, log calls from the dialer back to the CRM as activities, and match records on one cleaned phone number.
+Where should consent to text live?
+In the CRM, as a field with a date and source. Any tool that contacts people should read it before sending, and an opt-out captured anywhere should be copied to the CRM the same day. This is information, not legal advice.
+How many tools is too many?
+There is no fixed number. A tool is too many when another tool already does its job, when nobody reads its output, or when it holds records that disagree with the owner's. Count the manual copy steps between tools as well.
+Related guides
+Not sure which of your tools holds the truth?
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
