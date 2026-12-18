@@ -151,5 +151,7 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Sitemap: https://amrmagdy.com/sitemap.xml
 - Cash buyers list template (free CSV + guide): https://amrmagdy.com/cash-buyers-list-template (buy-box fields, how to match each deal to the right 10 buyers, keeping the list clean)
 - Assignment vs Double Close Calculator: https://amrmagdy.com/assignment-vs-double-close-calculator (Compare your net profit from assigning a wholesale contract vs a double close, including both sets of closing costs and transactional funding fees.)
+- BRRRR Calculator: https://amrmagdy.com/brrrr-calculator (cash left in the deal after the refinance, monthly cash flow, cash-on-cash and equity, for US and Canadian rental investors)
+- Moving off Podio: https://amrmagdy.com/podio-alternative-wholesalers (signs you have outgrown Podio, the three options and a 10-step migration checklist that keeps lead source history)
 - Find cash buyers for wholesale deals: https://amrmagdy.com/find-cash-buyers-for-wholesale-deals (where wholesalers find cash buyers, how to verify a buyer, the CRM fields to record and how to keep the list alive)
 - How do I find cash buyers for my wholesale deals? https://amrmagdy.com/find-cash-buyers-for-wholesale-deals
