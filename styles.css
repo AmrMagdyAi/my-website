@@ -125,7 +125,7 @@ h1 em,h2 em,h3 em { font-weight:400; }
   .top-act { margin-left:auto; }
 }
 @media (max-width:560px) { .top-act .btn { display:none; } }
-@media (max-width:360px) { .brand b { font-size:1.15rem; } .brand span { font-size:.72rem; } .menu-btn .txt { display:none; } }
+@media (max-width:360px) { .brand b { font-size:1.15rem; } .brand span { font-size:.75rem; } .menu-btn .txt { display:none; } }
 
 /* ── Buttons: teal for the main action, outlined for the rest ── */
 .btn {

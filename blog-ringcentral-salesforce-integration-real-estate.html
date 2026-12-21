@@ -28,10 +28,10 @@
 <meta name="twitter:title" content="How to Build a RingCentral–Salesforce Daily Call Sync with Apex (Real Estate Case Study)">
 <meta name="twitter:description" content="A step-by-step breakdown of RCDailyCallLogSync: the Apex class that automatically syncs RingCentral call logs into Salesforce as Task records daily, eliminating 2+ hours of manual logging per user per week.">
 <meta name="twitter:image" content="https://amrmagdy.com/imgs/og-blog-ringcentral-salesforce-integration-real-estate.jpg?v=3">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Build a RingCentral–Salesforce Daily Call Sync with Apex (Real Estate Case Study)", "description": "A step-by-step breakdown of RCDailyCallLogSync — the Apex class that automatically syncs RingCentral call logs into Salesforce as Task records daily, eliminating 2+ hours of manual logging per user per week.", "url": "https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate", "datePublished": "2025-05-10", "author": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "publisher": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "image": "https://amrmagdy.com/imgs/AmrMagdyPic.webp", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate"}, "keywords": "RingCentral Salesforce integration real estate, Salesforce call logging real estate, RingCentral Apex integration, real estate CRM phone integration", "wordCount": 1500, "articleSection": "Integrations", "dateModified": "2026-10-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Build a RingCentral–Salesforce Daily Call Sync with Apex (Real Estate Case Study)", "description": "A step-by-step breakdown of RCDailyCallLogSync, the Apex class that automatically syncs RingCentral call logs into Salesforce as Task records daily, eliminating 2+ hours of manual logging per user per week.", "url": "https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate", "datePublished": "2025-05-10", "author": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "publisher": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "image": "https://amrmagdy.com/imgs/AmrMagdyPic.webp", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate"}, "keywords": "RingCentral Salesforce integration real estate, Salesforce call logging real estate, RingCentral Apex integration, real estate CRM phone integration", "wordCount": 1500, "articleSection": "Integrations", "dateModified": "2026-10-11"}</script>
 <link rel="stylesheet" href="styles.css">
 <style>
-/* Page-specific styles — shared tokens live in styles.css */
+/* Page-specific styles, shared tokens live in styles.css */
 .ah{padding:calc(var(--nav) + 52px) 0 52px;border-bottom:1px solid var(--bd)}
 h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 .meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -114,8 +114,8 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
   </div>
 </div></div>
 <section class="ab"><div class="wrap">
-<p>A real estate acquisition team makes dozens of calls per day — to motivated sellers, to follow up on leads, to check in on contracts. Logging all of those calls manually in Salesforce is hours of administrative work that takes agents away from their actual job. And if calls aren't logged, reports are wrong, accountability breaks down, and management can't see what's actually happening.</p>
-<p>At a two-market home-buying company in Ohio, the team was using RingCentral as their phone system. Calls were being made but not consistently logged in Salesforce. The solution was a custom Apex integration that automatically pulls yesterday's call logs from RingCentral's API and creates Salesforce Task records — every day, at 2 AM, without any human involvement.</p>
+<p>A real estate acquisition team makes dozens of calls per day, to motivated sellers, to follow up on leads, to check in on contracts. Logging all of those calls manually in Salesforce is hours of administrative work that takes agents away from their actual job. And if calls aren't logged, reports are wrong, accountability breaks down, and management can't see what's actually happening.</p>
+<p>At a two-market home-buying company in Ohio, the team was using RingCentral as their phone system. Calls were being made but not consistently logged in Salesforce. The solution was a custom Apex integration that automatically pulls yesterday's call logs from RingCentral's API and creates Salesforce Task records, every day, at 2 AM, without any human involvement.</p>
 <div class="sr">
   <div class="sb"><div class="sb-n">100%</div><div class="sb-l">Automated daily sync</div></div>
   <div class="sb"><div class="sb-n">0</div><div class="sb-l">Calls logged by hand</div></div>
@@ -124,12 +124,12 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 <h2>The Architecture</h2>
 <p>The solution has two Apex classes working together:</p>
 <ul>
-  <li><strong>RCDailyCallLogSync.cls</strong> — Schedulable class that runs at 2 AM daily, authenticates with RingCentral's API, fetches yesterday's call logs, and creates Task records in Salesforce</li>
-  <li><strong>RCNextUserScheduler.cls</strong> — Queueable class that chains user processing with a 2-minute delay between users, preventing API governor limit violations</li>
+  <li><strong>RCDailyCallLogSync.cls</strong>: Schedulable class that runs at 2 AM daily, authenticates with RingCentral's API, fetches yesterday's call logs, and creates Task records in Salesforce</li>
+  <li><strong>RCNextUserScheduler.cls</strong>: Queueable class that chains user processing with a 2-minute delay between users, preventing API governor limit violations</li>
 </ul>
 <h3>Why Chained Processing?</h3>
 <p>RingCentral rate-limits API requests. If you try to sync 15 users' call logs simultaneously, you'll hit rate limits. The solution: process one user at a time, with a 2-minute delay between users via chained Queueable jobs. Each job processes one user's calls, then enqueues the next user's job with a delay.</p>
-<div class="code-block">// RCDailyCallLogSync.cls — simplified structure
+<div class="code-block">// RCDailyCallLogSync.cls, simplified structure
 public class RCDailyCallLogSync implements Schedulable {
     public void execute(SchedulableContext ctx) {
         List&lt;User&gt; activeUsers = [
@@ -143,7 +143,7 @@ public class RCDailyCallLogSync implements Schedulable {
         }
     }
 }</div>
-<div class="co co-case"><p>This Apex sync runs in production at <strong>a two-market home-buying company in Ohio</strong> today — it eliminated all manual call logging for the team. <a href="./#cases" style="color:var(--sf);font-weight:700">See the full case study →</a></p></div>
+<div class="co co-case"><p>This Apex sync runs in production at <strong>a two-market home-buying company in Ohio</strong> today, it eliminated all manual call logging for the team. <a href="./#cases" style="color:var(--sf);font-weight:700">See the full case study →</a></p></div>
 <h2>Authenticating with RingCentral</h2>
 <p>RingCentral uses OAuth 2.0. The integration stores the access token in Salesforce Custom Settings or Named Credentials and refreshes it as needed. Each API call fetches call logs for a specific extension (stored as a custom field on the Salesforce User record) for the previous day:</p>
 <div class="code-block">// Fetch yesterday's call logs for one user
@@ -160,14 +160,14 @@ req.setTimeout(120000); // 120 second timeout</div>
 <h2>Creating Salesforce Tasks from Call Logs</h2>
 <p>For each call log record returned by the API, the class creates a Salesforce Task. The key logic:</p>
 <ul>
-  <li><strong>Recording filter</strong> — only create Tasks for calls that have a recording attached (calls under 30 seconds are typically not useful)</li>
-  <li><strong>Contact matching</strong> — match the caller's phone number to an existing Lead or Contact in Salesforce and link the Task to that record</li>
-  <li><strong>Duration and direction</strong> — store call duration, inbound/outbound direction, and the recording URL in the Task description</li>
-  <li><strong>Bulk safety</strong> — process in batches of 250 calls per user to stay within Salesforce governor limits</li>
+  <li><strong>Recording filter</strong>: only create Tasks for calls that have a recording attached (calls under 30 seconds are typically not useful)</li>
+  <li><strong>Contact matching</strong>: match the caller's phone number to an existing Lead or Contact in Salesforce and link the Task to that record</li>
+  <li><strong>Duration and direction</strong>: store call duration, inbound/outbound direction, and the recording URL in the Task description</li>
+  <li><strong>Bulk safety</strong>: process in batches of 250 calls per user to stay within Salesforce governor limits</li>
 </ul>
 <div class="code-block">// Create Task from call log
 Task t = new Task();
-t.Subject = call.direction + ' Call — ' + call.duration + 's';
+t.Subject = call.direction + ' Call, ' + call.duration + 's';
 t.Description = 'Duration: ' + call.duration + 's\n'
     + 'Direction: ' + call.direction + '\n'
     + 'Recording: ' + call.recordingUrl;
@@ -179,10 +179,10 @@ tasksToInsert.add(t);</div>
 <h2>Handling Errors Gracefully</h2>
 <p>The integration has built-in error handling for the most common failure scenarios:</p>
 <ul>
-  <li><strong>API timeout</strong> — if RingCentral doesn't respond within 120 seconds, log the error and skip to the next user</li>
-  <li><strong>User without extension</strong> — skip users whose RingCentral_Extension__c field is empty</li>
-  <li><strong>API authentication failure</strong> — catch HTTP 401 responses, refresh the token, and retry once</li>
-  <li><strong>Empty response</strong> — handle gracefully when a user had no calls the previous day</li>
+  <li><strong>API timeout</strong>: if RingCentral doesn't respond within 120 seconds, log the error and skip to the next user</li>
+  <li><strong>User without extension</strong>: skip users whose RingCentral_Extension__c field is empty</li>
+  <li><strong>API authentication failure</strong>: catch HTTP 401 responses, refresh the token, and retry once</li>
+  <li><strong>Empty response</strong>: handle gracefully when a user had no calls the previous day</li>
 </ul>
 <h2>Scheduling and Monitoring</h2>
 <p>Schedule with a cron expression that runs at 2 AM daily:</p>

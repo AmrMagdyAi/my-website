@@ -28,10 +28,10 @@
 <meta name="twitter:title" content="Salesforce for Real Estate Brokers: Setup Guide">
 <meta name="twitter:description" content="A practical guide to setting up Salesforce for a real estate brokerage: from choosing the right edition to configuring lead routing, agent dashboards, and transaction tracking.">
 <meta name="twitter:image" content="https://amrmagdy.com/imgs/og-blog-salesforce-setup-real-estate-brokerage.jpg?v=3">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Set Up Salesforce for a Real Estate Brokerage (Step-by-Step)", "description": "A practical guide to setting up Salesforce for a real estate brokerage — from choosing the right edition to configuring lead routing, agent dashboards, and transaction tracking.", "url": "https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage", "datePublished": "2025-05-20", "author": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "publisher": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "image": "https://amrmagdy.com/imgs/AmrMagdyPic.webp", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage"}, "keywords": "Salesforce setup real estate brokerage, Salesforce for brokerages, how to set up Salesforce real estate, real estate brokerage CRM", "wordCount": 1400, "articleSection": "How-To Guides", "dateModified": "2026-10-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Set Up Salesforce for a Real Estate Brokerage (Step-by-Step)", "description": "A practical guide to setting up Salesforce for a real estate brokerage, from choosing the right edition to configuring lead routing, agent dashboards, and transaction tracking.", "url": "https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage", "datePublished": "2025-05-20", "author": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "publisher": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "image": "https://amrmagdy.com/imgs/AmrMagdyPic.webp", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage"}, "keywords": "Salesforce setup real estate brokerage, Salesforce for brokerages, how to set up Salesforce real estate, real estate brokerage CRM", "wordCount": 1400, "articleSection": "How-To Guides", "dateModified": "2026-10-11"}</script>
 <link rel="stylesheet" href="styles.css">
 <style>
-/* Page-specific styles — shared tokens live in styles.css */
+/* Page-specific styles, shared tokens live in styles.css */
 .ah{padding:calc(var(--nav) + 52px) 0 52px;border-bottom:1px solid var(--bd)}
 h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 .meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -125,28 +125,28 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 <p>Most real estate brokerages start with <strong>Salesforce Professional</strong> or <strong>Enterprise</strong>. Pricing depends on the edition and the number of users, and businesses can often get a discount through their Salesforce account manager. Professional covers lead management, basic automation, and standard reports. Enterprise adds Flow Builder's full capability, advanced forecasting, and API access for integrations.</p>
 <p><strong>The recommendation:</strong> Enterprise for any brokerage planning serious automation or Zapier integration. Professional's Flow restrictions will frustrate you within 6 months.</p>
 <h2>Step 2: Configure Your Core Objects</h2>
-<h3>Leads — Inbound Buyer and Seller Prospects</h3>
+<h3>Leads, Inbound Buyer and Seller Prospects</h3>
 <p>Add custom fields: Property Type (residential/commercial/rental), Price Range, Timeline to Buy/Sell, Lead Source (website/referral/Zillow/cold outreach), and Assigned Agent. Set up lead conversion to create a Contact and an Opportunity when a lead qualifies.</p>
-<h3>Opportunities — Active Transactions</h3>
+<h3>Opportunities, Active Transactions</h3>
 <p>Map your transaction stages: Buyer Consultation → Property Search → Offer Submitted → Under Contract → Due Diligence → Closing → Closed Won. Add fields for Listing Address, Purchase Price, Commission Amount, Closing Date, and Transaction Coordinator.</p>
 <h3>Properties Custom Object (Optional but Recommended)</h3>
 <p>Create a custom Property object that links to Opportunities. Track MLS number, address, list price, buyer/seller contact, and all transaction documents. This becomes your single source of truth for every active listing or purchase.</p>
-<div class="co"><p>The most common setup mistake: brokerages using only the default Salesforce objects without customizing for real estate. Default Salesforce is built for software sales — not real estate. Always customize before rolling out to agents.</p></div>
+<div class="co"><p>The most common setup mistake: brokerages using only the default Salesforce objects without customizing for real estate. Default Salesforce is built for software sales, not real estate. Always customize before rolling out to agents.</p></div>
 <h2>Step 3: Set Up Lead Routing</h2>
 <p>Inbound leads should be automatically assigned based on: geographic area (zip code-based assignment rules), property type specialization, agent availability (custom field on User object), and round-robin for evenly distributed volume. A Salesforce Flow handles all of this automatically the moment a lead record is created.</p>
 <h2>Step 4: Build Agent-Facing Dashboards</h2>
 <p>Each agent should see, on their Salesforce home page: their active leads with next action due dates, their pipeline with expected close dates, their task list for today, and their month-to-date performance vs target. This replaces the "what should I be doing right now" question with a clear answer every morning.</p>
 <h2>Step 5: Configure Automation</h2>
 <ul>
-  <li><strong>New lead notification</strong> — instant email/Slack to assigned agent</li>
-  <li><strong>Follow-up task creation</strong> — automatic task when lead status changes</li>
-  <li><strong>Closing checklist</strong> — when opportunity moves to Under Contract, create a task list for the transaction coordinator</li>
-  <li><strong>Stale pipeline alert</strong> — notify manager when an opportunity hasn't been updated in 14 days</li>
+  <li><strong>New lead notification</strong>: instant email/Slack to assigned agent</li>
+  <li><strong>Follow-up task creation</strong>: automatic task when lead status changes</li>
+  <li><strong>Closing checklist</strong>: when opportunity moves to Under Contract, create a task list for the transaction coordinator</li>
+  <li><strong>Stale pipeline alert</strong>: notify manager when an opportunity hasn't been updated in 14 days</li>
 </ul>
 <h2>Step 6: Connect Your Lead Sources</h2>
 <p>Every lead source should feed automatically into Salesforce. Use Zapier for: your website contact forms, Zillow and Realtor.com email notifications, Facebook and Google Ad leads, and any referral tracking platforms. Manual lead entry should be the exception, not the rule.</p>
 <h2>Step 7: Train Your Team</h2>
-<p>Role-specific training — not one-size-fits-all. Agents need to know: how to update a lead, how to log a contact attempt, how to advance a deal stage. Managers need to know: how to read dashboards, how to reassign leads, how to run pipeline reports. Give each person exactly what they need and nothing more.</p>
+<p>Role-specific training, not one-size-fits-all. Agents need to know: how to update a lead, how to log a contact attempt, how to advance a deal stage. Managers need to know: how to read dashboards, how to reassign leads, how to run pipeline reports. Give each person exactly what they need and nothing more.</p>
 <div class="article-cta"><div><h3>Run an investor or home-buying team?</h3>
 <p>I work with real estate investors, wholesalers and home-buying companies, not brokerages or agent teams. If that&rsquo;s you, book a free 15-minute call, check your <a href="deal-leak-score">Deal Leak Score</a>, or connect your CRM to <a href="climbmark">Climbmark</a> free.</p></div>
 <a href="https://calendly.com/amr-magdy-crm/15-minute-climbmark-setup-help" target="_blank" rel="noopener" data-book class="btn btn-blue">Investor team? Book a 15-minute call &#x2192;</a></div></div></section>
