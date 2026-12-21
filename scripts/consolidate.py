@@ -36,6 +36,12 @@ REDIRECTS = {
     'wholesaling-crm': 'best-crm-for-wholesalers',
     'salesforce-vs-investor-crms': 'best-crm-for-wholesalers',
     'crm-for-we-buy-houses-company': 'real-estate-crm-guide',
+    # batch 2 (content lane's pick, Dec 21): same question as a kept guide
+    'salesforce-vs-resimpli': 'switch-to-salesforce-real-estate-investors',
+    'salesforce-vs-gohighlevel': 'switch-to-salesforce-real-estate-investors',
+    'blog-salesforce-kpis-real-estate': 'blog-salesforce-real-estate-pipeline-dashboard',
+    'blog-zapier-salesforce-real-estate': 'salesforce-automation-monitoring',
+    'blog-migrate-zapier-to-salesforce-real-estate': 'salesforce-automation-monitoring',
 }
 
 BAR = ("<script>if(/\\.html$/.test(location.pathname))try{history.replaceState(null,'',"
@@ -240,6 +246,9 @@ LABELS = {  # list names for kept pages that take over a moved link
     'salesforce-edition-real-estate-investors': 'Which Salesforce edition',
     'salesforce-features-real-estate': 'Salesforce features for investors',
     'salesforce-real-estate-faq': 'Salesforce for investors: 50 questions',
+    'switch-to-salesforce-real-estate-investors': 'Switch to Salesforce',
+    'blog-salesforce-real-estate-pipeline-dashboard': 'Pipeline dashboard',
+    'salesforce-automation-monitoring': 'When automations fail',
 }
 
 
