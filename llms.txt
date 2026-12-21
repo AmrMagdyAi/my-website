@@ -133,18 +133,15 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - [Free Tools for Real Estate Investors & Wholesalers](https://amrmagdy.com/resources): calculators, self-checks, templates and downloads: cost per deal, deal analyzer (MAO), BRRRR, DSCR, Deal Leak Score, the Monday 5, a CRM field kit, glossary and videos. The guides are at https://amrmagdy.com/blog.
 
 ## Articles
-- [Migrating Zapier Automations to Salesforce Flows](https://amrmagdy.com/blog-migrate-zapier-to-salesforce-real-estate)
 - [RingCentral to Salesforce Call Sync with Apex](https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate)
 - [Why Your Team Isn't Using Salesforce (and the Fix)](https://amrmagdy.com/blog-salesforce-adoption-real-estate)
 - [Manage Salesforce Automations Without Code](https://amrmagdy.com/blog-salesforce-configuration-object-real-estate)
 - [Track Deal Profit and Campaign ROI in Salesforce](https://amrmagdy.com/blog-salesforce-financial-analytics-real-estate)
-- [Real Estate Investor KPIs: What to Track in Salesforce](https://amrmagdy.com/blog-salesforce-kpis-real-estate)
 - [Salesforce Lead & Call Routing for Real Estate Investors](https://amrmagdy.com/blog-salesforce-lead-routing-real-estate)
 - [50+ Real Salesforce Requests From an Acquisitions Team](https://amrmagdy.com/blog-salesforce-real-estate-acquisition-case-log)
 - [Build a Real Estate Pipeline Dashboard in Salesforce](https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard)
 - [Set Up Salesforce for a Real Estate Brokerage](https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage)
 - [Salesforce vs Follow Up Boss for Real Estate](https://amrmagdy.com/blog-salesforce-vs-follow-up-boss-real-estate)
-- [Connect Your Real Estate Stack to Salesforce with Zapier](https://amrmagdy.com/blog-zapier-salesforce-real-estate)
 
 ## Optional
 - Full text of the key pages: https://amrmagdy.com/llms-full.txt
