@@ -133,7 +133,6 @@ Check your own Monday first
 No call and no sign-up. Nothing you type leaves your browser.
 Guides owners read first
 Real estate CRM: the complete guide Guide
-Salesforce vs investor CRMs, the honest version Compare
 Best CRM for wholesalers in 2026 Compare
 Speed to lead statistics, every one sourced Data
 15 automation recipes for wholesalers Recipes
@@ -409,7 +408,7 @@ BatchLeads and DealMachine: data tools, not CRMs
 BatchLeads (owned by PropStream since July 2025) does list stacking, enrichment and driving for dollars, and has no deal pipeline. DealMachine moved to per-user plans with data credits in July 2026, and its own comparison lists SMS as not included. Most teams pair either one with a CRM. PropStream acquisition · DealMachine pricing
 Follow Up Boss and HubSpot: built for someone else
 Follow Up Boss is built for agent teams: great routing and texting, no list or dispositions tools. HubSpot is a solid small-business CRM, but a custom Property object needs the Enterprise tier. Follow Up Boss · HubSpot objects More: Salesforce vs Follow Up Boss .
-Starting small? Read what free CRMs give you and where they stop . Running a home-buying company? See the seven jobs your CRM has to do . Flipping, renting or lending instead of wholesaling? See which real estate investor CRM fits how you invest .
+Starting small? Read what free CRMs give you and where they stop . Running a home-buying company? See the seven jobs your CRM has to do. Flipping, renting or lending instead of wholesaling? See which real estate investor CRM fits how you invest .
 Free CRM or a spreadsheet first? Where free stops working
 If you're one person with a few dozen new leads a month, free is often the right answer, and I build Salesforce for a living. It stops working when a second or third person needs the same seller records, when you load lists of thousands of rows, when you need follow-up tasks and call or text logging, or when you need to know which campaign produced a contract.
 Three things get called free
@@ -496,7 +495,7 @@ Follow Up Boss: pricing
 HubSpot: CRM pricing
 HubSpot Knowledge Base: understand objects
 Related
-Wholesaling software by job · Real estate CRM guide · Salesforce vs investor CRMs · Edition picker for Salesforce · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce vs Podio · Podio alternatives
+Wholesaling software by job · Real estate CRM guide · Edition picker for Salesforce · Salesforce vs REsimpli · Salesforce vs GoHighLevel · Salesforce vs Podio · Podio alternatives
 Last updated December 2026. Product names, editions and limits change; check the linked source before you rely on one. Not legal advice.
 Want a second opinion on your shortlist?
 Tell me your team size, lead sources and tools and I’ll tell you which two I’d trial, including when Salesforce isn’t the answer. Start with a free 15-minute call.
@@ -677,8 +676,6 @@ Practical guides written from hands-on work inside a home-buying company's Sales
 Want to run numbers instead of read? Free calculators and checklists →
 Wholesaling Systems FAQ: 40 Pain Points Answered
 Slow follow-up, stalled offers, VAs, wrong numbers, tools and AI: short answers with links to the full guides.
-CRM for a We Buy Houses Company: The Seven Jobs It Must Do
-From lead capture to closing, what a home-buying CRM has to do, who needs access, and a 10-question self-check.
 Free CRM for Wholesalers: Where Free Stops Working
 What a spreadsheet or a free CRM gives you, the limits that bite first, and the signs it is time to move.
 Seller Lead Tracker Spreadsheet (Free CSV)
@@ -687,14 +684,8 @@ Salesforce for Real Estate Investors and Home-Buying Companies
 Who it fits and who it doesn't, the deal flow mapped to Salesforce, 10 builds that pay for themselves, what it really costs and a 12-week timeline.
 Real estate CRM: the complete guide
 Data model, stages, automation, integrations, KPIs, compliance and a 30-day setup plan, with every tool linked.
-Do I need a CRM yet?
-Seven signs you've outgrown the spreadsheet, and the cheapest next step before paying for a CRM.
-Wholesaling CRM checklist
-What your CRM must track at each of five stages, and how to choose between a spreadsheet, an investor CRM and Salesforce.
 Salesforce for Real Estate Investors: 50 Questions Answered
 Cost and editions, setup time, moving from Podio, REsimpli or GoHighLevel, admin help, integrations, reports and texting rules.
-12 Salesforce features investor orgs don't use
-Score your org out of 12 as you read: use case, setup steps, edition and a gotcha for each, checked against Salesforce Help. PDF checklist included.
 37 Salesforce features for investors
 Custom objects, Flow, validation rules, routing, reports, mobile, portals and AI, with limits by edition.
 Which Salesforce edition do investors need?
@@ -703,8 +694,6 @@ Salesforce AI and Agentforce for Real Estate Investors
 What Agentforce, Conversation Insights and lead scoring do for an investor team, what each needs first, and where to be careful.
 Best CRM for wholesalers (2026)
 11 CRMs compared on dialer, texting, skip tracing, buyers and published price, each linked to the vendor.
-Salesforce vs investor CRMs
-Data model, automation, reporting, testing and price side by side, with sourced limits, and when Salesforce is overkill.
 Salesforce vs Podio for Wholesalers (2026)
 Limits, automation caps, reporting, permissions and cost, and how to decide.
 Salesforce vs HubSpot for Real Estate Investors (2026)
@@ -723,16 +712,8 @@ Podio's New Automation Limit: What It Means for a Wholesaling Team
 What counts as an automation, when the cap applies, what happens when you hit it and five options.
 Lead Manager Training: The First 30 Days
 A day-by-day plan for a new lead manager: practice calls first, live calls with a buddy, then their own pipeline.
-How to Role-Play Seller Calls With New Reps
-A 15-minute huddle format: one seller line, one rep, a quick vote, and the line that works.
-New Lead Manager Checklist: Day 1 to Day 30
-A one-page checklist for onboarding a lead manager at a home-buying or wholesaling team.
 GoHighLevel for Wholesaling: Set It Up to See What Pays
 Source on every deal, a fee field, Lost instead of a dead stage and what to check in a real estate snapshot.
-How to Score a Seller Call: 7 Skills and a Free Scorecard
-Seven skills to listen for, a 0 to 2 score for each, and a free spreadsheet that works out each rep's averages.
-5 Seller Calls Every New Lead Manager Should Practice
-The five calls that trip up new lead managers, and what a good answer sounds like.
 Stop Wholesale Leads Falling Through the Cracks
 Seven places leads leak, three rules that stop it, and an hour-long check on your own CRM.
 Call Tracking for Real Estate Investors and Salesforce
@@ -849,8 +830,6 @@ Why Your Agents Aren't Using Salesforce (And How to Fix It)
 The four failure modes of Salesforce adoption in real estate, and the frameworks that actually work to change agent behavior.
 How to Set Up Salesforce for a Real Estate Brokerage (Step-by-Step)
 A practical setup guide: choosing the right edition, configuring objects for real estate, building automation, and rolling out to agents.
-Wholesaling CRM questions, answered
-Ten real questions from wholesaling groups, each with one concrete step to set up in your CRM.
 50+ Real Salesforce Requests From a Real Estate Acquisition Company
 A categorized log of 50+ real delivered requests, full-funnel ROI dashboards, call-tracking attribution, lead lifecycle automation, a rebuilt transaction coordination app, and what it all teaches you.
 The Salesforce Configuration Object: Manage Automations Without Touching Code
@@ -1505,7 +1484,7 @@ Spreadsheet | One person, low lead volume, you are still proving a lead source |
 Free tier of a general CRM | One to three people, a few hundred contacts, simple follow-up | List uploads, wholesaling stages, call and text logging, source reporting
 Investor CRM (paid) | You want dialer, skip tracing, texting and wholesaling stages in one login and you don't want to build anything | Unusual processes, deep reporting, control over how it all fits together
 Salesforce | A team of about 10 or more, several lead sources, your own process and reporting, and someone responsible for it | You need to build it, and someone has to look after it
-Don't read this as "everyone should end up on Salesforce". Plenty of teams do well on an investor CRM for years. The honest comparison, with the trade-offs, is in the 11 CRMs for wholesalers compared and Salesforce vs investor CRMs .
+Don't read this as "everyone should end up on Salesforce". Plenty of teams do well on an investor CRM for years. The honest comparison, with the trade-offs, is in the 11 CRMs for wholesalers compared .
 What are the signs you've outgrown free?
 A seller has been called twice by two different people this month.
 You can't say which lead source produced last quarter's contracts without an hour of digging.
@@ -2287,7 +2266,7 @@ Sometimes yes. If the team knows Podio and the problems are messy fields and mis
 Can you migrate Podio to Salesforce?
 Yes, that is part of my work. I build Salesforce for real estate investors and wholesalers, so weigh my view with that in mind.
 Related
-Podio's new automation limit · Salesforce vs Podio · Do I need a CRM yet? · Wholesaling CRM checklist · CRM field kit · Deal Leak Score · Salesforce vs investor CRMs · Podio, REsimpli or GoHighLevel to Salesforce: field map and 30-60-90 plan · All guides · All free tools
+Podio's new automation limit · Salesforce vs Podio · Do I need a CRM yet? · CRM field kit · Deal Leak Score · Podio, REsimpli or GoHighLevel to Salesforce: field map and 30-60-90 plan · All guides · All free tools
 Last updated October 2026. Podio is a trademark of its owner; this page is independent.
 Moving off Podio?
 I build Salesforce for real estate investors and wholesalers, including the move from Podio: field mapping, history you keep, deduplication and a Monday report on day one, at a fixed price agreed before anything starts. Start with a free 15-minute call.
@@ -2542,7 +2521,7 @@ Investor-specific CRMs | Ready on day one: seller fields, stages, often calling 
 General CRMs (HubSpot, Pipedrive and similar) | Clean pipelines, email, easy start | Built for B2B sales; property and offer tracking is on you
 Salesforce | Your own data model, deep automation, any report, large integration ecosystem | Needs setup; edition decides what’s possible
 Podio and no-code tools | Flexible and cheap to start | Becomes hard to maintain; see moving off Podio
-Side-by-side with sources: Salesforce vs investor CRMs · Salesforce vs Follow Up Boss · wholesaling CRM .
+Side-by-side with sources: Salesforce vs investor CRMs · Salesforce vs Follow Up Boss
 Which CRM fits which kind of investor?
 "Real estate investor" covers very different businesses, and the first thing the CRM has to get right changes with each one. Start from how you make money, then pick the type.
 How you invest | What the CRM has to do first | Where to start
@@ -2626,7 +2605,7 @@ Building everything before anyone uses it | Launch the core in 30 days, then add
 Score your own setup in two minutes: Deal Leak Score .
 Every free tool and guide on this site
 Area | Tools and guides
-Choose | Do I need a CRM? · Salesforce vs investor CRMs · Is Salesforce worth it? · Which Salesforce edition? · Edition picker tool
+Choose | Do I need a CRM? · Is Salesforce worth it? · Which Salesforce edition?
 Run the team | Dispositions · Driving for dollars · VA access · 15 automation recipes
 Build | CRM field kit · 37 Salesforce features · configuration object · cold caller handoff
 Connect | Integrations hub · Zapier · RingCentral
@@ -3379,7 +3358,7 @@ Data Loader | — | Via API add-on | Yes | Yes
 Sources: Starter · Pro Suite · Professional · Enterprise · Unlimited · API · API by edition · approvals · reports · Sales Engagement · Experience Cloud · import tools . Pro Suite and Professional allocations match on the pages read.
 Which edition fits which investor?
 Solo investor, a few deals a year
-You may not need Salesforce at all. If you do, the question is whether you need Property and Offer records; if yes, Starter won’t do it. See do I need a CRM yet? and when Salesforce is overkill .
+You may not need Salesforce at all. If you do, the question is whether you need Property and Offer records; if yes, Starter won’t do it. See do I need a CRM yet? and when Salesforce is overkill.
 Small team, one market, few integrations
 Professional or Pro Suite can work if 5 flows cover your automation and your phone and e-signature tools support it (DocuSign and RingCentral list Professional). Count your flows before you buy.
 Team with acquisitions, dispo and VAs, several lead sources
@@ -3587,7 +3566,7 @@ Flow Approval Processes | — | — | Yes | Yes
 Joined reports | — | — | Yes | Yes
 API access | Not stated | Add-on | Included | Included
 Sales Engagement | — | Extra cost | Extra cost | Included
-Sources: Starter · Professional · Enterprise · Unlimited · approvals · reports · API · Sales Engagement . Salesforce renames and repackages editions often. Most businesses don’t pay list price: a Salesforce account executive can discount based on your business and number of users, so get a quote before comparing. Full breakdown: which Salesforce edition investors need , or try the edition picker .
+Sources: Starter · Professional · Enterprise · Unlimited · approvals · reports · API
 Questions
 What Salesforce features are most useful for real estate investors?
 Custom objects for properties, offers and buyers; Flow for follow-up and missed-call tasks; validation rules so warm leads can’t be saved without key details; lead assignment rules; and reports that tie lead source to closed deals.
@@ -3844,7 +3823,7 @@ Not for most investor setups. Objects, fields, stages, automations built in Flow
 Can I move from Podio or REsimpli to Salesforce without losing my leads?
 Yes, if you plan it: map every field first, keep lead source and created date on every record, merge duplicate sellers, and test 50 records before moving the rest. Podio's Excel export leaves out comments, files and tasks, so plan for those separately.
 Related
-50 questions about Salesforce for investors · Investor CRM audit checklist · Moving from Podio, REsimpli or GoHighLevel to Salesforce · 12 Salesforce features investor orgs don't use · Moving off Podio · Salesforce vs Podio · Wholesaling CRM checklist · Lead routing in Salesforce · Offer follow-up in Salesforce · Reactivating dead seller leads · Motivated seller lead scoring · Google Ads offline conversions · RingCentral and Salesforce · Questions from wholesalers
+50 questions about Salesforce for investors · Investor CRM audit checklist · Moving from Podio, REsimpli or GoHighLevel to Salesforce · 12 Salesforce features investor orgs don't use · Moving off Podio · Salesforce vs Podio · Wholesaling CRM checklist · Lead routing in Salesforce · Offer follow-up in Salesforce · Reactivating dead seller leads · Motivated seller lead scoring · Google Ads offline conversions · RingCentral and Salesforce
 Edition limits checked on salesforce.com and help.salesforce.com on October 20, 2026. Other vendors' prices are their own published prices on that date and can change. Salesforce, Podio, REsimpli and GoHighLevel are trademarks of their owners; this page is independent. Nothing here is legal advice.
 Want to know if Salesforce fits your team?
 Tell me your team size, your current tool and the one number you can't get on Monday. On a free 15-minute call I'll tell you honestly whether to switch, fix what you have, or stay put.
@@ -4421,7 +4400,6 @@ Trigger: new lead with consent recorded on the form. Stops when: they reply or a
 3. After the first conversation
 Thanks for talking with me, {first_name}. I'll {next_step} by {date}. If anything changes before then, text me here.
 Trigger: outcome set to "spoke, interested" with a next step and a date. The text uses the fields the caller filled in, which is another reason to require them.
-Stuck on this in your own setup? Send me one question and I will answer it straight. Email a question Or book 15 minutes
 Appointment
 4. Appointment confirmation
 Confirming {day} at {time} at {address}. Anyone else who helps decide, like a spouse or heir, is welcome. See you then, {rep_name}.
@@ -4429,6 +4407,7 @@ Trigger: appointment created. A second reminder the morning of, from the same ru
 5. No-show or missed appointment
 Hi {first_name}, we missed each other today. No problem. Want to pick a new time, or should I check back in a few weeks?
 Trigger: appointment time passed with no outcome. Gives the seller an easy way out and keeps the lead alive. More in seller no-shows .
+Stuck on this in your own setup? Send me one question and I will answer it straight. Email a question Or book 15 minutes
 Offer
 6. Offer sent, day one
 Hi {first_name}, I just emailed the offer for {address}. Any questions on it, text or call me. I'm around today.
