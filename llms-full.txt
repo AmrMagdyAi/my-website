@@ -446,6 +446,7 @@ How long did the first call take? Can it show the gap between the lead arriving 
 Who owns the next step on every open deal? Pick one deal under contract. If you can't tell in ten seconds who does what and by when, the dates live in someone's head.
 Can a new rep or VA run it from a one-page checklist? If setup needs a day of someone's time, price that in.
 Whichever CRM answers all four with the least fiddling earns a month of real use. If none do, the problem is often the fields and rules you set up, not the software, and the cost per deal calculator is a quick way to see whether your numbers are even being captured.
+See also: follow-up message templates for sellers · the 60-point CRM audit checklist .
 Questions
 What is the best CRM for wholesalers in 2026?
 It depends on team size and what you already use. All-in-one investor CRMs like REsimpli, FreedomSoft and REI BlackBook bundle calling, texting and lists. InvestorFuse focuses on follow-up workflows. Salesforce fits teams that want their own process and deeper reporting and are willing to set it up.
@@ -2380,6 +2381,7 @@ Deal math | MAO and deal analyzer · Assignment fee · Assignment vs double clos
 Rentals | BRRRR · DSCR · Rental yield
 Measure | 20 report recipes · Monday 5 · Deal Leak Score · Climbmark
 Outside the US | Canada · UK
+See also: follow-up message templates · state wholesaling laws and the CRM fields to track them .
 Questions
 What is the best CRM for real estate investors?
 It depends on how you invest and how big the team is. Wholesalers and small flipping teams usually start fastest with an investor-specific CRM. Landlords need acquisitions in the CRM and tenants in property management software. Home-buying companies in several markets usually need a CRM they can shape, such as Salesforce, to see cost per deal by market and source.
@@ -4209,13 +4211,13 @@ Appointment created | 4. Confirmation, then 5. No-show | The CRM sends the confi
 Offer date set | 6. Day one, then 7. Gone quiet | A person, with a task created by the CRM | The seller answers, accepts or says no
 Seller says yes | 8. Seller says yes | A person | The contract is out for signature
 Re-contact date reached | 9. Not-now check-in, then 10. Reactivation | The CRM creates the task; a person decides the words | The seller replies, opts out or asks for no more contact
-If a row has no trigger yet, that is the first thing to build. The system section below shows how to do it, and the cadence builder sets the timing between messages.
+The voicemail and email versions go with the same rows. If a row has no trigger yet, that is the first thing to build. The system section below shows how to do it, and the cadence builder sets the timing between messages.
 How do you know which messages work?
 Count three things for each template over a month: how many were sent, how many got a reply, and how many of those replies became an appointment. Keep the counts per template, not for follow-up as a whole, because one weak message can hide inside a good average. A short table in a spreadsheet is enough:
 Template | Sent | Replies | Appointments after a reply
 ____ | ___ | ___ | ___
 Change one thing at a time. Rewrite one template, leave the rest, and compare the next month with the last.
-Read the replies, not only the count. A reply that says "stop" or "wrong number" is a data problem, not a win. Fix the list or the consent record.
+Read the replies, not only the count. A reply that says "wrong number" is a list problem, not a win: fix the list. A "stop" means no more texts to that number: record the opt-out the same day.
 Look at what happens after the message. A template that gets replies but no appointments may be sent to the wrong seller at the wrong time. The rule that sends it is usually the fix, not the words.
 How should the CRM send them?
 Trigger from events, not from calendars. Each template above starts from something that happened: a missed call, an appointment, an offer date, a re-contact date.
@@ -4225,9 +4227,10 @@ One channel per touch. Don't text, email and call within the same hour. It reads
 Log it all on the seller's record: what, when and how they responded, so the next person doesn't repeat it.
 Keep templates in one place with an owner. Edit them as a team, review replies monthly and retire the ones that get "stop" responses.
 The same pieces also tell you what to ask of an AI tool that drafts messages: the triggers, the consent check and the stop rule stay yours. See AI for wholesalers . When to send what, across weeks, is in the follow-up cadence builder .
+See also: the state rules on wholesaling and texting .
 Questions
 How do I know which follow-up message works best?
-Count, for each template, how many were sent, how many got a reply and how many of those became an appointment. Change one template at a time and compare the next month with the last.
+Count, for each template, how many were sent, how many got a reply, and how many of those became an appointment. Change one template at a time and compare the next month with the last.
 What should I text a motivated seller after a missed call?
 Keep it short and human: say who you are, that you missed their call, and ask one question, such as whether they're still looking to sell the property. Only text people who have agreed to be texted, and include a way to opt out.
 How do I follow up with a seller who went quiet after an offer?
