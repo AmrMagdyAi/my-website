@@ -37,7 +37,7 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Working hours: 9am to 6pm US Eastern on US weekdays (16:00 to 01:00 Cairo). He replies within one business day.
 
 ## Services and prices
-- Climbmark (https://amrmagdy.com/climbmark): the app Amr built. It runs on top of a team's GoHighLevel or Salesforce (no migration) and shows every Monday which lead sources bring back fees, which signed deals are slipping and which sellers to call first. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team USD 299 a month for up to 15 reps. The CRM Revenue Audit is no longer offered (retired November 23, 2026).
+- Climbmark (https://amrmagdy.com/climbmark): the app Amr built. It runs on top of a team's GoHighLevel or Salesforce (no migration) and shows every Monday which lead sources turn into fees, which signed deals are slipping and which sellers to call first. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team USD 299 a month for up to 15 reps. The CRM Revenue Audit is no longer offered (retired November 23, 2026).
 - Full Salesforce implementation for investors and wholesalers (project-based), including moving teams from Podio, REsimpli or GoHighLevel to Salesforce.
 - Ongoing CRM support and development (monthly retainer). The most popular engagement.
 - Free 15-minute call to start: info@AmrMagdy.com or https://www.linkedin.com/in/amrmagdyai

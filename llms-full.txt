@@ -59,7 +59,7 @@ Team training
 App
 Climbmark
 Free to start · paid plans on climbmark.com/pricing
-The app I built. It runs on top of your GoHighLevel, Salesforce or REsimpli and does the digging every Monday: which lead sources bring back fees, and on GoHighLevel and Salesforce, which sellers to call first. Its deal check shows which signed deals are slipping.
+The app I built. It runs on top of your GoHighLevel, Salesforce or REsimpli and does the digging every Monday: which lead sources turn into fees, and on GoHighLevel and Salesforce, which sellers to call first. Its deal check shows which signed deals are slipping.
 No migration, nothing extra for your team to fill in
 Free: 13 weeks of Money by source, once
 Proof · client work
@@ -892,7 +892,7 @@ Vendor details were read from the vendors' pages in October 2026 and change; che
 CallRail Support: Dynamic number insertion overview . How DNI works; source tracking numbers vs website pools; number must be visible on the page
 CallRail: Salesforce integration . Calls tied to campaigns, recordings in Salesforce; Lightning Enterprise or Unlimited plan listed as a requirement
 Not sure which of your calls come from where?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -938,8 +938,8 @@ Or just ask one question about your setup: email · WhatsApp · LinkedIn
 URL: https://amrmagdy.com/climbmark
 
 The app I built Climbmark, for home-buying and wholesaling companies
-Turn more of the leads you already pay for into deals. No new CRM to switch to.
-Climbmark runs on top of the GoHighLevel or Salesforce your team already uses. AI reads your team's recorded calls and text threads, and every Monday you see which sources bring back fees, which signed deals are slipping and which sellers to call first.
+Turn more of the leads you already pay for into deals.
+No new CRM to switch to. Climbmark runs on top of the GoHighLevel or Salesforce your team already uses. AI reads your team's recorded calls and text threads, and every Monday you see which sources turn into fees, which signed deals are slipping and which sellers to call first.
 No migration, and nothing extra for your team to fill in. I built it for companies that already run, and want the answers without someone digging through reports.
 Connect your CRM. Look back 13 weeks. Then decide.
 Two ways to start
@@ -1069,7 +1069,7 @@ Checked in October 2026. Compliance notes are information, not legal advice; sta
 FTC: Complying with the Telemarketing Sales Rule . Calling hours 8 a.m. to 9 p.m. local time; update call lists against the Do Not Call Registry at least every 31 days
 FTC: National Do Not Call Registry FAQs . Telemarketers can't call before 8 a.m. or after 9 p.m. local time
 Want your callers' numbers on one screen?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1164,7 +1164,7 @@ Mac Murray & Shuster: FCC delays the TCPA revoke-all rule to January 31, 2027 . 
 RulesOfCivilProcedure.com: TCPA robocalls and texts . Statutory damages of $500 per violation, up to $1,500 for willful violations, under 47 U.S.C. 227
 Salesforce Ben: Tips for working with campaign member statuses . Custom member statuses per campaign and the Responded flag
 Want to know how many sellers are sitting in your dead pile?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1288,7 +1288,7 @@ PropStream: How to find cash buyers for wholesaling . Five ways: in-person netwo
 Propwire: Ways to find cash buyers for wholesale deals . Cash Buyers lead type, REIA networking, MLS, property managers, auctions, classifieds
 BatchData: How to find cash buyers for a property using an API . Pulling repeat buyers from recorded sales with a property data API, grouping one investor's LLCs, and the caution that a past cash deal does not prove funds today (read December 2, 2026)
 Want a buyer list that sends the right deal to the right buyer?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1387,7 +1387,7 @@ Google Ads Help: About primary and secondary conversion actions . Primary action
 Google Ads Help: Import phone call conversions . Caller number and call start time, Google forwarding numbers, and imported call conversions that can't be removed
 WhatConverts: Dynamic number insertion . How number pools tie website calls back to ad clicks
 Want to know what your PPC really costs per contract?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1725,7 +1725,7 @@ Checked in October 2026. Salesforce and vendor features change with each release
 Salesforce Help: Considerations for Converting Leads . What carries over on conversion; person accounts and the Company field; notes
 Salesforce Help: Things to know about duplicate rules . Duplicate rules and lead conversion
 Not sure your model will hold up?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM and planning a move? The data model is the first thing we design.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM and planning a move? The data model is the first thing we design.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1807,7 +1807,7 @@ Checked in October 2026. Salesforce and vendor features change with each release
 Speed to lead and follow-up statistics for real estate (this site) . Invoca 2021 voicemail figure and HBR 2011 response-time figures, each with its source
 Salesforce Ben: Slack actions in Salesforce Flow . Sending Slack messages from Flow, and the Slack app and permission set it needs
 Want to know how many calls you're missing?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1894,7 +1894,7 @@ Salesforce Help: Considerations for setting up Einstein Lead Scoring . The 1,000
 Speed to lead and follow-up statistics for real estate (this site) . Harvard Business Review 2011 response-time findings, with the source
 HUD: Housing discrimination under the Fair Housing Act . The seven characteristics the Fair Housing Act protects
 Want your leads ranked by what actually closes for you?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -1987,7 +1987,7 @@ Salesforce Ben: Field history tracking . 20 tracked fields per object, 18 months
 Salesforce Developers: Schedule your path in Salesforce Flow . Scheduled paths relative to a date field, and how they move when the date changes
 Salesforce Ben: Why Last Activity Date can mislead . Last Activity follows the primary contact on a task or event
 Want the list of offers going cold right now?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM? Book a free call and we'll talk about a move.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -2990,7 +2990,7 @@ Salesforce Ben: custom report types . Required vs optional related records
 Salesforce Ben: cross filters in Salesforce reporting . With and without filters, up to three per report
 Speed to lead and follow-up statistics for real estate (this site) . Validity 2025 CRM data accuracy figure, with its source
 Want numbers you can make decisions on?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. Not sure if it fits? Start with a free call.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. Not sure if it fits? Start with a free call.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -3093,7 +3093,7 @@ DataLane: Salesforce duplicate rules . Standard lead matching rule fields and fu
 Salesforce Help: Merge duplicate leads . Up to three leads at a time, Delete permission required
 Salesforce Help: DUPLICATES_DETECTED on import (knowledge article 000391118) . Why an import fails when a duplicate rule matches
 Not sure how many duplicates you have?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM and planning a move? Duplicates are the first thing we clean on the way in.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM and planning a move? Duplicates are the first thing we clean on the way in.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -4225,7 +4225,7 @@ Sources
 Checked in October 2026. Templates are examples to adapt, and compliance notes are information, not legal advice.
 National Law Review: TCPA global revocation rule extended to January 2027 . Opt-outs processed within 10 business days since April 11, 2025
 Want these sent by the CRM, not by memory?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -4305,7 +4305,7 @@ Salesforce Help: Data Import Wizard, how many records . Up to 50,000 records at 
 FTC: Complying with the Telemarketing Sales Rule . Update call lists against the National Do Not Call Registry at least every 31 days
 Salesforce Help: Things to know about duplicate rules . Records saved together aren't compared; imports can't show alerts
 Want lists to load cleanly every time?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM and moving? List loading is the first routine we set up.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM and moving? List loading is the first routine we set up.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -4817,7 +4817,7 @@ Checked in October 2026. Salesforce and vendor features change with each release
 Trailhead: Visualize Success with Path and Kanban . Up to five key fields and up to 1,000 characters of guidance per path step
 Salesforce Help: Create or Edit Key Fields Using Sales Path . Where Path settings and key fields are configured
 Want your stages checked against your real deals?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping. On another CRM and thinking about a move? Stage design is the first thing we map.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping. On another CRM and thinking about a move? Stage design is the first thing we map.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
@@ -4910,5 +4910,5 @@ How many tools is too many?
 There is no fixed number. A tool is too many when another tool already does its job, when nobody reads its output, or when it holds records that disagree with the owner's. Count the manual copy steps between tools as well.
 Related guides
 Not sure which of your tools holds the truth?
-Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources bring back fees and which signed deals are slipping.
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
