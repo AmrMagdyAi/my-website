@@ -107,7 +107,7 @@ h3{font-size:1.35rem;line-height:1.2}
   .top-act{margin-left:auto}
 }
 @media (max-width:560px){.top-act .btn{display:none}}
-@media (max-width:360px){.brand b{font-size:1.15rem}.brand span{font-size:.72rem}.menu-btn .txt{display:none}}
+@media (max-width:360px){.brand b{font-size:1.15rem}.brand span{font-size:.75rem}.menu-btn .txt{display:none}}
 
 /* the flip: both states sit in one grid cell, so the box never changes size */
 .flip{display:grid}
@@ -646,7 +646,7 @@ body:not(.touched) .flipchip .trk{animation:trkpulse 2.2s ease-in-out 1.2s 4}
 body:not(.touched) .sw{animation:swpulse 2.2s ease-in-out 1.2s 4}
 @keyframes trkpulse{0%,100%{box-shadow:0 0 0 0 transparent}40%{box-shadow:0 0 0 7px var(--rose-line)}}
 @keyframes swpulse{0%,100%{box-shadow:0 0 0 0 transparent}40%{box-shadow:0 0 0 7px var(--rose-line)}}
-@media (max-width:420px){.flipchip{gap:6px}.flipchip .st{padding-left:9px;font-size:.66rem}}
+@media (max-width:420px){.flipchip{gap:6px}.flipchip .st{padding-left:9px;font-size:.75rem}}
 @media (prefers-reduced-motion:reduce){.sw-arrow,body:not(.touched) .flipchip .trk,body:not(.touched) .sw{animation:none}body:not(.touched) .flipchip .tap{animation:none}}
 .no-js .flipchip{display:none}
 @media print{.flipchip{display:none!important}}

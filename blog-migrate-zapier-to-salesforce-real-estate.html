@@ -31,7 +31,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How I moved a home-buying team's Zapier automations to native Salesforce", "description": "A home-buying team was hitting Zapier API limits every month and paying for both platforms. Here's how I moved its Zapier automations to native Salesforce Flows, cutting costs, improving reliability and adding what Zapier couldn't do.", "url": "https://amrmagdy.com/blog-migrate-zapier-to-salesforce-real-estate", "datePublished": "2025-05-28", "author": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "publisher": {"@type": "Person", "@id": "https://amrmagdy.com/#person", "name": "Amr Magdy", "url": "https://amrmagdy.com/", "jobTitle": "Salesforce CRM Consultant for Real Estate Investors", "sameAs": ["https://www.linkedin.com/in/amrmagdyai/", "https://www.salesforce.com/trailblazer/amrmagdyai", "https://github.com/AmrMagdyAi"]}, "image": "https://amrmagdy.com/imgs/AmrMagdyPic.webp", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://amrmagdy.com/blog-migrate-zapier-to-salesforce-real-estate"}, "keywords": "migrate Zapier to Salesforce real estate, replace Zapier with Salesforce Flows, Salesforce Flow vs Zapier, real estate automation migration", "wordCount": 1400, "articleSection": "Case Studies", "dateModified": "2026-10-27"}</script>
 <link rel="stylesheet" href="styles.css">
 <style>
-/* Page-specific styles — shared tokens live in styles.css */
+/* Page-specific styles, shared tokens live in styles.css */
 .ah{padding:calc(var(--nav) + 52px) 0 52px;border-bottom:1px solid var(--bd)}
 h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 .meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -104,8 +104,8 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
   </div>
 </div></div>
 <section class="ab"><div class="wrap">
-<p>Zapier is the right tool when you're connecting two systems that don't have a native integration. But when your Salesforce org has matured and you're using Zapier primarily to send Slack messages from Salesforce, create tasks, or trigger emails — you're paying for a middleman you don't need.</p>
-<p>At a two-market home-buying company in Ohio, Zapier API limits were being hit every month. The team was getting "Zap limit exceeded" errors at critical moments — when new leads came in, when deals moved to under contract. I was asked to investigate, and what I found was that most of their Zaps were doing things that Salesforce could do natively, better, and for free.</p>
+<p>Zapier is the right tool when you're connecting two systems that don't have a native integration. But when your Salesforce org has matured and you're using Zapier primarily to send Slack messages from Salesforce, create tasks, or trigger emails, you're paying for a middleman you don't need.</p>
+<p>At a two-market home-buying company in Ohio, Zapier API limits were being hit every month. The team was getting "Zap limit exceeded" errors at critical moments, when new leads came in, when deals moved to under contract. I was asked to investigate, and what I found was that most of their Zaps were doing things that Salesforce could do natively, better, and for free.</p>
 <div class="sr">
   <div class="sb"><div class="sb-n">Native</div><div class="sb-l">Zaps moved to Salesforce Flows</div></div>
   <div class="sb"><div class="sb-n">0</div><div class="sb-l">API limit errors post-migration</div></div>
@@ -114,10 +114,10 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 <h2>What Zapier Was Being Used For</h2>
 <p>When I audited the Zaps, they fell into clear categories:</p>
 <ul>
-  <li><strong>Slack notifications</strong> — Zapier was watching Salesforce for record changes and sending Slack messages. Salesforce's direct Slack integration does this natively.</li>
-  <li><strong>Task creation</strong> — Zapier was creating Salesforce Tasks based on other Salesforce record changes. Salesforce Flow does this in milliseconds with no middleman.</li>
-  <li><strong>Field updates</strong> — Zapier was updating fields on Salesforce records when other fields changed. Again: native Flow territory.</li>
-  <li><strong>Email alerts</strong> — Zapier was sending emails when Salesforce records updated. Salesforce Email Alerts handle this out of the box.</li>
+  <li><strong>Slack notifications</strong>: Zapier was watching Salesforce for record changes and sending Slack messages. Salesforce's direct Slack integration does this natively.</li>
+  <li><strong>Task creation</strong>: Zapier was creating Salesforce Tasks based on other Salesforce record changes. Salesforce Flow does this in milliseconds with no middleman.</li>
+  <li><strong>Field updates</strong>: Zapier was updating fields on Salesforce records when other fields changed. Again: native Flow territory.</li>
+  <li><strong>Email alerts</strong>: Zapier was sending emails when Salesforce records updated. Salesforce Email Alerts handle this out of the box.</li>
 </ul>
 <p>Only a fraction of the Zaps were doing what Zapier is actually designed for: connecting Salesforce to external systems that don't have a Salesforce integration (Facebook Lead Ads, external forms, Google Sheets).</p>
 <div class="co"><p>The rule I now apply: if both the trigger AND the action are in Salesforce, or if the action is in a system with a Salesforce-native connector, Zapier is unnecessary. Zapier earns its place when connecting to external systems without native Salesforce integrations.</p></div>
@@ -128,24 +128,24 @@ h1.ttl{font-size:clamp(1.85rem,4vw,2.7rem);line-height:1.1;margin-bottom:20px}
 <h3>Step 2: Map Zap logic to Salesforce objects</h3>
 <p>For each Zap being migrated, document the trigger condition, any filters, and the exact action. A Zap that says "When Opportunity Stage = Under Contract → Send Slack to #transactions-channel with message: 'New contract at {Property Address}'" maps directly to a Record-Triggered Flow on Opportunity.</p>
 <h3>Step 3: Set up the Salesforce-Slack direct integration</h3>
-<p>That team had been using Zapier as the Slack bridge for years. Setting up Salesforce's native Slack integration (available in AppExchange or via the Salesforce for Slack app) was a one-time configuration that unlocked direct Slack messaging from any Flow — with no Zap usage, no delay, no API limits.</p>
+<p>That team had been using Zapier as the Slack bridge for years. Setting up Salesforce's native Slack integration (available in AppExchange or via the Salesforce for Slack app) was a one-time configuration that unlocked direct Slack messaging from any Flow, with no Zap usage, no delay, no API limits.</p>
 <h3>Step 4: Build the Flows</h3>
 <p>Each migrated Zap became a Record-Triggered Flow. The advantage over Zapier: Salesforce Flows run in real time (not on Zapier's polling interval, which can be 2-15 minutes). A lead coming in from Facebook now triggered a Slack notification in seconds instead of minutes.</p>
 <h3>Step 5: Test in parallel, then deactivate Zaps</h3>
-<p>Run both the Zap and the Flow simultaneously for one week. Verify the Flow output matches. Then deactivate the Zap. Never delete Zaps immediately — keep them paused for 30 days in case anything was missed.</p>
+<p>Run both the Zap and the Flow simultaneously for one week. Verify the Flow output matches. Then deactivate the Zap. Never delete Zaps immediately, keep them paused for 30 days in case anything was missed.</p>
 <h2>What Stayed in Zapier</h2>
-<p>After the migration, Zapier still had an important role — but a much smaller one:</p>
+<p>After the migration, Zapier still had an important role, but a much smaller one:</p>
 <ul>
-  <li><strong>Facebook Lead Ads → Salesforce</strong> — no native integration, Zapier handles it</li>
-  <li><strong>Website forms → Salesforce</strong> — form platforms without a Salesforce connector</li>
-  <li><strong>Google Drive folder creation</strong> — on new transactions, automatically creating a structured Drive folder</li>
-  <li><strong>SmrtPhone lead creation edge cases</strong> — handling specific SmrtPhone scenarios that the native integration didn't cover</li>
+  <li><strong>Facebook Lead Ads → Salesforce</strong>: no native integration, Zapier handles it</li>
+  <li><strong>Website forms → Salesforce</strong>: form platforms without a Salesforce connector</li>
+  <li><strong>Google Drive folder creation</strong>: on new transactions, automatically creating a structured Drive folder</li>
+  <li><strong>SmrtPhone lead creation edge cases</strong>: handling specific SmrtPhone scenarios that the native integration didn't cover</li>
 </ul>
 <h2>The Reliability Improvement</h2>
-<p>The API limit errors stopped immediately. But the more significant improvement was reliability. Zapier has an inherent delay (polling interval) and can fail silently when Zap limits are hit. Native Salesforce Flows run synchronously or asynchronously but always fire when the trigger fires — there's no polling, no delay, no external API dependency.</p>
+<p>The API limit errors stopped immediately. But the more significant improvement was reliability. Zapier has an inherent delay (polling interval) and can fail silently when Zap limits are hit. Native Salesforce Flows run synchronously or asynchronously but always fire when the trigger fires, there's no polling, no delay, no external API dependency.</p>
 <p>For a real estate company where speed-to-lead is critical, the difference between a 15-minute Zapier delay and an instant Salesforce notification is meaningful. A lead that sat in a Zap queue for 12 minutes is a lead that didn't get called fast enough.</p>
 <h2>When to Keep Zapier</h2>
-<p>Zapier is still the right tool for connecting Salesforce to external platforms that don't have native connectors. If you're connecting to Zillow, Facebook Lead Ads, custom forms, or niche real estate software — Zapier is the fastest and most reliable bridge. The goal isn't to eliminate Zapier. It's to use it only where it's irreplaceable.</p>
+<p>Zapier is still the right tool for connecting Salesforce to external platforms that don't have native connectors. If you're connecting to Zillow, Facebook Lead Ads, custom forms, or niche real estate software, Zapier is the fastest and most reliable bridge. The goal isn't to eliminate Zapier. It's to use it only where it's irreplaceable.</p>
 <div class="article-cta"><div><h3>Want this built for your real estate Salesforce?</h3>
 <p>Book a free 15-minute call, check your <a href="deal-leak-score">Deal Leak Score</a>, see <a href="resources">all free tools</a>, or connect your CRM to <a href="climbmark">Climbmark</a> free.</p></div>
 <a href="./#contact" class="btn btn-blue">Book a free call &#x2192;</a></div></div></section>
