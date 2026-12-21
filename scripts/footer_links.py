@@ -14,6 +14,7 @@ TOOLS = [('assignment-vs-double-close-calculator', 'Assignment vs double close')
 LEARN = [('real-estate-crm-guide', 'Real estate CRM guide'),
          ('best-crm-for-wholesalers', 'Best CRM for wholesalers'),
          ('free-crm-for-wholesalers', 'Free CRM for wholesalers'),
+         ('speed-to-lead-real-estate-investors', 'Speed to lead'),
          ('seller-follow-up-message-templates', 'Seller follow-up templates'),
          ('podio-alternative-wholesalers', 'Moving off Podio'),
          ('blog', 'All guides')]
