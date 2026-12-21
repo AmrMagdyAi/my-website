@@ -160,3 +160,5 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Pipeline dashboard in Salesforce: https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard (the parts, one dashboard per role, days in stage and transactions)
 - Find cash buyers for wholesale deals: https://amrmagdy.com/find-cash-buyers-for-wholesale-deals (where wholesalers find cash buyers, how to verify a buyer, the CRM fields to record and how to keep the list alive)
 - How do I find cash buyers for my wholesale deals? https://amrmagdy.com/find-cash-buyers-for-wholesale-deals
+- Speed to lead for real estate investors: https://amrmagdy.com/speed-to-lead-real-estate-investors (why the first hour decides the deal and how to measure it in your CRM)
+- Stop wholesale leads falling through the cracks: https://amrmagdy.com/wholesale-leads-falling-through-the-cracks (one owner, one next step, one date, and a one-hour check)
