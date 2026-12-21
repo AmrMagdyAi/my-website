@@ -4555,6 +4555,56 @@ Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
+## Speed to Lead for Real Estate Investors: The First-Hour Rule
+URL: https://amrmagdy.com/speed-to-lead-real-estate-investors
+
+Speed to lead for real estate investors: the first-hour rule.
+Speed to lead is the time between a seller reaching out and a real person on your team talking to them. For investors and wholesalers it decides who gets the deal: motivated sellers usually contact several buyers, and they often go with the first one who answers and sounds able to help. Aim to reach every inbound lead within the hour, and measure it. A fast first call is not enough if the lead is then forgotten: how to stop leads falling through the cracks .
+Already on GoHighLevel or Salesforce? See which of your lead sources turned into fees over the last 13 weeks, once your fees are matched in setup. Connect your CRM free Or book 15 minutes
+What the research says
+The best-known study is The Short Life of Online Sales Leads (Harvard Business Review, March 2011) by James Oldroyd, Kristina McElheran and David Elkington. Looking at 1.25 million leads across 42 US companies, firms that contacted a lead within an hour were nearly seven times as likely to qualify it as firms that waited longer, and more than 60 times as likely as firms that waited 24 hours or more. In a separate audit of 2,241 US companies, only 37% responded within an hour and 23% never responded.
+That study covered web leads in general, not seller calls. A missed seller call is the same problem in a sharper form: the seller already reached out, and the clock is running against every other investor they called.
+Stuck on this in your own setup? Send me one question and I will answer it straight. Email a question Or book 15 minutes
+How to measure your speed to lead
+Lead created time = when the call, form or text came in
+First conversation time = when a person on your team actually spoke with the seller
+Speed to lead (minutes) = first conversation time − lead created time
+Report: median by lead source, by hour of day, and by rep, every Monday
+Use the median, because one lead that waited three days will distort an average. Split by hour of day: most teams find their gap is evenings and weekends, which is when many sellers call.
+Five rules that fix it in any CRM
+1. Every missed call becomes a task
+When a call to a marketing number is not answered, the CRM creates the lead if it does not exist and a callback task due in minutes. No missed call should exist only in the phone system.
+2. Route to whoever is free
+New leads and missed-call tasks go to the next available rep, not to the person who owns the number or the market. A lead waiting for one busy rep is a slow lead.
+3. Escalate after 15 minutes
+If nobody has touched a new lead or a callback task in 15 minutes, it moves to a second person or a manager. Pick the number that fits your team, then enforce it.
+4. Acknowledge after hours, call first thing
+Outside business hours, send the seller a short text that a person will call at a set time, then make that call the first task of the morning. Track the acknowledgment and the conversation as separate times.
+5. Put the number on the Monday report
+Median speed to lead and missed calls not returned, by source. What gets reviewed every week gets faster.
+What it costs you
+Put your own numbers into the free missed seller call cost calculator : inbound calls, the share you miss, the share you never reach, your conversion rates and average profit. It turns missed calls into lost deals and lost profit per month and per year.
+See also: the follow-up message templates, by event .
+Questions
+What is speed to lead?
+The time between a seller reaching out (a call, a web form, a text reply) and a real person on your team having a conversation with them. Measure it to the first conversation, not to the first automated text.
+What is a good speed to lead for a wholesaler or home-buying company?
+Under an hour is the bar the research supports, and in practice the goal is minutes for inbound calls and web forms during business hours. More important than a target is knowing your real number by lead source and by hour of day.
+Does an automatic text count as a response?
+It helps, because the seller knows they reached someone. But it is not a conversation. Track automated acknowledgment and first human conversation as two separate times.
+How do I measure speed to lead if my CRM does not track it?
+Add two date-time fields to the lead: when the lead came in and when the first real conversation happened. A formula field gives the minutes between them. Report the median, not the average, by source and by hour.
+Why do missed calls matter so much?
+A missed inbound call is a seller who already chose to call you. If nobody calls back fast, they talk to the next investor on their list, and the lead never shows up in your CRM at all, so your reports cannot see the loss.
+Related
+Missed-call alerts in Salesforce · Motivated seller lead scoring · Seller appointment no-shows · Lead sources into Salesforce · Speed to lead & follow-up statistics · Cold caller handoff checklist · Missed seller call cost · Acquisitions team capacity · Deal Leak Score · The Monday 5 · Follow-up cadence builder · All guides · All free tools
+Last updated October 2026.
+Want missed calls and speed to lead tracked automatically?
+I build Salesforce for real estate investors and wholesalers: missed-call tasks, routing to the next available rep, escalation and a Monday report. Start with a free 15-minute call, or connect your CRM to Climbmark free.
+On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
 ## Stop Reps Exporting Your Seller List from Salesforce
 URL: https://amrmagdy.com/stop-reps-exporting-leads-salesforce
 
@@ -4809,6 +4859,76 @@ Last updated December 2026. Not legal or tax advice. Oklahoma law source: press 
 Want every fee tracked by source?
 I build Salesforce for real estate investors and wholesalers: deal records with planned and closed fees, assignment or double close, and a report of what each lead source actually earns. Start with a free 15-minute call, or connect your CRM to Climbmark free.
 On GoHighLevel or Salesforce? See what Climbmark finds in your CRM . On Podio, REsimpli or spreadsheets? See how a move to Salesforce works .
+Or just ask one question about your setup: email · WhatsApp · LinkedIn
+
+---
+## Stop Wholesale Leads Falling Through the Cracks
+URL: https://amrmagdy.com/wholesale-leads-falling-through-the-cracks
+
+How to stop leads falling through the cracks in a wholesaling business: one owner, one next step, one date
+Almost every wholesaling team says the same thing: we are getting leads, and some of them just disappear. A seller said call me back in two weeks and nobody did. An offer went out and nobody followed up. A lead sat in a queue over a weekend. It feels like carelessness, but it is usually a systems problem. The lead had no owner, no next step, or no date, so nothing in the CRM could notice it was late. This guide shows the seven places leads leak, three rules that close them, how to make the CRM enforce the rules, and a one-hour check you can run on your own data today.
+Already on GoHighLevel or Salesforce? See which of your lead sources turned into fees over the last 13 weeks, once your fees are matched in setup. Connect your CRM free Or book 15 minutes
+Leads fall through the cracks when a record has no owner, no next step or no due date. Fix that with three rules: every open lead has one named owner, one next step and one date; nobody can save a lead without them; and a daily view shows every lead that is overdue or missing any of the three. Then check your own CRM for open leads with no owner, no next-step date or a date in the past. That count is the size of the leak.
+Why do leads disappear even when everyone is working hard?
+"Working on it" is not a state the CRM can see. A lead that is being handled and a lead that has been forgotten look the same until someone asks.
+A conversation without a next step ends in silence. "Call me later" is a promise only if a date and a person are attached to it.
+Handoffs drop things. Between a cold caller and an acquisitions rep, or between acquisitions and dispo, a lead changes hands and the follow-up belongs to nobody.
+More leads make it worse, not better. Buying more leads into a system with no owners just adds to the pile nobody is watching. Fix the leak first.
+Where do leads leak in a wholesaling business?
+Where it leaks | What it looks like | Rule that closes it
+1. New lead, nobody called | A web or list lead sits unassigned, especially at night or on a weekend | Assign on creation; an unassigned lead alerts a manager after a set time. See speed to lead
+2. Talked once, no next step | The call is logged, the next call is not | A lead cannot be saved after a call without a next step and date
+3. Seller said "not now" | The lead is marked dead, or left open with no date | A re-contact date is required; see dead seller leads
+4. Offer made, then silence | The offer goes out and nobody asks the seller what they think | An offer starts a follow-up sequence automatically; see offer follow-up
+5. The handoff | A caller passes a lead to acquisitions with half the story | A handoff checklist and a named receiver; see the handoff checklist
+6. A new list dumped in | Thousands of records arrive at once and bury the sellers you were already talking to | Stage and match the list first; see importing a skip-traced list
+7. Texts and replies unread | A seller answers a text or voicemail and the reply sits in someone's inbox | Replies create a task for the owner and show in the overdue view
+Stuck on this in your own setup? Send me one question and I will answer it straight. Email a question Or book 15 minutes
+What are the three rules?
+One owner. Every open lead has exactly one named person responsible, not a team and not a queue. A queue is where leads wait for an owner; once they have one it is that person's lead.
+One next step. Written so that someone else could do it: "call Ana about the roof estimate", not "follow up".
+One date. The date by which the next step happens. A lead with a date in the past is overdue, and overdue is a thing the CRM can show.
+These are the same four things a stage needs in wholesaling pipeline stages : a rule to enter, a rule to leave, an owner and a time limit. The lead rules above are the version for a single record.
+How do you make the CRM enforce the rules?
+Required fields. Owner, next step and next-step date cannot be empty on an open lead; a validation rule blocks the save.
+Default owner. Assign automatically on creation (round robin, by market or by source), so no lead starts unowned.
+An overdue view per person. Every lead whose next-step date is today or earlier, sorted oldest first. This is the list each person starts the day with.
+A "no next step" view for managers. Open leads missing an owner, a step or a date.
+Stage age alerts. A lead that sits in one stage longer than its limit alerts the owner and then the manager.
+Reply tasks. An inbound text, email or missed call creates a task for the owner with a due time.
+A reason on every dead lead, so "gone" is a decision and not a drift.
+What should the daily and weekly check look like?
+Each morning, each person: clear the overdue view, then set a next step and date on every lead they touched yesterday.
+Each Monday, the manager:
+Count open leads with no owner, no next step or no date. The goal is zero.
+Count overdue leads by owner. A person with a long list needs help, not a reminder.
+Read the "not now" list for the coming week, so nobody who asked for a call back is forgotten.
+Look at how many leads died this week, and why.
+The numbers behind the Monday review are in the five Monday numbers .
+How do you find your own leaks in an hour?
+Export every open lead with owner, status, next step, next-step date, last activity and source.
+Count the ones with no owner, then no next step, then no date, then a date in the past. Four numbers.
+Sort by last activity. Leads untouched for longer than your own follow-up rhythm are the oldest leaks.
+Split by source and by person. If one source or one person holds most of the problem, the fix is specific.
+Fix the rules before the records. Add the required fields and the overdue view first, then work through the backlog.
+The free Deal Leak Score gives a quick read on where your own process is weakest. If deals also die after the contract, see why wholesale deals fall through ; for the questions behind all of this, the wholesaling systems FAQ answers forty.
+See also: the 60-point CRM audit checklist · follow-up message templates .
+Questions
+How do I stop leads falling through the cracks in a wholesaling business?
+Give every open lead one owner, one next step and one date, make the CRM refuse to save a lead without them, and give each person a daily view of overdue leads. Managers review leads with no owner, no step or no date every Monday.
+Why do my wholesale leads keep getting lost?
+Usually because they have no owner, no next step or no due date, so nothing in the system can tell they are late. Handoffs between callers, acquisitions and dispo, and 'call me later' conversations with no date attached, are the most common places.
+What should I track to find leads that are slipping?
+Open leads with no owner, no next-step date or a date in the past, the time since last activity, and which source and which person each problem lead belongs to.
+Will a CRM stop leads falling through the cracks by itself?
+No. A CRM only shows what you record. It helps once you make owner, next step and date required, assign leads on creation and build an overdue view; without those rules it is a place to store forgotten leads.
+What do I do with a seller who says call me later?
+Record the date they gave, the reason in their words, and a task for the owner on that date. A re-contact date is what separates a lead that is waiting from one that is lost.
+Should I buy more leads if some are falling through?
+Fix the leak first. More leads into a system with no owners and no dates adds to the pile nobody is watching. Count your open leads with no owner, no next step or no date, and bring that number to zero.
+Related guides
+Want to see where your leads are leaking?
+Connect your Salesforce or GoHighLevel to Climbmark free and it does the digging in your own CRM: which lead sources turn into fees and which signed deals are slipping.
 Or just ask one question about your setup: email · WhatsApp · LinkedIn
 
 ---
