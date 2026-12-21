@@ -1043,12 +1043,12 @@ Which signed deals are slipping
 Every deal under contract checked for what is slipping and who owns the next step.
 In the app: Deal rescue watch
 Which sellers to call first
-New public code violations and permits on leads already in your CRM, in the 10 US cities and counties whose records it reads today. On GoHighLevel, those leads go to the top of each rep's list.
+New public code violations and permits on leads already in your CRM, in the 10 US cities and counties whose records it reads today. On GoHighLevel, each rep sees those leads first, in a short Call These First list in the app.
 In the app: Call These First, in the cities Climbmark covers
 All three are in Growth Team. So is AI that reads up to 3 recorded calls per rep each day, with one thing to work on next from each (your CRM has to record and transcribe calls). Money by source and Deal rescue watch start on the smaller Starter plan.
 Plain facts
 What it does, and what it doesn't
-No new CRM and no migration. It runs on top of GoHighLevel or Salesforce, and your team keeps working where it works now.
+No new CRM and no migration. It runs on top of GoHighLevel, Salesforce or REsimpli, and your team keeps working where it works now.
 It is not a dialer. Nothing in the app calls or texts anyone.
 It does not promise deals. It shows where the money went, and you decide what to do.
 Anyone can delete their account and data from the account page.
@@ -1061,7 +1061,7 @@ Connect GoHighLevel to Climbmark
 A 2-minute video, then the steps: connect a sub-account and what you see right after.
 Getting started
 Connect your CRM. Look back 13 weeks. Then decide.
-On GoHighLevel or Salesforce? Connect it to Climbmark free and see your last 13 weeks of Money by source. If it's worth it, move to Growth Team.
+On GoHighLevel, Salesforce or REsimpli? Connect it to Climbmark free and see your last 13 weeks of Money by source. If it's worth it, move to Growth Team.
 Want a hand connecting it? Book a free 15-minute call and I'll walk you through it.
 
 ---
