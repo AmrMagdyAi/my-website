@@ -157,5 +157,9 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Double closing costs: https://amrmagdy.com/double-closing-costs (what a double close costs on each side, the formula for what you keep, and how it compares with assigning)
 - Wholesaling laws and your CRM: https://amrmagdy.com/wholesaling-laws-crm-tracking (state wholesaling rules from 2025 and 2026 in plain words and the CRM fields to track them; not legal advice)
 - Investor CRM audit checklist: https://amrmagdy.com/investor-crm-audit-checklist (60 checks for attribution, speed to lead, follow-up, offers, closing and reports on any CRM)
+- Free CRM for wholesalers: https://amrmagdy.com/free-crm-for-wholesalers (what a spreadsheet or free CRM gives a wholesaling team, the limits that matter and the signs it is time to move up)
+- Why wholesale deals fall through: https://amrmagdy.com/why-wholesale-deals-fall-through (eight common causes, the early warning sign for each, the CRM field that shows it and the fix)
+- CRM tags for wholesalers: https://amrmagdy.com/crm-tags-wholesale-real-estate (what belongs in a tag, a field, a campaign or a flag, naming rules and how to build it in Salesforce)
+- Pipeline dashboard in Salesforce: https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard (the parts, one dashboard per role, days in stage and transactions)
 - Find cash buyers for wholesale deals: https://amrmagdy.com/find-cash-buyers-for-wholesale-deals (where wholesalers find cash buyers, how to verify a buyer, the CRM fields to record and how to keep the list alive)
 - How do I find cash buyers for my wholesale deals? https://amrmagdy.com/find-cash-buyers-for-wholesale-deals
