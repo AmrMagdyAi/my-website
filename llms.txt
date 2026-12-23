@@ -37,7 +37,7 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Working hours: 9am to 6pm US Eastern on US weekdays (16:00 to 01:00 Cairo). He replies within one business day.
 
 ## Services and prices
-- Climbmark (https://amrmagdy.com/climbmark): the app Amr built. It runs on top of a team's GoHighLevel or Salesforce (no migration) and shows every Monday which lead sources turn into fees, which signed deals are slipping and which sellers to call first. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team USD 299 a month for up to 15 reps. The CRM Revenue Audit is no longer offered (retired November 23, 2026).
+- Climbmark (https://amrmagdy.com/climbmark): the app Amr built. It runs on top of a team's GoHighLevel, Salesforce or REsimpli (no migration) and shows every Monday which lead sources turn into fees, which signed deals are slipping and which sellers to call first. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team USD 299 a month for up to 15 reps. The CRM Revenue Audit is no longer offered (retired November 23, 2026).
 - Full Salesforce implementation for investors and wholesalers (project-based), including moving teams from Podio, REsimpli or GoHighLevel to Salesforce.
 - Ongoing CRM support and development (monthly retainer). The most popular engagement.
 - Free 15-minute call to start: info@AmrMagdy.com or https://www.linkedin.com/in/amrmagdyai
@@ -129,22 +129,19 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - [Move to Salesforce from Podio, REsimpli or GoHighLevel | Amr Magdy](https://amrmagdy.com/move-to-salesforce): Fixed-price move to Salesforce for investor and wholesaler teams, with data history, routing, an owner dashboard and training. Quoted after a free scoping call.
 - [Salesforce CRM for Canadian Real Estate Investors](https://amrmagdy.com/salesforce-consultant-canada-real-estate): Salesforce for Canadian home-buying companies, wholesalers and BRRRR investors: the same deal system as US teams, plus CRTC Do Not Call and CASL consent tracking, CAD, provinces and time zones. Free 15-minute call.
 - [Salesforce CRM for UK Property Investors & Deal Sourcers](https://amrmagdy.com/salesforce-consultant-uk-estate-agents): Salesforce for UK property investors, deal sourcers and BTL, HMO and BRR investors: an offer-to-completion pipeline, investor matching and sourcing fees, TPS and PECR consent records, UK GDPR and GBP. Free 15-minute call.
-- [Climbmark, the app Amr built](https://amrmagdy.com/climbmark): runs on top of a home-buying or wholesaling company's GoHighLevel, Salesforce or REsimpli (no new CRM, no migration) and shows the owner every Monday which lead sources brought back fees next to what they cost, which signed deals are drifting, and which sellers already in the CRM have new public code violations or permits. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team $299 a month for up to 15 reps. Product site: https://climbmark.com/ (details for AI assistants: https://climbmark.com/llms.txt)
+- [Climbmark, the app Amr built](https://amrmagdy.com/climbmark): runs on top of a home-buying or wholesaling company's GoHighLevel, Salesforce or REsimpli (no new CRM, no migration) and shows the owner every Monday which lead sources turned into fees next to what they cost, which signed deals are drifting, and which sellers already in the CRM have new public code violations or permits. Free plan connects the CRM and shows 13 weeks of Money by source once; Growth Team $299 a month for up to 15 reps. Product site: https://climbmark.com/ (details for AI assistants: https://climbmark.com/llms.txt)
 - [Free Tools for Real Estate Investors & Wholesalers](https://amrmagdy.com/resources): calculators, self-checks, templates and downloads: cost per deal, deal analyzer (MAO), BRRRR, DSCR, Deal Leak Score, the Monday 5, a CRM field kit, glossary and videos. The guides are at https://amrmagdy.com/blog.
 
 ## Articles
-- [Migrating Zapier Automations to Salesforce Flows](https://amrmagdy.com/blog-migrate-zapier-to-salesforce-real-estate)
 - [RingCentral to Salesforce Call Sync with Apex](https://amrmagdy.com/blog-ringcentral-salesforce-integration-real-estate)
 - [Why Your Team Isn't Using Salesforce (and the Fix)](https://amrmagdy.com/blog-salesforce-adoption-real-estate)
 - [Manage Salesforce Automations Without Code](https://amrmagdy.com/blog-salesforce-configuration-object-real-estate)
 - [Track Deal Profit and Campaign ROI in Salesforce](https://amrmagdy.com/blog-salesforce-financial-analytics-real-estate)
-- [Real Estate Investor KPIs: What to Track in Salesforce](https://amrmagdy.com/blog-salesforce-kpis-real-estate)
 - [Salesforce Lead & Call Routing for Real Estate Investors](https://amrmagdy.com/blog-salesforce-lead-routing-real-estate)
 - [50+ Real Salesforce Requests From an Acquisitions Team](https://amrmagdy.com/blog-salesforce-real-estate-acquisition-case-log)
 - [Build a Real Estate Pipeline Dashboard in Salesforce](https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard)
 - [Set Up Salesforce for a Real Estate Brokerage](https://amrmagdy.com/blog-salesforce-setup-real-estate-brokerage)
 - [Salesforce vs Follow Up Boss for Real Estate](https://amrmagdy.com/blog-salesforce-vs-follow-up-boss-real-estate)
-- [Connect Your Real Estate Stack to Salesforce with Zapier](https://amrmagdy.com/blog-zapier-salesforce-real-estate)
 
 ## Optional
 - Full text of the key pages: https://amrmagdy.com/llms-full.txt
@@ -163,3 +160,5 @@ disappears between the marketing dollar and the kept deal at five points a CRM c
 - Pipeline dashboard in Salesforce: https://amrmagdy.com/blog-salesforce-real-estate-pipeline-dashboard (the parts, one dashboard per role, days in stage and transactions)
 - Find cash buyers for wholesale deals: https://amrmagdy.com/find-cash-buyers-for-wholesale-deals (where wholesalers find cash buyers, how to verify a buyer, the CRM fields to record and how to keep the list alive)
 - How do I find cash buyers for my wholesale deals? https://amrmagdy.com/find-cash-buyers-for-wholesale-deals
+- Speed to lead for real estate investors: https://amrmagdy.com/speed-to-lead-real-estate-investors (why the first hour decides the deal and how to measure it in your CRM)
+- Stop wholesale leads falling through the cracks: https://amrmagdy.com/wholesale-leads-falling-through-the-cracks (one owner, one next step, one date, and a one-hour check)
