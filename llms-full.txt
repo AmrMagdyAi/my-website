@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-23
+> Generated: 2026-12-25
 
 
 ---
@@ -1102,6 +1102,7 @@ Is the handoff working? A high interested rate and a low acceptance rate means t
 Is acquisitions calling back fast enough? A great handoff that waits a day is a lost one; see speed to lead .
 Only then, the script and the caller.
 If you'd like to check how many reps you need behind the callers, the acquisitions team capacity calculator shows the load.
+See also: how to train a real estate cold caller .
 Questions
 What CRM workflow should a new cold caller start with?
 A queue of assigned records, a short outcome picklist, a few required fields before a handoff, and a daily view of their own numbers. Add rules only when you see a repeated mistake.
@@ -1808,6 +1809,12 @@ Write down what each one costs. Missed calls a week times your close rate times 
 Fix them in order , and check the list again in a month.
 Want a quicker version first? The Deal Leak Score takes two minutes, and the 12-feature check is a short one for Salesforce orgs.
 Some of these checks you can stop running by hand. On GoHighLevel or Salesforce, Climbmark reads your CRM every week and shows which lead sources turn into fees and which signed deals are slipping.
+Three CRM mistakes that hide where deals come from
+Three CRM mistakes hide where deals come from: leads with no lead source, the same seller on several records, and a fee that never gets recorded on the deal. Fix all three and a report can finally say which source paid you.
+1. Leads with no lead source. A lead with no source cannot be counted for any source. Often the source field is optional, so reps skip it, or it is a free-text box with many spellings. Check: count the leads from the last 13 weeks with no source. Fix: make the source required on every new lead, from one list of names.
+2. The same seller on several records. A seller who calls from a different phone after your next mailer can show up as a new lead. Lead counts go up, so each source looks better or worse than it is, and the deal can be credited to the wrong record. Check: search a few of your best deals and see if the seller has other records. Fix: match on phone, email and address, then merge. More in the duplicate seller guide .
+3. The fee never reaches the deal. The deal closes, but the fee sits in a spreadsheet, a text or the title company’s email. Nothing in the CRM ties the money back to the source. Check: pick your last five closings and look for the fee on the record. Fix: enter the fee on the deal when it closes, and keep the source on the deal as well as the lead.
+If your CRM is GoHighLevel, Salesforce or REsimpli and you would rather not do this alone, I can do it with you. We set up the lead source field so every new lead carries one, put what you spend on each source and your lead vendors’ refund rules into Climbmark, then read your first Monday numbers together. It is a paid, one-time job called the CRM fix. The price and what is included are on climbmark.com/crm-fix . On another CRM, send a CSV export free and see your 13 weeks from the file. It stays in your browser.
 Questions
 What should an investor CRM audit cover?
 Whether every deal traces back to the marketing that paid for it, whether every seller gets answered and followed up, whether offers come from the same numbers, whether contracts become closings, whether reports can be trusted, and whether the system itself is healthy: admins, automations, duplicates and access.
@@ -1819,6 +1826,14 @@ Does this checklist work for Podio, REsimpli or GoHighLevel?
 Yes. The checks are about outcomes, like whether every missed call gets a callback task, not about any one product's features. Some answers will just be harder to find in some tools.
 Which CRM problems should a wholesaling team check first?
 The ones closest to the money: missed calls with no callback task, open leads with no next step, and deals with no source. Each one costs paid leads or makes your marketing numbers wrong.
+Why can’t my CRM tell me where my deals come from?
+Usually because leads carry no source, the same seller sits on several records, or the fee never reaches the deal. Any one of them is enough to hide what pays.
+How do I check my lead source quickly?
+Count the leads from the last 13 weeks that have no lead source. If it is more than a handful, fix that first.
+Do duplicates really matter for lead source reports?
+Yes. They raise lead counts and can credit a deal to the wrong record, so a source can look better or worse than it is.
+Where should the fee live?
+On the deal, at closing, next to the lead source. Not only in a spreadsheet or an email.
 Related guides
 Rather not run it by hand?
 On GoHighLevel or Salesforce? Connect it to Climbmark free and look back 13 weeks. Climbmark does the digging every Monday: which lead sources turn into fees. Its deal check shows which signed deals are slipping.
@@ -1866,6 +1881,7 @@ Before day 1: logins for the CRM, the dialer and the team chat; the call window 
 Week 1: practice calls finished before the first live lead; first live calls with the buddy listening; notes for the closer reviewed each day.
 Weeks 2 to 4: owns a small list with a dated next step on every lead; two 15-minute huddles a week; a short weekly check-in with the team lead.
 Day 30: the team lead reviews 3 of their calls; agree on one skill to work on next month.
+See also: how to train a real estate cold caller and how to train an acquisitions manager .
 Related guides
 Want your new reps to practice this before a live lead?
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
@@ -3984,6 +4000,21 @@ Duplicates merge, sources don’t vanish
 The same seller from a mailer and a web form: keep the first source, record the second touch. Duplicate rules can alert or block.
 Every new lead gets a task
 A Flow assigns and creates a call task within minutes; see the speed to lead guide .
+Which of your lead sources pay you?
+Getting every source into the CRM is half the job. The other half is reading it. Once each lead carries a source, you can ask which ones turned into fees.
+Export your leads and your won deals for the last 13 weeks, put the lead source next to each, and count leads, contracts and fees by source. Then read the fees next to what you spent. Sources that turn into fees earn a second quarter. Sources with leads and no fees are the ones to question.
+Pull 13 weeks. Export the leads created in the last 13 weeks, with the lead source, and the deals you won in that time, with the fee.
+Put one source name on every row. “PPC”, “ppc”, “Google Ads” and “adwords” are one source. If a lead has no source, call it “none” and count how many. That count is the first number to know.
+Count by source. For each source: how many leads, how many you put under contract, and the fees from those deals.
+Put what you spent next to each source. Use the same 13 weeks. Leave it blank for sources you do not buy.
+Read it across. Fees next to spend shows which sources pay. Leads next to contracts shows where your callers spend time for few contracts.
+Made-up example | Leads | Contracts | Fees | Spent
+Source A | 80 | 2 | $14,000 | $6,000
+Source B | 220 | 1 | $7,000 | $9,000
+Source C | 40 | 0 | $0 | $0
+The numbers are invented. Yours will not look like this, and one quarter is not a verdict.
+When the numbers will not add up. Many teams get stuck at step 2, because a lot of leads have no source or the same source is spelled four ways. If more than a few leads have none, the report cannot be trusted yet. Fix the source field first, then read it again. This page also shows how to get each source into Salesforce.
+If your CRM is GoHighLevel, Salesforce or REsimpli and you would rather not do this alone, I can do it with you. We set up the lead source field so every new lead carries one, put what you spend on each source and your lead vendors’ refund rules into Climbmark, then read your first Monday numbers together. It is a paid, one-time job called the CRM fix. The price and what is included are on climbmark.com/crm-fix . On another CRM, send a CSV export free and see your 13 weeks from the file. It stays in your browser.
 Questions
 How do I get Facebook leads into Salesforce?
 Salesforce Lead Capture can import Facebook lead forms into Sales Cloud on Professional, Enterprise, Unlimited and Developer editions. Meta also documents partner CRM integrations, webhooks and its Graph API.
@@ -3993,6 +4024,14 @@ Does CallRail send texts to Salesforce?
 No. CallRail says text messages and form submissions don’t report to Salesforce; only call data does.
 How many leads can Web-to-Lead capture?
 Salesforce Help says up to 500 leads per 24 hours. Extra requests wait in a pending queue and you can ask Support for an increase.
+How do I know which lead sources pay me?
+Export 13 weeks of leads and won deals, put the lead source next to each, and count leads, contracts and fees by source. Add what you spent on each source and read fees against spend.
+Why do my reports say “other” or “none” for the lead source?
+Usually the lead came in with no source, or someone typed it by hand in their own spelling. Until every new lead gets a source from one list, a report cannot say which source paid.
+How many weeks should I look at?
+Thirteen weeks is a fair first look because it covers a full quarter. One quarter is not a verdict, so keep comparing the next one.
+Can I do this in a spreadsheet?
+Yes. Export from your CRM, put source and fee side by side, and count by source. A spreadsheet gets you the first read.
 Sources
 Salesforce Help: set up Web-to-Lead
 Salesforce Help: import Facebook leads into Sales Cloud
