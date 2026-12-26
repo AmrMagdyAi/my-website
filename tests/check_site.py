@@ -1,5 +1,5 @@
 """Static checks for amrmagdy.com. Run: python3 tests/check_site.py (exits 1 on any failure)."""
-import glob, json, os, re, sys
+import glob, hashlib, json, os, re, sys
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 errs = []
 def fail(m): errs.append(m)
@@ -28,12 +28,31 @@ for p in indexable:
         if not re.search(pat, h, re.S): fail(f'{p}: missing {name}')
 
 # 3 writing rules: nothing the project forbids may ship in site text
-banned = [r'certified architect', r'4x certified', r'Left Main', r'Grabow', r'Central City', r'Sylndr', r'Conx Digital']
+banned = [r'certified architect', r'4x certified']
+# Names that stay off the site, kept as fingerprints because this file is public. One or two words, lower case.
+nowhere = {'751b5e1b154350f8eba9', '8cb76985bf41fbc5ff06', 'f8ca922014161091c333'}  # in no file and no file name
+off_pages = nowhere | {'12f102342941a9c899ba', '34650c93a00f7b108bac'}  # these two may be in the CV, never on a page
+def name_hits(text, names):
+    words = re.findall(r'[a-z0-9]+', text.lower())
+    for i, w in enumerate(words):
+        for gram in (w, ' '.join(words[i:i + 2])):
+            if hashlib.sha256(gram.encode()).hexdigest()[:20] in names: yield i
+def bare(h): return re.sub(r'<[^>]+>', ' ', h)
 for p in pages + ['llms.txt']:
     h = read(p)
     h2 = re.sub(r'<script.*?</script>|<style.*?</style>', '', h, flags=re.S) if p.endswith('.html') else h
     for b in banned:
         if re.search(b, h2, re.I): fail(f'{p}: banned text {b!r}')
+    # the raw page too, so picture texts, links and JSON-LD count; the message gives the word number, not the name
+    for i in sorted(set(name_hits(h, off_pages)) | set(name_hits(bare(h), off_pages))): fail(f'{p}: a name that stays off the site, near word {i}')
+# every other file is public as well, on the site or on GitHub
+for d, dirs, files in os.walk('.'):
+    dirs[:] = [x for x in dirs if x not in ('.git', 'node_modules')]
+    for n in files:
+        f = os.path.join(d, n)[2:]
+        if list(name_hits(re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', n), nowhere)): fail(f'{d}: a file name here has a name that stays off the site')
+        if f not in pages and n.endswith(('.py', '.js', '.css', '.md', '.json', '.csv', '.vtt', '.txt', '.yml', '.xml', '.svg', '.html', '.webmanifest')):
+            for i in name_hits(read(f), nowhere): fail(f'{f}: a name that stays off the site, near word {i}')
 
 # 4 accessibility wiring the homepage depends on
 idx = read('index.html')
