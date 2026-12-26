@@ -267,7 +267,6 @@ for i in range(0, len(certs), 2):
     pdf.set_y(y + 5.4)
 cert(L, W, "★★ Trailhead Double Star Ranger — 20 Superbadges · 210+ Badges · 130k+ Points")
 pdf.set_y(pdf.get_y() + 5.4)
-pdf.parts_line([("Verify certifications: ", None), ("salesforce.com/trailblazer/amrmagdyai", "https://www.salesforce.com/trailblazer/amrmagdyai")], 8.6, INK2, h=5.2, x=L + 5)
 
 # ---- Education
 section("Education")
