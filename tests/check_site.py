@@ -1,5 +1,5 @@
 """Static checks for amrmagdy.com. Run: python3 tests/check_site.py (exits 1 on any failure)."""
-import glob, json, os, re, sys
+import glob, hashlib, json, os, re, sys
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 errs = []
 def fail(m): errs.append(m)
@@ -28,12 +28,21 @@ for p in indexable:
         if not re.search(pat, h, re.S): fail(f'{p}: missing {name}')
 
 # 3 writing rules: nothing the project forbids may ship in site text
-banned = [r'certified architect', r'4x certified', r'Left Main', r'Grabow', r'Central City', r'Sylndr', r'Conx Digital']
+banned = [r'certified architect', r'4x certified']
+# Names that stay off the site, kept as fingerprints because this file is public. One or two words, lower case.
+off_site = {'12f102342941a9c899ba', '34650c93a00f7b108bac', '751b5e1b154350f8eba9', '8cb76985bf41fbc5ff06', 'f8ca922014161091c333'}
+def off_site_hits(text):
+    words = re.findall(r'[a-z0-9]+', text.lower())
+    for i, w in enumerate(words):
+        for gram in (w, ' '.join(words[i:i + 2])):
+            if hashlib.sha256(gram.encode()).hexdigest()[:20] in off_site: yield i
 for p in pages + ['llms.txt']:
     h = read(p)
     h2 = re.sub(r'<script.*?</script>|<style.*?</style>', '', h, flags=re.S) if p.endswith('.html') else h
     for b in banned:
         if re.search(b, h2, re.I): fail(f'{p}: banned text {b!r}')
+    # raw page, so names in alt text, links and JSON-LD count too; the message gives the word number, not the name
+    for i in sorted(set(off_site_hits(h)) | set(off_site_hits(re.sub(r'<[^>]+>', ' ', h)))): fail(f'{p}: a name that stays off the site, near word {i}')
 
 # 4 accessibility wiring the homepage depends on
 idx = read('index.html')
