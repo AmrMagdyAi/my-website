@@ -75,7 +75,7 @@ pdf.ln(2.5)
 pdf.set_draw_color(*LINE); pdf.set_line_width(0.3)
 pdf.line(L, pdf.get_y(), L + W, pdf.get_y())
 
-# ---- (stat bar removed: its numbers were all from the Central City role)
+# ---- (stat bar removed on purpose: no numbers from client work in the CV)
 
 def section(title):
     pdf.ln(3.5)
