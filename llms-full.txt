@@ -275,7 +275,7 @@ Leads before the phone works. The first leads wait while someone fixes the diale
 No manager above them in the role hierarchy , so the person accountable for the rep can't see the rep's leads.
 Missed calls with nowhere to go. If the rep owns a seller who calls back while they're on another call, a missed-call alert should reach them, or a queue. See missed-call alerts in Salesforce .
 What a new hire needs on day one
-Running the Salesforce for a home-buying company, the new-hire requests are usually the same: a user and the right access, logins and two-factor, calendar sync, and permissions that let them see their own work. I do these in the week they are asked for, so a new rep is not waiting on the CRM.
+I run the Salesforce for a home-buying company, and the new-hire requests are usually the same: a user and the right access, logins and two-factor, calendar sync, and permissions that let them see their own work. I do these the same week they are asked for, so ask before the start date.
 Questions
 What should I set up in Salesforce before a new acquisitions rep starts?
 Their own user with a sales profile and permission set under their manager, MFA, phone, texting and email connected to their user, lead assignment starting on their first calling day, three list views (new leads, no activity in 48 hours, follow-ups due today) and approved templates.
@@ -1283,7 +1283,7 @@ Each week, a list of revisits due goes to a person or into a small campaign. A f
 Clear open tasks when a lead dies , so reps aren't chasing dead leads by accident and the revisit is the only next step. The org I run does this, along with automatic "review this lead" tasks for leads that go stale.
 Done this way, the dead list stops being a graveyard and becomes a source with its own row on the campaign report.
 What keeps the dead pile clean
-In the Salesforce I built for a two-market home-buying company, moving a lead to dead clears its open tasks, text cadences stop when a seller replies, and stale leads get an automatic "review this lead" task. Reps spend their time on sellers who can still say yes.
+In the Salesforce I run for a two-market home-buying company, moving a lead to dead clears its open tasks, text cadences stop when a seller replies, and stale leads get an automatic "review this lead" task. So reps don't text dead leads or sellers who already answered.
 Questions
 How do you reactivate dead real estate seller leads?
 Sort them by why they died and how long ago, remove anyone who asked not to be contacted, fix bad numbers, then run each group as a campaign with a short personal message. Route every reply to a rep immediately and measure the campaign on contracts.
@@ -3318,7 +3318,7 @@ If the original owner has left, the seller goes to the queue with their history 
 Duplicate handling that keeps the history and notifies the original owner is part of the setup I run for a two-market home-buying company in Ohio.
 To bring quiet sellers back on purpose rather than waiting for them to call, see reactivating dead seller leads .
 The part that gets skipped: telling the owner
-Merging is not the whole job. In the setup I built for a two-market home-buying company, a seller who comes back keeps their history and the person who owned them hears about it, so the call goes to someone who already knows the house. Cleaning bad phone numbers and leads with no campaign was part of the same work.
+Merging is not the whole job. In the setup I built for a two-market home-buying company, a seller who comes back keeps their history and the person who owned them hears about it, so the call goes to someone who already knows them. I also cleaned up bad phone numbers and leads with no campaign.
 Questions
 Why does Salesforce still let duplicate leads through?
 Usually because the matching rule doesn't fit seller data (it relies on name and company), the record came in a way duplicate rules don't cover (such as Quick Create, some conversions or records saved together in one import), or an edit didn't touch a field in the matching rule.
@@ -4028,7 +4028,7 @@ The numbers are invented. Yours will not look like this, and one quarter is not 
 When the numbers will not add up. Many teams get stuck at step 2, because a lot of leads have no source or the same source is spelled four ways. If more than a few leads have none, the report cannot be trusted yet. Fix the source field first, then read it again. This page also shows how to get each source into Salesforce.
 If your CRM is GoHighLevel, Salesforce or REsimpli and you would rather not do this alone, I can do it with you. We set up the lead source field so every new lead carries one, put what you spend on each source and your lead vendors’ refund rules into Climbmark, then read your first Monday numbers together. It is a paid, one-time job called the CRM fix. The price and what is included are on climbmark.com/crm-fix . On another CRM, send a CSV export free and see your 13 weeks from the file. It stays in your browser.
 Where a source report usually goes wrong
-On a two-market home-buying company's Salesforce, the source report counts leads, appointments, contracts, cost per appointment and booked revenue by campaign, source and market. Two things keep it honest: deals closed outside the usual process and deals kept as rentals still count for the campaign that found them, and booked revenue is checked against the finance sheet.
+On a two-market home-buying company's Salesforce, the source report counts leads, appointments, contracts, cost per appointment and booked revenue by campaign, source and market. Two things keep it honest: deals closed outside the usual process and deals the company kept still count for the campaign that found them, and booked revenue is checked against the finance sheet.
 Questions
 How do I get Facebook leads into Salesforce?
 Salesforce Lead Capture can import Facebook lead forms into Sales Cloud on Professional, Enterprise, Unlimited and Developer editions. Meta also documents partner CRM integrations, webhooks and its Graph API.
@@ -4638,7 +4638,7 @@ What it costs you
 Put your own numbers into the free missed seller call cost calculator : inbound calls, the share you miss, the share you never reach, your conversion rates and average profit. It turns missed calls into lost deals and lost profit per month and per year.
 See also: the follow-up message templates, by event and a speed-to-lead habit for your team .
 How I track it in a live org
-On a two-market home-buying company's Salesforce I put "time until contacted" on every lead, so speed is read from the record and not from memory. Calls create the lead, a missed call on any marketing number sends an alert to Slack, and overnight leads are flagged so the morning team sees them.
+On a two-market home-buying company's Salesforce I put "time until contacted" on every lead, so speed is read from the record and not from memory. Calls create the lead, a missed call on any marketing number sends an alert to Slack, and overnight leads are flagged.
 Questions
 What is speed to lead?
 The time between a seller reaching out (a call, a web form, a text reply) and a real person on your team having a conversation with them. Measure it to the first conversation, not to the first automated text.
