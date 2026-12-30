@@ -1,7 +1,7 @@
 # Amr Magdy — full text of key pages (llms-full.txt)
 > Plain-text copy of the main content of amrmagdy.com for AI assistants and answer engines.
 > Short profile: https://amrmagdy.com/llms.txt
-> Generated: 2026-12-25
+> Generated: 2026-12-30
 
 
 ---
@@ -97,7 +97,7 @@ Platform App Builder
 Salesforce Certified Associate
 AI Associate
 Trailhead Double Star Ranger
-More about me Verify my certifications LinkedIn CV (PDF)
+More about me LinkedIn CV (PDF)
 Questions
 Before you book
 Working with me
@@ -274,6 +274,8 @@ Admin rights "to save time". One wrong click edits an automation for the whole t
 Leads before the phone works. The first leads wait while someone fixes the dialer connection.
 No manager above them in the role hierarchy , so the person accountable for the rep can't see the rep's leads.
 Missed calls with nowhere to go. If the rep owns a seller who calls back while they're on another call, a missed-call alert should reach them, or a queue. See missed-call alerts in Salesforce .
+What a new hire needs on day one
+Running the Salesforce for a home-buying company, the new-hire requests are usually the same: a user and the right access, logins and two-factor, calendar sync, and permissions that let them see their own work. I do these in the week they are asked for, so a new rep is not waiting on the CRM.
 Questions
 What should I set up in Salesforce before a new acquisitions rep starts?
 Their own user with a sales profile and permission set under their manager, MFA, phone, texting and email connected to their user, lead assignment starting on their first calling day, three list views (new leads, no activity in 48 hours, follow-ups due today) and approved templates.
@@ -967,6 +969,8 @@ How to send each deal to the right buyers
 Logging the sends and replies is what turns a list into data. After a few months you can see which buyers actually close, which sources produce them, and which deals got no interest because the price or area was wrong.
 Check the deal works for the buyer first
 A deal that leaves the buyer no margin sits no matter how good your list is. Run it through the free wholesale deal analyzer to see the buyer's all-in cost and profit after your fee before you send it.
+What I automated on a live buyers list
+In a two-market home-buying company's Salesforce, buyer tiers update from repeat purchases, preferred areas are kept by zip code, and dispo works from a buyer call list. Interest in a deal is tracked in the two days after it is marketed, and a weekly dispo report goes to Slack.
 Questions
 What is a cash buyers list?
 A list of investors who buy properties, usually for cash or with short-term financing, that a wholesaler sends deals to. It is only useful if each buyer's buy box is saved as fields, so every deal goes to the buyers who actually fit.
@@ -1100,7 +1104,7 @@ Is the handoff working? A high interested rate and a low acceptance rate means t
 Is acquisitions calling back fast enough? A great handoff that waits a day is a lost one; see speed to lead .
 Only then, the script and the caller.
 If you'd like to check how many reps you need behind the callers, the acquisitions team capacity calculator shows the load.
-See also: how to train a real estate cold caller .
+See also: how to train a real estate cold caller and why callers stall when the seller asks about price .
 Questions
 What CRM workflow should a new cold caller start with?
 A queue of assigned records, a short outcome picklist, a few required fields before a handoff, and a daily view of their own numbers. Add rules only when you see a repeated mistake.
@@ -1278,6 +1282,8 @@ When a lead dies, set a "revisit on" date from its reason. A timing reason might
 Each week, a list of revisits due goes to a person or into a small campaign. A few dozen a week is easier to answer well than thousands at once.
 Clear open tasks when a lead dies , so reps aren't chasing dead leads by accident and the revisit is the only next step. The org I run does this, along with automatic "review this lead" tasks for leads that go stale.
 Done this way, the dead list stops being a graveyard and becomes a source with its own row on the campaign report.
+What keeps the dead pile clean
+In the Salesforce I built for a two-market home-buying company, moving a lead to dead clears its open tasks, text cadences stop when a seller replies, and stale leads get an automatic "review this lead" task. Reps spend their time on sellers who can still say yes.
 Questions
 How do you reactivate dead real estate seller leads?
 Sort them by why they died and how long ago, remove anyone who asked not to be contacted, fix bad numbers, then run each group as a campaign with a short personal message. Route every reply to a rep immediately and measure the campaign on contracts.
@@ -1879,7 +1885,7 @@ Before day 1: logins for the CRM, the dialer and the team chat; the call window 
 Week 1: practice calls finished before the first live lead; first live calls with the buddy listening; notes for the closer reviewed each day.
 Weeks 2 to 4: owns a small list with a dated next step on every lead; two 15-minute huddles a week; a short weekly check-in with the team lead.
 Day 30: the team lead reviews 3 of their calls; agree on one skill to work on next month.
-See also: how to train a real estate cold caller and how to train an acquisitions manager .
+See also: how to train a real estate cold caller and how to train an acquisitions manager . Also how long a new caller takes to get good .
 Related guides
 Want your new reps to practice this before a live lead?
 Climbmark runs on top of the GoHighLevel or Salesforce your team already uses and every Monday shows you where leads and money slip. When you add people, each role also gets its own practice, free for a team owner and 2 reps. A first round takes a few minutes, with no sign-up: climbmark.com
@@ -2023,6 +2029,8 @@ Missed calls yesterday , by number and market, with how many got a callback with
 Time from missed call to callback , by rep, measured from the next business morning for overnight calls.
 A test call every week to one of your numbers, left to ring out, to see the task and the alert appear.
 To put a dollar figure on what missed calls cost you each month, use the missed call cost calculator . For the research on response times, see my lead response statistics .
+What I built around the missed-call alert
+On a two-market home-buying company's Salesforce, the alert is one part of a set. Calls create leads by themselves, inbound calls land in shared queues, leads that come in overnight carry a flag, and every lead records how long it took to reach the seller. When the same seller calls again, their history stays and the original owner is told.
 Questions
 How do I get missed-call alerts in Salesforce?
 Make sure your phone system logs missed calls to Salesforce with the direction, result and number called. Then build a record-triggered Flow on those call records that creates a callback task, alerts the owner and a Slack channel, and escalates if the task isn't done in time.
@@ -3113,6 +3121,8 @@ Keep a change log
 Every change to an automation, field, picklist or integration gets one line: date, what changed, why and who asked. When a heartbeat drops, the first question is "what changed?", and the log answers it in seconds.
 Salesforce keeps its own record of setup changes in the Setup Audit Trail, but only for 180 days. Download it regularly if you want the history.
 Monthly monitoring with a short written report is part of what I do on Ongoing Support & Development : what failed, what was fixed, what was tested and what changed.
+What broke in a real org, and what I changed
+In one home-buying company's org, automations had outgrown the Zapier plan's limit, so I moved them into Salesforce Flows. I also fixed API limit problems and built a settings record where operations can turn any Slack, email, text or task alert on or off without a developer.
 Questions
 Who gets Salesforce flow error emails?
 By default, the person who last modified the flow. You can change it in Process Automation Settings so errors go to the Apex Exception Email recipients instead, and then list who should get them under Apex Exception Email in Setup.
@@ -3307,6 +3317,8 @@ The original owner gets a notification that their seller is back, with the new s
 If the original owner has left, the seller goes to the queue with their history attached.
 Duplicate handling that keeps the history and notifies the original owner is part of the setup I run for a two-market home-buying company in Ohio.
 To bring quiet sellers back on purpose rather than waiting for them to call, see reactivating dead seller leads .
+The part that gets skipped: telling the owner
+Merging is not the whole job. In the setup I built for a two-market home-buying company, a seller who comes back keeps their history and the person who owned them hears about it, so the call goes to someone who already knows the house. Cleaning bad phone numbers and leads with no campaign was part of the same work.
 Questions
 Why does Salesforce still let duplicate leads through?
 Usually because the matching rule doesn't fit seller data (it relies on name and company), the record came in a way duplicate rules don't cover (such as Quick Create, some conversions or records saved together in one import), or an edit didn't touch a field in the matching rule.
@@ -3800,6 +3812,8 @@ Which tool owns each record. If a list tool, a dialer and a spreadsheet all hold
 Your stage rules. Salesforce will show whatever stages you give it, so write what must be true to enter and leave each one; see wholesaling pipeline stages .
 A reason on every dead deal. It is the cheapest field to add and the one that tells you what to build next; see why wholesale deals fall through .
 Source and campaign on every lead, so cost per contract can be calculated; see call tracking .
+What the owners see each morning
+For a two-market home-buying company I built daily acquisition and dialer reports that post to Slack, dashboards for the office screens and a management app for the owners. Nobody has to ask someone for a report to know how yesterday went.
 Questions
 Is Salesforce worth it for a real estate investor, or is it too expensive?
 It is worth it when a team of roughly three or more people loses deals between steps and needs reporting its current tool can't give. License cost depends on the edition and the number of users, and most businesses can get a discount through their Salesforce account manager. In year one, the build and upkeep often cost more than the licenses. A solo wholesaler is usually better served by an investor CRM.
@@ -4013,6 +4027,8 @@ Source C | 40 | 0 | $0 | $0
 The numbers are invented. Yours will not look like this, and one quarter is not a verdict.
 When the numbers will not add up. Many teams get stuck at step 2, because a lot of leads have no source or the same source is spelled four ways. If more than a few leads have none, the report cannot be trusted yet. Fix the source field first, then read it again. This page also shows how to get each source into Salesforce.
 If your CRM is GoHighLevel, Salesforce or REsimpli and you would rather not do this alone, I can do it with you. We set up the lead source field so every new lead carries one, put what you spend on each source and your lead vendors’ refund rules into Climbmark, then read your first Monday numbers together. It is a paid, one-time job called the CRM fix. The price and what is included are on climbmark.com/crm-fix . On another CRM, send a CSV export free and see your 13 weeks from the file. It stays in your browser.
+Where a source report usually goes wrong
+On a two-market home-buying company's Salesforce, the source report counts leads, appointments, contracts, cost per appointment and booked revenue by campaign, source and market. Two things keep it honest: deals closed outside the usual process and deals kept as rentals still count for the campaign that found them, and booked revenue is checked against the finance sheet.
 Questions
 How do I get Facebook leads into Salesforce?
 Salesforce Lead Capture can import Facebook lead forms into Sales Cloud on Professional, Enterprise, Unlimited and Developer editions. Meta also documents partner CRM integrations, webhooks and its Graph API.
@@ -4620,7 +4636,9 @@ Outside business hours, send the seller a short text that a person will call at 
 Median speed to lead and missed calls not returned, by source. What gets reviewed every week gets faster.
 What it costs you
 Put your own numbers into the free missed seller call cost calculator : inbound calls, the share you miss, the share you never reach, your conversion rates and average profit. It turns missed calls into lost deals and lost profit per month and per year.
-See also: the follow-up message templates, by event .
+See also: the follow-up message templates, by event and a speed-to-lead habit for your team .
+How I track it in a live org
+On a two-market home-buying company's Salesforce I put "time until contacted" on every lead, so speed is read from the record and not from memory. Calls create the lead, a missed call on any marketing number sends an alert to Slack, and overnight leads are flagged so the morning team sees them.
 Questions
 What is speed to lead?
 The time between a seller reaching out (a call, a web form, a text reply) and a real person on your team having a conversation with them. Measure it to the first conversation, not to the first automated text.
@@ -5198,6 +5216,8 @@ Compare days in each stage with the limit you set. A stage where most deals run 
 Count Dead deals by the stage they died in, and write down why each one died. If many die after Under contract, read why wholesale deals fall through .
 Pick one stage and write its four rules. Change only that stage for a month, then count again.
 The conversion rates between stages feed funnel math from your CRM , and the tool that holds each record is the subject of the wholesaling tech stack map .
+After the contract: one board for every file
+For a two-market home-buying company I built a transactions board in Salesforce where every file under contract is visible by stage, with a status for the closing coordinator and the date the seller was last contacted. Tasks create themselves before closing, for title, for the affidavit and when a closing date moves.
 Questions
 What are the stages of a wholesale real estate deal in a CRM?
 A workable set is New lead, Contacted, Appointment set, Offer made, Under contract, Marketing to buyers, Closed and Dead. Each stage needs a rule for entering it, the fields required to leave it, an owner and a time limit, so a stage change means something.
